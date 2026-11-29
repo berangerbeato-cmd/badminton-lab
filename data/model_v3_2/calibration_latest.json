@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T14:08:25+00:00",
+  "generated_at_utc": "2026-11-29T14:10:34+00:00",
   "selected_variant": "elo_plus_score_rest",
   "walkforward_2022_2025": {
     "variant": "elo_plus_score_rest",
@@ -133,7 +133,7 @@
   "replay_2026": {
     "variant": "elo_plus_score_rest",
     "status": "RETROSPECTIVE_ONLY_NOT_ARCHIVED_LIVE_T0",
-    "n": 1864,
+    "n": 1865,
     "player_a_probability_bins": [
       {
         "range_low": 0.0,
@@ -186,10 +186,10 @@
       {
         "range_low": 0.6,
         "range_high": 0.7,
-        "n": 264,
-        "mean_predicted": 0.651414,
-        "observed_frequency": 0.590909,
-        "calibration_gap": -0.060505
+        "n": 265,
+        "mean_predicted": 0.651411,
+        "observed_frequency": 0.588679,
+        "calibration_gap": -0.062732
       },
       {
         "range_low": 0.7,
@@ -228,10 +228,10 @@
       {
         "range_low": 0.6,
         "range_high": 0.7,
-        "n": 500,
+        "n": 501,
         "mean_predicted": 0.650281,
-        "observed_frequency": 0.624,
-        "calibration_gap": -0.026281
+        "observed_frequency": 0.622754,
+        "calibration_gap": -0.027527
       },
       {
         "range_low": 0.7,
