@@ -114,16 +114,16 @@
     "matches": 144
   },
   {
-    "player_id": "76079",
-    "name": "Riko GUNJI",
-    "elo": 2009.6668536550355,
-    "matches": 107
-  },
-  {
     "player_id": "69463",
     "name": "Pitchamon OPATNIPUTH",
     "elo": 1997.3385357745237,
     "matches": 95
+  },
+  {
+    "player_id": "99042",
+    "name": "Tanvi SHARMA",
+    "elo": 1991.3479062586562,
+    "matches": 76
   },
   {
     "player_id": "76890",
@@ -132,10 +132,10 @@
     "matches": 199
   },
   {
-    "player_id": "99042",
-    "name": "Tanvi SHARMA",
-    "elo": 1972.1427722469848,
-    "matches": 75
+    "player_id": "76079",
+    "name": "Riko GUNJI",
+    "elo": 1969.2816926047983,
+    "matches": 108
   },
   {
     "player_id": "85302",
@@ -156,6 +156,12 @@
     "matches": 179
   },
   {
+    "player_id": "91422",
+    "name": "Supanida KATETHONG",
+    "elo": 1956.8372822908682,
+    "matches": 243
+  },
+  {
     "player_id": "96725",
     "name": "LIN Hsiang Ti",
     "elo": 1937.926356194578,
@@ -166,12 +172,6 @@
     "name": "Sayaka TAKAHASHI",
     "elo": 1936.1460528013358,
     "matches": 118
-  },
-  {
-    "player_id": "91422",
-    "name": "Supanida KATETHONG",
-    "elo": 1916.452121240631,
-    "matches": 242
   },
   {
     "player_id": "60915",
@@ -216,12 +216,6 @@
     "matches": 141
   },
   {
-    "player_id": "59687",
-    "name": "Unnati HOODA",
-    "elo": 1825.018412374215,
-    "matches": 97
-  },
-  {
     "player_id": "92928",
     "name": "HAN Qian Xi",
     "elo": 1822.0557999231823,
@@ -250,6 +244,12 @@
     "name": "CAI Yan Yan",
     "elo": 1811.0194140504598,
     "matches": 120
+  },
+  {
+    "player_id": "59687",
+    "name": "Unnati HOODA",
+    "elo": 1805.8132783625435,
+    "matches": 98
   },
   {
     "player_id": "92444",
