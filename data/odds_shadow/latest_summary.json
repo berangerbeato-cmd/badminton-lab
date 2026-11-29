@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-11-29T14:01:39+00:00",
+  "observed_at_utc": "2026-11-29T15:50:39+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -39,7 +39,7 @@
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "1dd248f48a9f561e317002622122fc76c002e546f7abc0f2a48bbf02ff2105f2",
+      "body_sha256": "f73fb2f58f1fce327bf6af1fa20564193e778ff71a7b323b89991f75262041ba",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "e8ac1bf870c9fd572ac6fd397d403ca6ac41d2425364088095dfacdc6e65e8c6",
+      "body_sha256": "48c95a7b59665365ec4cd949d7369603ecb78594d307fd0c42769bef3adca7b6",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "4dba6f4bd4c2c83b6834d7128d141ed058a04de5a7ab1810b0e73a647413f03b",
+      "body_sha256": "b92f3af732aee36e5a1562cf6042f8f8570f50b9591108c712a4f649aefbb225",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "6b2e5fd71639146761827f8e63dbabcdbfd1773a77baa84378585df4ec7572a2",
+      "body_sha256": "944051adb1320d5ed8f395caeeb30694a6f6f702964fd3dba8894cfe5182467a",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "164",
-      "body_sha256": "c58c35a26ba31234cf31b989c1c30af5762395a34bd5ef67ce8c060116316e5a",
+      "cache_age_seconds": "283",
+      "body_sha256": "f589bb4170cbe99e39e46c0c1f591ebe44fcba9942aae967cb09916243cd008c",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/merkle-arnaud-nwi5quc0/richardo-richie-duta-UT1E2Jq9/?mid=lAe5XR3M",
@@ -165,11 +165,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/katethong-supanida-xbrllpgM/sharma-tanvi-YyRHUU6C/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "57a81d488b7d0f81d6e3ae0ff5bab8b2f91395601c7dcbec041e259fe6b101f3",
+        "body_sha256": "5f9d00756d7ac69fb03a10de2690482184a7da8b9cde571c59676000ed0ea2c9",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Supanida Katethong - Tanvi Sharma (29/11/2026)\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nTENNIS\nRUGBY\nHANDBALL\nHOCKEY\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nPublicité\nBADMINTONBWF WORLD TOUR - FEMMESSYED MODI INTERNATIONAL CHAMPIONSHIPS - FINALE\nNouvelle fenêtre\n29.11.2026 12:30\nKatethong S.\nBWF\n: 26.\n2\n-\n1\nTERMINÉ\nSharma T.\nBWF\n: 21.\n2\n-\n1\nTERMINÉ\nMATCH\nCOTES\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nKatethong S.\n2\n11\n21\n21\nSharma T.\n1\n21\n12\n15\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n1.86\n1.86\n-\n-\nVoir plus\nOFFRES BONUS\nFANDUEL - Get $250 in Bonus Bets when you bet $5 for 5 days\n21+ (18+ DC, WY), select states. 1st online wager only. Min $5 wager 5 days in a row, $5 deposit. Non-withdrawable bonus bets expire in 7 days. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Spend $5+ Get $200 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nBETR - Sign up for the",
+        "text_excerpt_for_debug": "Supanida Katethong - Tanvi Sharma (29/11/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nTENNIS\nRUGBY\nHANDBALL\nHOCKEY\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESSYED MODI INTERNATIONAL CHAMPIONSHIPS - FINALE\nNouvelle fenêtre\n29.11.2026 12:30\nKatethong S.\nBWF\n: 26.\n2\n-\n1\nTERMINÉ\nSharma T.\nBWF\n: 21.\n2\n-\n1\nTERMINÉ\nMATCH\nCOTES\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nKatethong S.\n2\n11\n21\n21\nSharma T.\n1\n21\n12\n15\nCOTES\nHOME/AWAY\n1\n2\n1.72\n1.68\n-\n-\nVoir plus\nLIVE STREAMING\nPublicité\nBetclic.fr\nINFORMATIONS DE MATCH\nSTADE:\nBabu Banarasi Das Indoor Stadium\n (Lucknow)\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nTOURNOIS ACTUELS\nBWF WT Syed Modi International Championships Hommes\nBWF WT Syed Modi International Championships Femmes\nBWF WT Syed Modi International Championships Doubles Hommes\nBWF WT Syed Modi International Championships Doubles Femmes\nBWF WT Syed Modi International Championships Doubles Mixtes\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGra",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 6533,
+        "body_characters": 5330,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -181,27 +181,21 @@
           "HOME/AWAY",
           "1",
           "2",
-          "-",
-          "-",
-          "-",
-          "-",
-          "-",
-          "-",
-          "-",
-          "-",
-          "1.86",
-          "1.86",
+          "1.72",
+          "1.68",
           "-",
           "-"
         ],
-        "odds_section_dash_count": 10,
+        "odds_section_dash_count": 2,
         "odds_section_decimal_prices": [
-          "1.86",
-          "1.86"
+          "1.72",
+          "1.68"
         ],
         "odds_section_placeholder_only": false,
         "odds_section_bookmaker_names": [],
-        "contains_bookmaker_names": []
+        "contains_bookmaker_names": [
+          "Betclic"
+        ]
       }
     },
     "oddsportal_badminton": {
@@ -213,7 +207,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "981d710ccd76e03c2f6c2dfde0433307e9dde67af1b6e6899c4401a5eaf867f7",
+      "body_sha256": "12f04fe03f26ef1ba0ec192934359bc0606ea9ed6e63bba2952616e99dc5976c",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
