@@ -1,6 +1,6 @@
 {
   "schema_version": "badminton_v3_1_features_v1",
-  "generated_at_utc": "2026-11-29T14:09:48+00:00",
+  "generated_at_utc": "2026-11-30T16:49:55+00:00",
   "policy": "MODEL_RESEARCH_ONLY_NO_ODDS_NO_BET_NO_T0_REWRITE",
   "model": "bwf_v3_1_feature_logit",
   "feature_families": {
@@ -34,12 +34,12 @@
   "ridge": 5.0,
   "elo_k": 48,
   "source_quality": {
-    "not_MS": 53599,
+    "not_MS": 53638,
     "no_full_score": 292,
     "score_not_completed": 226,
-    "no_winner": 12,
+    "no_winner": 47,
     "missing_player_ids": 5,
-    "archives_read": 416,
+    "archives_read": 417,
     "clean_MS_matches": 14041
   },
   "methodology": [
