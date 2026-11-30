@@ -1,13 +1,13 @@
 {
   "asof_exclusive": "2026-11-30",
-  "archives": 416,
-  "raw_ws": 11859,
+  "archives": 417,
+  "raw_ws": 11871,
   "valid_ws": 11418,
   "rejected": {
     "abnormal_status": 360,
     "incomplete_score": 2,
-    "missing_player_ids": 5,
-    "no_winner": 3,
+    "missing_player_ids": 9,
+    "no_winner": 11,
     "invalid_game_score": 71
   },
   "players": 1232,
