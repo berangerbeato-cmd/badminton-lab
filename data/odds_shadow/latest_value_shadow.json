@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-11-30T10:30:52+00:00",
+  "generated_at_utc": "2026-11-30T19:06:17+00:00",
   "matched_fixtures_count": 0,
   "matches": [],
   "model_snapshot": "data/model/snapshots/2026-11-30.csv",
-  "model_snapshot_sha256": null,
-  "model_snapshot_status": "MISSING",
-  "notes": "Illustrative EV only. Source reading timestamp is NOT bookmaker quote update time. BWF start date at 00:00 is NOT a verified match start. Do not write Predictions, T0, Odds History or place wagers. Source status: REJECT_HTTP_STATUS_OR_REDIRECT No immutable Elo snapshot for observation date; no comparison performed. Source status: REJECT_HTTP_STATUS_OR_REDIRECT",
+  "model_snapshot_sha256": "d55ef00cbb4bf9f044a38a3fafccf56f8079aaf4de5c43850d95da0eb785dae2",
+  "model_snapshot_status": "AVAILABLE",
+  "notes": "Illustrative EV only. Source reading timestamp is NOT bookmaker quote update time. BWF start date at 00:00 is NOT a verified match start. Do not write Predictions, T0, Odds History or place wagers. Source status: REJECT_HTTP_STATUS_OR_REDIRECT",
   "operator": "Unibet.fr",
   "policy": "NO_BET_SHADOW_ONLY_NO_SHEETS_WRITE",
   "rejections": {},
-  "source_archive": "data/odds_shadow/unibet_fr/2026-11-30T103000Z.json",
-  "source_observed_at_utc": "2026-11-30T10:30:00+00:00",
+  "source_archive": "data/odds_shadow/unibet_fr/2026-11-30T190530Z.json",
+  "source_observed_at_utc": "2026-11-30T19:05:33+00:00",
   "source_quotes_count": 0,
-  "source_sha256": "fa863f7d26a732ba0f2ae7ccf1ecad9f7300e9007a3301d376b0b70461374c64",
-  "status": "MODEL_SNAPSHOT_MISSING"
+  "source_sha256": "bf9c55cafbf99e321b98df58c8f7f9077c7e2d2fbe887261f97a16e808fa71d3",
+  "status": "SOURCE_NOT_READY"
 }
