@@ -78,11 +78,14 @@ def tournament_matches(book: str, bwf: str) -> bool:
 
 
 def parse_model(text: str) -> list[dict]:
-    entries = list(csv.DictReader(io.StringIO(text)))
+    reader = csv.DictReader(io.StringIO(text))
     needed = {'bwf_match_id','player_a_id','player_b_id','player_a','player_b',
               'calibrated_p_a','start_utc','asof_utc','status','tournament','model'}
-    if not entries or not needed.issubset(entries[0]):
-        raise ValueError('Elo snapshot missing required fields or rows')
+    if not needed.issubset(reader.fieldnames or []):
+        raise ValueError('Elo snapshot missing required fields')
+    entries = list(reader)
+    if any(None in row or any(not row.get(key) for key in needed) for row in entries):
+        raise ValueError('Elo snapshot contains malformed rows')
     return entries
 
 
@@ -166,6 +169,10 @@ def produce(summary: dict, obs: dict, models: list[dict], *, now: datetime) -> d
     if obs.get('status') != REQUIRED_SOURCE_STATUS:
         result['status']='SOURCE_NOT_READY'
         result['notes']+=' Source status: '+str(obs.get('status'))
+        return result
+    if not models:
+        result['status']='NO_MODEL_FIXTURES'
+        result['notes']+=' Valid Elo snapshot contains no prospective fixtures.'
         return result
     rejects=Counter()
     seen=set()
@@ -271,6 +278,30 @@ def self_test() -> None:
         assert (odds_dir/'value_reports'/stamp).is_file()
         assert (odds_dir/'latest_value_shadow.json').is_file()
         assert a['source_sha256'] and a['model_snapshot_sha256']
+        # A header-only snapshot is valid when the calendar has no fixtures.
+        empty_csv=model_csv.splitlines()[0]+'\n'
+        assert parse_model(empty_csv)==[]
+        for invalid in ('', 'bad_header\n', empty_csv+'incomplete\n'):
+            try:
+                parse_model(invalid)
+            except ValueError:
+                pass
+            else:
+                raise AssertionError('Malformed snapshot accepted')
+        empty_snapshot=model_dir/'snapshots'/'2026-10-10.csv'
+        empty_snapshot.write_text(empty_csv,encoding='utf-8')
+        empty_time=dt('2026-10-10T08:45:21+00:00')
+        empty_summary=dict(summary,observed_at_utc=empty_time.isoformat())
+        (odds_dir/'latest_summary.json').write_text(json.dumps(empty_summary),encoding='utf-8')
+        empty_stamp='2026-10-10T084521Z.json'
+        empty_obs=dict(obs,observed_at_utc=empty_time.isoformat(),quotes=[])
+        (odds_dir/'unibet_fr'/empty_stamp).write_text(json.dumps(empty_obs),encoding='utf-8')
+        empty_report=collect(odds_dir,model_dir,now=empty_time+timedelta(seconds=40))
+        assert empty_report['status']=='NO_MODEL_FIXTURES' and empty_report['matches']==[]
+        assert empty_report['model_snapshot_sha256']
+        assert collect(odds_dir,model_dir,now=empty_time+timedelta(seconds=50))==empty_report
+        unavailable=dict(empty_obs,status='REJECT_HTTP_STATUS_OR_REDIRECT')
+        assert produce(empty_summary,unavailable,[],now=empty_time+timedelta(seconds=40))['status']=='SOURCE_NOT_READY'
     print('PASS: 4 real-format MS fixtures cross-matched to Elo V1; illustrative EV and identity checks')
     print('PASS: rejects ambiguous fixtures, mismatched names, started matches, future model snapshots')
     print('PASS: immutable T0/Sheets/no bet safeguards; tests are offline samples')
