@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-11-30T19:08:04+00:00",
+  "observed_at_utc": "2026-11-30T19:41:02+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -39,7 +39,7 @@
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "ab066e2d7d06bdcc58680adc68d13a2829f5b0b70546eebe207ba05fe1cb8d27",
+      "body_sha256": "b051dc6550ba6b55cb9c26268bc1c642f040da44ac2592125bc7bc7f3443b643",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "702b9f9e593f6df7b4872a9825d299d1fbc3d639d9bed171f211ac5191e94007",
+      "body_sha256": "025368a49ab3d22cf67888671af8b353fc9c2b7fb6d185617019afb7b9839d8c",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "17afd845489870aa7e6e0f422355703e0cba4fd3f915264be7e72c7f8019bf9a",
+      "body_sha256": "b30ace1ee0db60f4b8bf119146a99a4aeea7ead1c7bc86fdd6a4cd2e44b764c8",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,7 +142,7 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "177",
+      "cache_age_seconds": "466",
       "body_sha256": "a37100cf2b2c2b3cb8f12a6a85fcd5da86a53587eeb780f4ab9770528cd78ff6",
       "flashscore_discovery": {
         "index_match_links": [],
@@ -167,7 +167,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "7a5418880dac7980094acfc854d052ca8fdc47b23587d20dd928aaf1a0d81235",
+      "body_sha256": "5dab9e6af2449739e0fc5a99b873b8aa45beaa860f56469cf30a7842aceebd33",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
