@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-11-30T10:32:03+00:00",
+  "observed_at_utc": "2026-11-30T16:43:30+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -38,8 +38,8 @@
       "resolved_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
-      "cache_age_seconds": "211",
-      "body_sha256": "37f67f6d850660c9dfc178bf16a6072208f1d9b1a2f12305a6b2a0a68a6a4cc6",
+      "cache_age_seconds": null,
+      "body_sha256": "ab066e2d7d06bdcc58680adc68d13a2829f5b0b70546eebe207ba05fe1cb8d27",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "e4ddae1bfaa2c0ef568024860345db253606eae45f337c12e45d38651d004108",
+      "body_sha256": "c3f11ec6a9de46d7881f2641cd8cbfd70f1db74f1f95e6c528033b4bf39fa66c",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "cd35860e1cb388e8a184b0be5863e97cc35b15e165d9748cce88ed44039b40f4",
+      "body_sha256": "594b687022c8f322ea9f69d94c278de9951e9ffea8209e95acbeadb702c03dbb",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "966464abf03218e443f087642d055a5e7a52add5cc6d7fca555eb6b45af94653",
+      "body_sha256": "030eddfb9cca19f66c4615f2727f6199bd7cd4c2eb297bc1bb95a0ab07a54c00",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,13 +142,13 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "488",
-      "body_sha256": "702d181061c18a1cca74d221dd9bf30f73c7481999aa165cede282253fa03346",
+      "cache_age_seconds": "261",
+      "body_sha256": "a93547079b99ba99dbd4ce48a87d5721fab81256e1bfe7f462826aeebd0b422d",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nTENNIS\nRUGBY\nHANDBALL\nHOCKEY\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n30/11 LU\nAucun match aujourd'hui.\nJour de match précédent: 29.11.2026\nIl n'y a aucun match prévu pour les 7 prochains jours.\nFlashscore Actualités\nÀ moins d'un an de la Coupe du monde de rugby, quel XV type pour la France ?\nGrâce à Wembanyama, San Antonio étouffe Boston\nWinners & Losers : l'exploit de Sima, la VAR anglaise, et des Diables qui se consument\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nTOURNOIS ACTUELS\nBWF WT Syed Modi International Championships Femmes\nBWF WT Syed Modi International Championships Doubles Femmes\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Monde, des championnats continentaux individuels et par équipe (ex. les Championnats d'Asie de badminton, les Jeux européens) et d'autres compétitions"
+        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nTENNIS\nRUGBY\nHANDBALL\nHOCKEY\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n30/11 LU\nAucun match aujourd'hui.\nJour de match précédent: 29.11.2026\nJour de match suivant: 01.12.2026\nFlashscore Actualités\nInterview Flashscore - Marco Simone : \"Avec Deschamps, un manque de communication et de compréhension mutuelle\"\nÀ moins d'un an de la Coupe du monde de rugby, quel XV type pour la France ?\nDésiré Doué a été opéré avec succès\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nTOURNOIS ACTUELS\nBWF WT Guwahati Masters Hommes\nBWF WT Guwahati Masters Femmes\nBWF WT Guwahati Masters Doubles Hommes\nBWF WT Guwahati Masters Doubles Femmes\nBWF WT Guwahati Masters Doubles Mixtes\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Monde, des championnats continentaux individuels et par équipe (ex. les Championnats d'Asi"
       },
       "flashscore_match_audit": {
         "url": null,
@@ -167,7 +167,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "6b56276ca720849941fe6dc3ff2908598ed26efa9ae7f6fc600ef5bc7d1fbb14",
+      "body_sha256": "c52a5570ac9f8ca12c59dc5ab1c1a82d02f89929ac4152b4bc668f6e1b8d9673",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
