@@ -201,14 +201,23 @@ def collect(odds_dir: Path, model_dir: Path, now: datetime) -> dict:
         raise FileNotFoundError('Missing same-run quote file: '+str(quote_file))
     obs=json.loads(quote_file.read_text(encoding='utf-8'))
     snapshot=model_dir/'snapshots'/(dt(summary['observed_at_utc']).date().isoformat()+'.csv')
-    if not snapshot.is_file():
-        raise FileNotFoundError('Missing immutable model snapshot: '+str(snapshot))
-    models=parse_model(snapshot.read_text(encoding='utf-8'))
+    snapshot_exists=snapshot.is_file()
+    snapshot_sha256=None
+    if snapshot_exists:
+        snapshot_bytes=snapshot.read_bytes()
+        models=parse_model(snapshot_bytes.decode('utf-8'))
+        snapshot_sha256=hashlib.sha256(snapshot_bytes).hexdigest()
+    else:
+        models=[]
     report=produce(summary,obs,models,now=now)
+    report['model_snapshot_status']='AVAILABLE' if snapshot_exists else 'MISSING'
+    if not snapshot_exists:
+        report['status']='MODEL_SNAPSHOT_MISSING'
+        report['notes']+=' No immutable Elo snapshot for observation date; no comparison performed. Source status: '+str(obs.get('status'))
     report['source_archive']=str(quote_file)
     report['source_sha256']=hashlib.sha256(quote_file.read_bytes()).hexdigest()
     report['model_snapshot']=str(snapshot)
-    report['model_snapshot_sha256']=hashlib.sha256(snapshot.read_bytes()).hexdigest()
+    report['model_snapshot_sha256']=snapshot_sha256
     archive_dir=odds_dir/'value_reports'
     archive_dir.mkdir(parents=True,exist_ok=True)
     artifact=archive_dir/(source_stamp+'.json')
@@ -218,7 +227,7 @@ def collect(odds_dir: Path, model_dir: Path, now: datetime) -> dict:
         payload=artifact.read_text(encoding='utf-8')
         report=json.loads(payload)
         if (report.get('source_sha256') != hashlib.sha256(quote_file.read_bytes()).hexdigest() or
-            report.get('model_snapshot_sha256') != hashlib.sha256(snapshot.read_bytes()).hexdigest()):
+            report.get('model_snapshot_sha256') != snapshot_sha256):
             raise FileExistsError('Archived report exists but its source bytes changed')
     else:
         artifact.write_text(payload,encoding='utf-8')
@@ -302,6 +311,17 @@ def self_test() -> None:
         assert collect(odds_dir,model_dir,now=empty_time+timedelta(seconds=50))==empty_report
         unavailable=dict(empty_obs,status='REJECT_HTTP_STATUS_OR_REDIRECT')
         assert produce(empty_summary,unavailable,[],now=empty_time+timedelta(seconds=40))['status']=='SOURCE_NOT_READY'
+        missing_time=dt('2026-10-11T08:45:21+00:00')
+        missing_summary=dict(summary,observed_at_utc=missing_time.isoformat())
+        (odds_dir/'latest_summary.json').write_text(json.dumps(missing_summary),encoding='utf-8')
+        missing_obs=dict(obs,observed_at_utc=missing_time.isoformat())
+        missing_stamp='2026-10-11T084521Z.json'
+        (odds_dir/'unibet_fr'/missing_stamp).write_text(json.dumps(missing_obs),encoding='utf-8')
+        missing_report=collect(odds_dir,model_dir,now=missing_time+timedelta(seconds=40))
+        assert missing_report['status']=='MODEL_SNAPSHOT_MISSING'
+        assert missing_report['matches']==[] and missing_report['model_snapshot_sha256'] is None
+        assert missing_report['model_snapshot_status']=='MISSING'
+        assert collect(odds_dir,model_dir,now=missing_time+timedelta(seconds=50))==missing_report
     print('PASS: 4 real-format MS fixtures cross-matched to Elo V1; illustrative EV and identity checks')
     print('PASS: rejects ambiguous fixtures, mismatched names, started matches, future model snapshots')
     print('PASS: immutable T0/Sheets/no bet safeguards; tests are offline samples')
