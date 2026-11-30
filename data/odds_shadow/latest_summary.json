@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-11-30T10:30:00+00:00",
+  "observed_at_utc": "2026-11-30T10:32:03+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -38,7 +38,7 @@
       "resolved_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
-      "cache_age_seconds": null,
+      "cache_age_seconds": "211",
       "body_sha256": "37f67f6d850660c9dfc178bf16a6072208f1d9b1a2f12305a6b2a0a68a6a4cc6",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "006e4075afabb298bf3f2c1d88a1f3cdd8bb55c97f4377cf76d6524a1260066f",
+      "body_sha256": "966464abf03218e443f087642d055a5e7a52add5cc6d7fca555eb6b45af94653",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,7 +142,7 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "365",
+      "cache_age_seconds": "488",
       "body_sha256": "702d181061c18a1cca74d221dd9bf30f73c7481999aa165cede282253fa03346",
       "flashscore_discovery": {
         "index_match_links": [],
@@ -167,7 +167,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "cd93ce8128f4da59e749517aef8c4aafc2e1c4364473008e170ffca55f46cd7a",
+      "body_sha256": "6b56276ca720849941fe6dc3ff2908598ed26efa9ae7f6fc600ef5bc7d1fbb14",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
