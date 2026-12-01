@@ -1,6 +1,6 @@
 {
   "schema_version": "badminton_v3_1_features_v1",
-  "generated_at_utc": "2026-11-30T17:27:39+00:00",
+  "generated_at_utc": "2026-12-01T23:44:20+00:00",
   "policy": "MODEL_RESEARCH_ONLY_NO_ODDS_NO_BET_NO_T0_REWRITE",
   "model": "bwf_v3_1_feature_logit",
   "feature_families": {
@@ -34,13 +34,13 @@
   "ridge": 5.0,
   "elo_k": 48,
   "source_quality": {
-    "not_MS": 53638,
-    "no_full_score": 292,
-    "score_not_completed": 226,
-    "no_winner": 47,
+    "not_MS": 53717,
+    "no_full_score": 294,
+    "score_not_completed": 227,
+    "no_winner": 32,
     "missing_player_ids": 5,
-    "archives_read": 417,
-    "clean_MS_matches": 14041
+    "archives_read": 419,
+    "clean_MS_matches": 14073
   },
   "methodology": [
     "All features for a UTC date use results strictly before that date.",
@@ -64,10 +64,10 @@
         "brier_delta_vs_elo_v1": 0.0
       },
       "replay_2026": {
-        "n": 1865,
-        "brier": 0.208412,
-        "log_loss": 0.603929,
-        "accuracy": 0.679357
+        "n": 1897,
+        "brier": 0.208667,
+        "log_loss": 0.604483,
+        "accuracy": 0.676858
       }
     },
     "elo_plus_form": {
@@ -87,10 +87,10 @@
         "brier_delta_vs_elo_v1": 0.000205
       },
       "replay_2026": {
-        "n": 1865,
-        "brier": 0.208521,
-        "log_loss": 0.604221,
-        "accuracy": 0.678284
+        "n": 1897,
+        "brier": 0.208795,
+        "log_loss": 0.60481,
+        "accuracy": 0.675804
       }
     },
     "elo_plus_fatigue": {
@@ -114,10 +114,10 @@
         "brier_delta_vs_elo_v1": 0.000257
       },
       "replay_2026": {
-        "n": 1865,
-        "brier": 0.208644,
-        "log_loss": 0.604659,
-        "accuracy": 0.67882
+        "n": 1897,
+        "brier": 0.208897,
+        "log_loss": 0.605204,
+        "accuracy": 0.676331
       }
     },
     "elo_plus_rest_inactivity": {
@@ -139,10 +139,10 @@
         "brier_delta_vs_elo_v1": -0.001035
       },
       "replay_2026": {
-        "n": 1865,
-        "brier": 0.208766,
-        "log_loss": 0.60481,
-        "accuracy": 0.679893
+        "n": 1897,
+        "brier": 0.209077,
+        "log_loss": 0.60547,
+        "accuracy": 0.677385
       }
     },
     "elo_plus_h2h": {
@@ -162,10 +162,10 @@
         "brier_delta_vs_elo_v1": -0.00025
       },
       "replay_2026": {
-        "n": 1865,
-        "brier": 0.208913,
-        "log_loss": 0.605115,
-        "accuracy": 0.678284
+        "n": 1897,
+        "brier": 0.209174,
+        "log_loss": 0.605679,
+        "accuracy": 0.675804
       }
     },
     "elo_plus_momentum": {
@@ -187,10 +187,10 @@
         "brier_delta_vs_elo_v1": 0.000817
       },
       "replay_2026": {
-        "n": 1865,
-        "brier": 0.209728,
-        "log_loss": 0.607756,
-        "accuracy": 0.669705
+        "n": 1897,
+        "brier": 0.210013,
+        "log_loss": 0.608335,
+        "accuracy": 0.666842
       }
     },
     "elo_plus_score": {
@@ -212,10 +212,10 @@
         "brier_delta_vs_elo_v1": -0.002319
       },
       "replay_2026": {
-        "n": 1865,
-        "brier": 0.205101,
-        "log_loss": 0.596096,
-        "accuracy": 0.67882
+        "n": 1897,
+        "brier": 0.205312,
+        "log_loss": 0.596577,
+        "accuracy": 0.677385
       }
     },
     "elo_v3_1_all": {
@@ -255,10 +255,10 @@
         "brier_delta_vs_elo_v1": -0.002612
       },
       "replay_2026": {
-        "n": 1865,
-        "brier": 0.207673,
-        "log_loss": 0.602957,
-        "accuracy": 0.673458
+        "n": 1897,
+        "brier": 0.207926,
+        "log_loss": 0.603494,
+        "accuracy": 0.672114
       }
     }
   }
