@@ -42,224 +42,136 @@
     "NO_CONFIDENT_QUOTES_EXTRACTED": 2,
     "UNKNOWN_OR_UNCLASSIFIED": 2
   },
-  "generated_at_utc": "2026-11-30T19:42:00.011876+00:00",
+  "generated_at_utc": "2026-12-01T23:39:19.187898+00:00",
   "policy": "RESEARCH_ONLY_NO_BET",
   "status": "NO_CONFIRMED_PREMATCH_QUOTES",
-  "model_fixture_count": 27,
+  "model_fixture_count": 16,
   "model_fixtures": [
     {
-      "match_id": "5276:1575181",
+      "match_id": "5276:1575183",
       "players": [
-        "Akhil Rao SURYANENI",
-        "B.M.Rahul BHARADWAJ"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575186",
-      "players": [
-        "Raghu MARISWAMY",
-        "Rushendra THIRUPATHI"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575198",
-      "players": [
-        "Gourab SINGHA",
-        "Arya BHIVPATHAKI"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575219",
-      "players": [
-        "Dhruv NEGI",
-        "Ginpaul SONNA"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575224",
-      "players": [
-        "Nithin Raghavendar BALASUBRAMANIYAM",
-        "Aditya GUPTA"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575246",
-      "players": [
-        "Varot URAIWONG",
-        "Sugi Sai Bala Singha GOPINATH SINGH"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575250",
-      "players": [
-        "Chico  Aura DWI WARDOYO",
-        "Kavin Thangam KAVIN"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575252",
-      "players": [
-        "Samarveer SAMARVEER",
-        "Siddhant SALAR"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575253",
-      "players": [
-        "Shivansh SHIVANSH",
-        "Dhyan SANTOSH"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575259",
-      "players": [
-        "Tankara Gnana Dattu TALASILA",
-        "Manraj SINGH"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575277",
-      "players": [
-        "Ephraim STEPHEN SAM",
-        "Bharath LATHEESH"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575279",
-      "players": [
-        "Neer NEHWAL",
-        "BHARGAV SOMASUNDARA"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575300",
-      "players": [
-        "Shikhar RALLAN",
-        "Dev VISHNU"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575307",
-      "players": [
-        "Alap MISHRA",
-        "Aryamann TANDON"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575326",
-      "players": [
-        "Manav CHOUDHARY",
-        "Kaushal DHARMAMER"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575341",
-      "players": [
-        "Sanskar SARASWAT",
-        "Sholeh AIDIL"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575352",
-      "players": [
-        "Wongsup WONGSUP-IN",
-        "A R Rohan Kumar ANANDAS RAJ KUMAR"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575361",
-      "players": [
-        "Srikanth SUNDARA SRINIVASAN",
-        "Lokesh Reddy KALAGOTLA"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575376",
-      "players": [
-        "Meiraba Luwang MAISNAM",
-        "Darshan PUJARI"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575384",
-      "players": [
-        "Aditya TRIPATHI",
-        "Srivarshan MAHENDRAN"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575404",
-      "players": [
-        "Numair SHAIK",
+        "Zhe Ying WU",
         "Lakshay SHARMA"
       ],
       "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
     },
     {
-      "match_id": "5276:1575417",
+      "match_id": "5276:1575233",
       "players": [
-        "Pranauv Ram NAGALINGAM",
-        "Prajwal SONAWANE"
+        "S.Sankar Muthusamy SUBRAMANIAN",
+        "Alap MISHRA"
       ],
       "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
     },
     {
-      "match_id": "5276:1575420",
+      "match_id": "5276:1575240",
       "players": [
-        "Ashay KARDE",
-        "Tanmoy Bikash BORUAH"
+        "Enogat ROY",
+        "Ephraim STEPHEN SAM"
       ],
       "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
     },
     {
-      "match_id": "5276:1575426",
+      "match_id": "5276:1575254",
+      "players": [
+        "Sathish Kumar KARUNAKARAN",
+        "Arnaud MERKLE"
+      ],
+      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
+    },
+    {
+      "match_id": "5276:1575271",
+      "players": [
+        "Aditya TRIPATHI",
+        "Wongsup WONGSUP-IN"
+      ],
+      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
+    },
+    {
+      "match_id": "5276:1575285",
+      "players": [
+        "Meiraba Luwang MAISNAM",
+        "Harry HUANG"
+      ],
+      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
+    },
+    {
+      "match_id": "5276:1575286",
+      "players": [
+        "Hmar LALTHAZUALA",
+        "Riyan MALHAN"
+      ],
+      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
+    },
+    {
+      "match_id": "5276:1575287",
+      "players": [
+        "Chico  Aura DWI WARDOYO",
+        "NGUYEN Hai Dang"
+      ],
+      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
+    },
+    {
+      "match_id": "5276:1575290",
+      "players": [
+        "Rounak CHOUHAN",
+        "Sholeh AIDIL"
+      ],
+      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
+    },
+    {
+      "match_id": "5276:1575319",
+      "players": [
+        "Saneeth DAYANAND",
+        "Varot URAIWONG"
+      ],
+      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
+    },
+    {
+      "match_id": "5276:1575321",
       "players": [
         "Orijit CHALIHA",
-        "Mark Shelley ALCALA"
+        "Pranauv Ram NAGALINGAM"
       ],
       "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
     },
     {
-      "match_id": "5276:1575434",
+      "match_id": "5276:1575328",
       "players": [
-        "Tushar SUVEER",
-        "Sathish Kumar KARUNAKARAN"
+        "Manav CHOUDHARY",
+        "Nicholas RAJ"
       ],
       "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
     },
     {
-      "match_id": "5276:1575435",
+      "match_id": "5276:1575344",
       "players": [
-        "Siddhanth GUPTA",
-        "Saneeth DAYANAND"
+        "Ginpaul SONNA",
+        "Shashwat DALAL"
       ],
       "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
     },
     {
-      "match_id": "5276:1575436",
+      "match_id": "5276:1575360",
       "players": [
-        "Varun KAPUR",
-        "Abhinav THAKUR"
+        "Eogene EWE",
+        "Lokesh Reddy KALAGOTLA"
+      ],
+      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
+    },
+    {
+      "match_id": "5276:1575365",
+      "players": [
+        "Samarveer SAMARVEER",
+        "Raghu MARISWAMY"
+      ],
+      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
+    },
+    {
+      "match_id": "5276:1575394",
+      "players": [
+        "Tankara Gnana Dattu TALASILA",
+        "Kiran GEORGE"
       ],
       "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
     }
@@ -268,7 +180,7 @@
     "unibet_fr": {
       "status": "REJECT_HTTP_STATUS_OR_REDIRECT",
       "quote_count": 0,
-      "observed_at_utc": "2026-11-30T19:41:05+00:00",
+      "observed_at_utc": "2026-12-01T23:38:21+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -277,7 +189,7 @@
     "netbet_quotes": {
       "status": "NO_CONFIDENT_QUOTES",
       "quote_count": 0,
-      "observed_at_utc": "2026-11-30T19:41:52+00:00",
+      "observed_at_utc": "2026-12-01T23:39:12+00:00",
       "parser_notes": null,
       "index_market_audit": {
         "eligible_listing_rows": 0,
@@ -291,7 +203,7 @@
     "betclic_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-11-30T19:41:17+00:00",
+      "observed_at_utc": "2026-12-01T23:38:33+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -300,7 +212,7 @@
     "betsson_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-11-30T19:41:33+00:00",
+      "observed_at_utc": "2026-12-01T23:38:48+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -309,7 +221,7 @@
     "bwin_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-11-30T19:41:10+00:00",
+      "observed_at_utc": "2026-12-01T23:38:26+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -318,7 +230,7 @@
     "fdj_pos_fr": {
       "status": "NO_CONFIDENT_PREMATCH_QUOTES",
       "quote_count": 0,
-      "observed_at_utc": "2026-11-30T19:41:11+00:00",
+      "observed_at_utc": "2026-12-01T23:38:27+00:00",
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "index_market_audit": null,
       "reason_counts": null,
@@ -327,7 +239,7 @@
     "winamax_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-11-30T19:41:18+00:00",
+      "observed_at_utc": "2026-12-01T23:38:34+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -336,7 +248,7 @@
     "pmu_fr": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-11-30T19:41:29+00:00",
+      "observed_at_utc": "2026-12-01T23:38:43+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -345,7 +257,7 @@
     "oddschecker_badminton": {
       "status": "REJECT_HTTP_STATUS_OR_REDIRECT",
       "quote_count": 0,
-      "observed_at_utc": "2026-11-30T19:41:35+00:00",
+      "observed_at_utc": "2026-12-01T23:38:50+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -354,7 +266,7 @@
     "oddspedia_badminton": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-11-30T19:41:34+00:00",
+      "observed_at_utc": "2026-12-01T23:38:49+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -363,7 +275,7 @@
     "oddsportal_badminton": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-11-30T19:41:47+00:00",
+      "observed_at_utc": "2026-12-01T23:39:08+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
