@@ -1,6 +1,6 @@
 {
   "schema_version": "badminton_v3_2_live_v1",
-  "generated_at_utc": "2026-12-01T23:44:39.911113+00:00",
+  "generated_at_utc": "2026-12-02T00:11:40.781715+00:00",
   "policy": "MODEL_ONLY_NO_BET_NO_T0_REWRITE",
   "model": "bwf_v3_2_score_rest_live",
   "selected_variant": "elo_plus_score_rest",
@@ -60,10 +60,10 @@
   },
   "scored_match_history_freshness": {
     "latest_loaded_scored_match_day_utc": "2026-12-01",
-    "days_since_latest_scored_match": 0,
+    "days_since_latest_scored_match": 1,
     "freshness_status": "RECENT",
-    "last_7_days_count_including_today": 62,
-    "last_21_days_count_including_today": 218,
+    "last_7_days_count_including_today": 46,
+    "last_21_days_count_including_today": 180,
     "daily_loaded_scored_match_counts": [
       {
         "day_utc": "2026-12-01",
@@ -132,10 +132,6 @@
       {
         "day_utc": "2026-11-11",
         "scored_ms_matches": 36
-      },
-      {
-        "day_utc": "2026-11-10",
-        "scored_ms_matches": 38
       }
     ],
     "last_loaded_examples": [
