@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-02T02:19:29+00:00",
+  "observed_at_utc": "2026-12-02T03:26:14+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -38,7 +38,7 @@
       "resolved_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
-      "cache_age_seconds": "152",
+      "cache_age_seconds": null,
       "body_sha256": "9f96943e259ae416b9107f06409b76371634ee1ddc23290b6cd70b09fc6a6d74",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "17ba922a1c404d13f8506a0afaa8d1bea803b924819f70cd6b3dc21a72d05f3e",
+      "body_sha256": "c5726a3c65e8d2c824e9b9489ba378250118996f9ea1f746b058470d23cd8fcc",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "48d91c68a7ed3cba4d2f7936535c56e70d50347bed8fb94363f904572711ccc9",
+      "body_sha256": "97dfc0c63f76c4b9c9c6a6d7f59e5816be1c596abd62951169031949c128e862",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "222a0d5c3c8eb991f82b6f8da68337b7e2010ca6e480bcc0930e39aefd99a588",
+      "body_sha256": "3b33dff7da8c349bfbc5ed764838714f3740272d1ea2667bff46c63947261e95",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,7 +142,7 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "151",
+      "cache_age_seconds": "42",
       "body_sha256": "1826b0f41e6b8e6ceed9382323c2c81b7c4ff3f801345a01106cfb10ea3c45f1",
       "flashscore_discovery": {
         "index_match_links": [
@@ -220,7 +220,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "7d08072465ec472022b8ba49841549d1de416871d6e6cb1b7b5d39e60ec30cef",
+      "body_sha256": "6a48d3613015fa791dec1ab8edf1f71a508f11b7a0eeeb8b160910c4d4a3bba4",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
