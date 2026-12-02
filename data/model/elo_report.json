@@ -5,13 +5,13 @@
   },
   "chosen_k": 48,
   "data_quality": {
-    "archives_read": 417,
-    "clean_MS_matches": 14041,
+    "archives_read": 419,
+    "clean_MS_matches": 14073,
     "missing_player_ids": 5,
-    "no_full_score": 292,
-    "no_winner": 47,
-    "not_MS": 53638,
-    "score_not_completed": 226
+    "no_full_score": 294,
+    "no_winner": 32,
+    "not_MS": 53717,
+    "score_not_completed": 227
   },
   "discipline": "MS",
   "elo_scale": 400.0,
@@ -28,7 +28,7 @@
     "2023": 2057,
     "2024": 2023,
     "2025": 1976,
-    "2026": 1865
+    "2026": 1897
   },
   "model": "bwf_elo_ms_v0",
   "notes": [
