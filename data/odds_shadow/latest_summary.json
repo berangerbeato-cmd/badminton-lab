@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-01T23:38:21+00:00",
+  "observed_at_utc": "2026-12-02T02:16:56+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -39,7 +39,7 @@
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "58c3018ec10db4c375f3ead89d8ad24e10cce7a0f92925639498b722e4d79f0c",
+      "body_sha256": "9f96943e259ae416b9107f06409b76371634ee1ddc23290b6cd70b09fc6a6d74",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "cae42ecc2337faa5e9bcff28d6de9d079ec4405770d9201e214ba94509be271d",
+      "body_sha256": "17ba922a1c404d13f8506a0afaa8d1bea803b924819f70cd6b3dc21a72d05f3e",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "2080c48ccf7982cd575d02e593f77bd89b2153a29a35da27449503ca19ebbcbb",
+      "body_sha256": "23edbf36604e17b6762e115730cf4e85d1616ec9e8e56bbca5d11dbb64424897",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "50698b49a0265cd9e6d2c2afeb4e29919868620ff4486b209aba68e967c3077f",
+      "body_sha256": "a016c0f40232eb31f793483c0a08c1f09551182344be42f2d7c13c06f11d47e1",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "0",
-      "body_sha256": "1826b0f41e6b8e6ceed9382323c2c81b7c4ff3f801345a01106cfb10ea3c45f1",
+      "cache_age_seconds": "348",
+      "body_sha256": "be67b2491fc06ba99d1f08b356f58024bb46038ed698e010d1312a22710b3c44",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/ewe-eogene-0ri2b110/kalagotla-lokesh-reddy-4GVQJ14s/?mid=A91d9s8F",
@@ -164,7 +164,7 @@
         ],
         "index_match_link_count": 80,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nTENNIS\nRUGBY\nHANDBALL\nHOCKEY\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n02/12 ME\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\n04:30\nEwe E.\nKalagotla L. R.\n-\n-\n04:30\nSamarveer\nMariswamy R.\n-\n-\n04:40\nChoudhary M.\nRaj N.\n-\n-\n04:40\nLalthazuala H.\nMalhan R.\n-\n-\n07:00\nWu Z. Y.\nSharma L.\n-\n-\n08:00\nSubramanian S. M.\nMishra A.\n-\n-\n08:40\nTripathi A.\nWongsup In W.\n-\n-\n08:50\nRoy E.\nStephen Sam E.\n-\n-\n09:40\nChouhan R.\nAidil S.\n-\n-\n10:20\nDayanand S.\nUraiwong V.\n-\n-\n10:30\nDwi Wardoyo Ch. A.\nNguyen H. D.\n-\n-\n11:20\nChaliha O.\nNagalingam P.\n-\n-\n12:00\nMaisnam M. L.\nHuang H.\n-\n-\n13:00\nTalasila T. G. D.\nGeorge K.\n-\n-\n15:30\nSonna G.\nShashwat D.\n-\n-\n16:10\nKarunakaran S.\nHoh J.\n-\n-\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\n07:00\nKetklieng Y.\nSanthosh Ramraj R. S.\n-\n-\n07:50\nKandrapu D. E.\nKleebyeesun T.\n-\n-\n08:00\nWang P. Y.\nAndluri T. R.\n-\n-\n08:40\nSingh M.\nTatranova A.\n-\n-\n08:50\nPatri T.\nChaliha A.\n-\n-\n08:50\nTamiri S. C.\nBaruah I.\n-\n-\n09:30\nValishetty S.\nJaiswal I.\n-\n-\n09:40\nEng L. Q.\nChoeikeewong P.\n-\n-\n10:20\nSundarapandian M.\nKashyap A.\n-\n-\n11:10\nSharma T.\nBharath P.\n-\n-\n13:00\nKharb A.\nKanderi N.\n-\n-\n13:40\nBansod M.\nAzzahra N. R.\n-\n-\n14:30\nRao A.\nPhannachet P.-O.\n-\n-\n14:40\nFarooqui S. I.\nRamu R.\n-\n-\n16:20\nHemanth T.\nGupta D.\n-\n-\n17:00\nVitidsarn S.\nMir T.\n-\n-\nFlashscore Actualités\nNeymar affirme que son départ du PSG était lié à Mbappé\nPour que la Juventus atteigne la Ligue des champions, mieux vaut miser sur un sacre en Ligue Europa\nAvec un triplé de Pavlović, le Bayern écrase le Hertha pour se qualifier en 1/4 de Pokal\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\n14:30\nAmsakarunan "
+        "index_text_excerpt": "Badminton - calendriers, résultats\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nTENNIS\nRUGBY\nHANDBALL\nHOCKEY\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n02/12 ME\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\n04:30\nEwe E.\nKalagotla L. R.\n-\n-\n04:30\nSamarveer\nMariswamy R.\n-\n-\n04:40\nChoudhary M.\nRaj N.\n-\n-\n04:40\nLalthazuala H.\nMalhan R.\n-\n-\n07:00\nWu Z. Y.\nSharma L.\n-\n-\n08:00\nSubramanian S. M.\nMishra A.\n-\n-\n08:40\nTripathi A.\nWongsup In W.\n-\n-\n08:50\nRoy E.\nStephen Sam E.\n-\n-\n09:40\nChouhan R.\nAidil S.\n-\n-\n10:20\nDayanand S.\nUraiwong V.\n-\n-\n10:30\nDwi Wardoyo Ch. A.\nNguyen H. D.\n-\n-\n11:20\nChaliha O.\nNagalingam P.\n-\n-\n12:00\nMaisnam M. L.\nHuang H.\n-\n-\n13:00\nTalasila T. G. D.\nGeorge K.\n-\n-\n15:30\nSonna G.\nShashwat D.\n-\n-\n16:10\nKarunakaran S.\nHoh J.\n-\n-\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\n07:00\nKetklieng Y.\nSanthosh Ramraj R. S.\n-\n-\n07:50\nKandrapu D. E.\nKleebyeesun T.\n-\n-\n08:00\nWang P. Y.\nAndluri T. R.\n-\n-\n08:40\nSingh M.\nTatranova A.\n-\n-\n08:50\nPatri T.\nChaliha A.\n-\n-\n08:50\nTamiri S. C.\nBaruah I.\n-\n-\n09:30\nValishetty S.\nJaiswal I.\n-\n-\n09:40\nEng L. Q.\nChoeikeewong P.\n-\n-\n10:20\nSundarapandian M.\nKashyap A.\n-\n-\n11:10\nSharma T.\nBharath P.\n-\n-\n13:00\nKharb A.\nKanderi N.\n-\n-\n13:40\nBansod M.\nAzzahra N. R.\n-\n-\n14:30\nRao A.\nPhannachet P.-O.\n-\n-\n14:40\nFarooqui S. I.\nRamu R.\n-\n-\n16:20\nHemanth T.\nGupta D.\n-\n-\n17:00\nVitidsarn S.\nMir T.\n-\n-\nFlashscore Actualités\nNeymar affirme que son départ du PSG était lié à Mbappé\nPour que la Juventus atteigne la Ligue des champions, mieux vaut miser sur un sacre en Ligue Europa\nAvec un triplé de Pavlović, le Bayern écrase le Hertha pour se qualifier en 1/4 de Pokal\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOU"
       },
       "flashscore_match_audit": {
         "url": "https://www.flashscore.fr/match/badminton/shashwat-dalal-rmdChrfj/sonna-ginpaul-0zuLdanB/#/cotes/home-away/temps-regulier/",
@@ -175,11 +175,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/shashwat-dalal-rmdChrfj/sonna-ginpaul-0zuLdanB/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "76c9015061f655f4446261fac6f554326bf27dbeb52d8d0bfe2461704b3d80b9",
+        "body_sha256": "4201eee3d115d78fd551d7ecf9fad013e7a2227e0e79231f9d85a7af3423a63c",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Ginpaul Sonna - Dalal Shashwat (02/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nTENNIS\nRUGBY\nHANDBALL\nHOCKEY\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - HOMMESGUWAHATI MASTERS - 1/16 DE FINALE\nNouvelle fenêtre\n02.12.2026 15:30\nSonna G.\nBWF\n: 85.\n-\nShashwat D.\nBWF\n: 111.\n-\n02.12.2026 15:30\nRÉSUMÉ\nTÀT\nTABLEAU\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nBETR - Sign up for the #1 Super App in the US.\n18+ (19+ in AL & CO; 21+ in AZ, MA, & VA). T&C apply.\nINFORMATIONS DE MAT",
+        "text_excerpt_for_debug": "Ginpaul Sonna - Dalal Shashwat (02/12/2026)\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nTENNIS\nRUGBY\nHANDBALL\nHOCKEY\nVOLLEY\nSNOOKER\nAUTRES\nAD\nBADMINTONBWF WORLD TOUR - HOMMESGUWAHATI MASTERS - 1/16 DE FINALE\nNouvelle fenêtre\n02.12.2026 15:30\nSonna G.\nBWF\n: 85.\n-\nShashwat D.\nBWF\n: 111.\n-\n02.12.2026 15:30\nRÉSUMÉ\nTÀT\nTABLEAU\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nBETR - Sign up for the #1 Super App in the US.\n18+ (19+ in AL & CO; 21+ in AZ, MA, & VA). T&C apply.\nINFORM",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 6297,
+        "body_characters": 6320,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -220,7 +220,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "c395c28b53bfeeab2871b1b2fc259ac3b9fad2a1912745fd60dc98c8a5c37e71",
+      "body_sha256": "9c193f9ce737a4406d2ec21cf2db3fd28ca2bd25199167a08a9173179450303b",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
