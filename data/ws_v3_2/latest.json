@@ -1,5 +1,5 @@
 {
-  "asof_utc": "2026-12-03T04:45:06.083270+00:00",
+  "asof_utc": "2026-12-03T12:05:31.568700+00:00",
   "discipline": "WS",
   "model_id": "75bec879527c6fd8",
   "quality": {
@@ -11,8 +11,9 @@
       "abnormal_status": 360,
       "incomplete_score": 2,
       "missing_player_ids": 5,
-      "no_winner": 11,
-      "invalid_game_score": 71
+      "no_winner": 10,
+      "invalid_game_score": 71,
+      "outside_asof_window": 1
     },
     "players": 1235,
     "tournaments": 333,

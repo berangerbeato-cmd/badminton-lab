@@ -7,8 +7,9 @@
     "abnormal_status": 360,
     "incomplete_score": 2,
     "missing_player_ids": 5,
-    "no_winner": 11,
-    "invalid_game_score": 71
+    "no_winner": 10,
+    "invalid_game_score": 71,
+    "outside_asof_window": 1
   },
   "players": 1235,
   "tournaments": 333,
