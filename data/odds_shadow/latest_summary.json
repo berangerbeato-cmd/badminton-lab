@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-03T04:46:01+00:00",
+  "observed_at_utc": "2026-12-03T07:10:00+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "2ff19678a76639c123cd00cb117fe8742b24fe03e98c0b01ac2b0d3db88f48d5",
+      "body_sha256": "e5a03467903970dbb971362a344bb592a0f83fe781a48ab3f13f0d7b061166ca",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "ba1c1d532d537236e01ad91512decc0715d38f991a09bf4bdf7272cf7c27cb40",
+      "body_sha256": "e81c9c54cb78738a327f06f9d1c773649714e065104df500aca4fc97e0b0c5d4",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "0e7a32fb5017e304188257062f59ab1424d9b84c979eb6d393ae7ceb624045b6",
+      "body_sha256": "f9bf78364b32a4522587da9bccf3759479c20e75cf1adad2faa4d28a98d923c8",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "0",
-      "body_sha256": "ef896432b9b0b72ff33b1836c54a6afbb186acee3c7425706a1b68f4dfd07edb",
+      "cache_age_seconds": "129",
+      "body_sha256": "bebb5d2e5cc759b14446a2aa8a16336917973f1112396ad48c5037ab8ce00fd6",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/prannoy-h-s-25a8ZBnU/wu-zhe-ying-rqMHEfvJ/?mid=ClSTWJlI",
@@ -164,7 +164,7 @@
         ],
         "index_match_link_count": 40,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n03/12 JE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\n08:20\nPrannoy H. S.\nWu Z. Y.\n-\n-\n09:20\nCheam J. W.\nWongsup In W.\n-\n-\n09:20\nKalagotla L. R.\nSubramanian S. M.\n-\n-\n10:00\nDayanand S.\nDwi Wardoyo Ch. A.\n-\n-\n10:10\nNagalingam P.\nTalasila T. G. D.\n-\n-\n10:50\nChouhan R.\nRoy E.\n-\n-\n10:50\nShettigar P.\nHuang H.\n-\n-\n11:40\nSonna G.\nMerkle A.\n-\n-\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\n07:40\nKleebyeesun T.\nKetklieng Y.\n-\n-\n09:10\nAndluri T. R.\nBaruah I.\n-\n-\n09:10\nKharb A.\nFarooqui S. I.\n-\n-\n09:10\nTatranova A.\nJaiswal I.\n-\n-\n10:00\nChoeikeewong P.\nChaliha A.\n-\n-\n10:00\nSharma T.\nKashyap A.\n-\n-\n10:10\nBansod M.\nPhannachet P.-O.\n-\n-\n11:00\nHemanth T.\nVitidsarn S.\n-\n-\nFlashscore Actualités\nPlus de peur que de mal pour Lamine Yamal, sorti sur blessure face à l'Atlético\nLe Barça remporte le choc face à l'Atlético de Madrid, mais perd Lamine Yamal sur blessure\nArsenal laisse filer des points, Brentford arrache un match nul au terme d’un combat acharné\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nNa S. S.\nWang C.\nGaraga P.\nKrishnamurthy Roy P.\nKoh E.\nWong J. H. H.\nCharoenkitamorn C.\nThongsa-Nga W.\nMadee T.\nThongkham P.\nArigela B. R.\nGobburu V. T.\nCattoen M.\nRenoir L.\nLai P. Y.\nTsai F. C.\nAdam E.\nRossi L.\nWei C. W.\nYang P. C.\nAmsakarunan H.\nM.R. Arjun\nHarper R.\nWakefield H.\nArif J.\nHaikal M.\nBegga N.\nDeschamp G.\nDoddavarapu A. R.\nPochana A.\nButler O.\nJones S.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nSingh S.\nThaker R.\nKonjengbam P.\nMishra S.\nHiramoto R.\nShida C.\nKamata N.\nTaguchi M.\nAia"
+        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n03/12 JE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\n1. set\nPrannoy H. S.\nWu Z. Y.\n0\n0\n5\n3\n09:20\nCheam J. W.\nWongsup In W.\n-\n-\n09:20\nKalagotla L. R.\nSubramanian S. M.\n-\n-\n10:00\nDayanand S.\nDwi Wardoyo Ch. A.\n-\n-\n10:10\nNagalingam P.\nTalasila T. G. D.\n-\n-\n10:50\nChouhan R.\nRoy E.\n-\n-\n10:50\nShettigar P.\nHuang H.\n-\n-\n11:40\nSonna G.\nMerkle A.\n-\n-\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\n2. set\nKleebyeesun T.\nKetklieng Y.\n0\n1\n14\n21\n18\n18\n09:10\nAndluri T. R.\nBaruah I.\n-\n-\n09:10\nKharb A.\nFarooqui S. I.\n-\n-\n09:10\nTatranova A.\nJaiswal I.\n-\n-\n10:00\nChoeikeewong P.\nChaliha A.\n-\n-\n10:00\nSharma T.\nKashyap A.\n-\n-\n10:10\nBansod M.\nPhannachet P.-O.\n-\n-\n11:00\nHemanth T.\nVitidsarn S.\n-\n-\nFlashscore Actualités\nPlus de peur que de mal pour Lamine Yamal, sorti sur blessure face à l'Atlético\nLe Barça remporte le choc face à l'Atlético de Madrid, mais perd Lamine Yamal sur blessure\nArsenal laisse filer des points, Brentford arrache un match nul au terme d’un combat acharné\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nNa S. S.\nWang C.\nGaraga P.\nKrishnamurthy Roy P.\nKoh E.\nWong J. H. H.\nCharoenkitamorn C.\nThongsa-Nga W.\nMadee T.\nThongkham P.\nArigela B. R.\nGobburu V. T.\nCattoen M.\nRenoir L.\nLai P. Y.\nTsai F. C.\nAdam E.\nRossi L.\nWei C. W.\nYang P. C.\nAmsakarunan H.\nM.R. Arjun\nHarper R.\nWakefield H.\nArif J.\nHaikal M.\nBegga N.\nDeschamp G.\nDoddavarapu A. R.\nPochana A.\nButler O.\nJones S.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nSingh S.\nThaker R.\nKonjengbam P.\nMishra S.\nHiramoto R.\nShida C.\nKamata"
       },
       "flashscore_match_audit": {
         "url": "https://www.flashscore.fr/match/badminton/bansod-malvika-0hJCdDFe/phannachet-passa-orn-KzftZDjL/#/cotes/home-away/temps-regulier/",
@@ -175,11 +175,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/bansod-malvika-0hJCdDFe/phannachet-passa-orn-KzftZDjL/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "c339c03a5bf88e0c199bd993b17250e24312b1e5160823da091c6752b385f6ca",
+        "body_sha256": "c439686d1e6c2c43ccbe4302d312a49710072f97a8f7e7cafaa51dab96012646",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Malvika Bansod - Passa-Orn Phannachet (03/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESGUWAHATI MASTERS - 1/8 DE FINALE\nNouvelle fenêtre\n03.12.2026 10:10\nBansod M.\nBWF\n: 49.\n-\nSTREAM\nPhannachet P.-O.\nBWF\n: 92.\n-\n03.12.2026 10:10\nRÉSUMÉ\nTÀT\nTABLEAU\nCOTES\nHOME/AWAY\n1\n2\n-\n-\nLIVE STREAM\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nBETR - Sign up for the #1 Super App in the US.\n18+ (19+ in AL & CO; 21+ in AZ, MA, & VA). ",
+        "text_excerpt_for_debug": "Malvika Bansod - Passa-Orn Phannachet (03/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESGUWAHATI MASTERS - 1/8 DE FINALE\nNouvelle fenêtre\n03.12.2026 10:10\nBansod M.\nBWF\n: 49.\n-\nPhannachet P.-O.\nBWF\n: 92.\n-\n03.12.2026 10:10\nRÉSUMÉ\nTÀT\nTABLEAU\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\nINFORMATIONS DE MATCH\nSTADE:\nIndoor Stadium Sarusajai Sports Complex\n (Guwahati)\nFORME\nBansod M.\n?\nV\nD\nD\nV\nD\nPhannachet P.-O.\n?\nV\nD\nD\nV\nD\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nTOURNOIS ACTUELS\nBWF WT Guwahati Masters Hommes\nBWF WT Guwahati Masters Femmes\nBWF WT Guwahati Masters Doubles Hommes\nBWF WT Guwahati Masters Doubles Femmes\nBWF WT Guwahati Masters Doubles Mixtes\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nSuivez Malvika Bansod - Passa-Orn Phannachet le 03/12/2026 en direct, les derniers résultats de Malvika Bansod, les actualités",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 6366,
+        "body_characters": 5120,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -193,19 +193,10 @@
           "2",
           "-",
           "-",
-          "LIVE STREAM",
-          "-",
-          "-",
-          "-",
-          "-",
-          "-",
-          "-",
-          "-",
-          "-",
           "-",
           "-"
         ],
-        "odds_section_dash_count": 12,
+        "odds_section_dash_count": 4,
         "odds_section_decimal_prices": [],
         "odds_section_placeholder_only": true,
         "odds_section_bookmaker_names": [],
@@ -213,15 +204,15 @@
       }
     },
     "oddsportal_badminton": {
-      "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
+      "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quotes": 0,
-      "robots_status": "ROBOTS_HTTP_429",
-      "http_status": null,
-      "resolved_url": null,
+      "robots_status": "ALLOWED_BY_ROBOTS",
+      "http_status": 200,
+      "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": null,
-      "body_sha256": null,
+      "cache_age_seconds": "109",
+      "body_sha256": "e5c01cb2d92cc1a80ba9f2b9f777e48cf8cc3e393e438189da2db73c722b4eb8",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
