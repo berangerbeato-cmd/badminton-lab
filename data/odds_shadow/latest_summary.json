@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-03T07:10:00+00:00",
+  "observed_at_utc": "2026-12-03T07:12:44+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "f9bf78364b32a4522587da9bccf3759479c20e75cf1adad2faa4d28a98d923c8",
+      "body_sha256": "a17402fc976396a2f1a315ac148119e76713cccc95903b6529c1e42a1155acff",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "129",
-      "body_sha256": "bebb5d2e5cc759b14446a2aa8a16336917973f1112396ad48c5037ab8ce00fd6",
+      "cache_age_seconds": "289",
+      "body_sha256": "946c35c5e6b0b2fdbac590accecb74641718184450ca7132b57f7ee2086d7ddd",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/prannoy-h-s-25a8ZBnU/wu-zhe-ying-rqMHEfvJ/?mid=ClSTWJlI",
@@ -164,7 +164,7 @@
         ],
         "index_match_link_count": 40,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n03/12 JE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\n1. set\nPrannoy H. S.\nWu Z. Y.\n0\n0\n5\n3\n09:20\nCheam J. W.\nWongsup In W.\n-\n-\n09:20\nKalagotla L. R.\nSubramanian S. M.\n-\n-\n10:00\nDayanand S.\nDwi Wardoyo Ch. A.\n-\n-\n10:10\nNagalingam P.\nTalasila T. G. D.\n-\n-\n10:50\nChouhan R.\nRoy E.\n-\n-\n10:50\nShettigar P.\nHuang H.\n-\n-\n11:40\nSonna G.\nMerkle A.\n-\n-\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\n2. set\nKleebyeesun T.\nKetklieng Y.\n0\n1\n14\n21\n18\n18\n09:10\nAndluri T. R.\nBaruah I.\n-\n-\n09:10\nKharb A.\nFarooqui S. I.\n-\n-\n09:10\nTatranova A.\nJaiswal I.\n-\n-\n10:00\nChoeikeewong P.\nChaliha A.\n-\n-\n10:00\nSharma T.\nKashyap A.\n-\n-\n10:10\nBansod M.\nPhannachet P.-O.\n-\n-\n11:00\nHemanth T.\nVitidsarn S.\n-\n-\nFlashscore Actualités\nPlus de peur que de mal pour Lamine Yamal, sorti sur blessure face à l'Atlético\nLe Barça remporte le choc face à l'Atlético de Madrid, mais perd Lamine Yamal sur blessure\nArsenal laisse filer des points, Brentford arrache un match nul au terme d’un combat acharné\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nNa S. S.\nWang C.\nGaraga P.\nKrishnamurthy Roy P.\nKoh E.\nWong J. H. H.\nCharoenkitamorn C.\nThongsa-Nga W.\nMadee T.\nThongkham P.\nArigela B. R.\nGobburu V. T.\nCattoen M.\nRenoir L.\nLai P. Y.\nTsai F. C.\nAdam E.\nRossi L.\nWei C. W.\nYang P. C.\nAmsakarunan H.\nM.R. Arjun\nHarper R.\nWakefield H.\nArif J.\nHaikal M.\nBegga N.\nDeschamp G.\nDoddavarapu A. R.\nPochana A.\nButler O.\nJones S.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nSingh S.\nThaker R.\nKonjengbam P.\nMishra S.\nHiramoto R.\nShida C.\nKamata"
+        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n03/12 JE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\n1. set\nPrannoy H. S.\nWu Z. Y.\n0\n0\n10\n6\n09:20\nCheam J. W.\nWongsup In W.\n-\n-\n09:20\nKalagotla L. R.\nSubramanian S. M.\n-\n-\n10:00\nDayanand S.\nDwi Wardoyo Ch. A.\n-\n-\n10:10\nNagalingam P.\nTalasila T. G. D.\n-\n-\n10:50\nChouhan R.\nRoy E.\n-\n-\n10:50\nShettigar P.\nHuang H.\n-\n-\n11:40\nSonna G.\nMerkle A.\n-\n-\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\n3. set\nKleebyeesun T.\nKetklieng Y.\n1\n1\n14\n21\n21\n18\n0\n0\n09:10\nAndluri T. R.\nBaruah I.\n-\n-\n09:10\nKharb A.\nFarooqui S. I.\n-\n-\n09:10\nTatranova A.\nJaiswal I.\n-\n-\n10:00\nChoeikeewong P.\nChaliha A.\n-\n-\n10:00\nSharma T.\nKashyap A.\n-\n-\n10:10\nBansod M.\nPhannachet P.-O.\n-\n-\n11:00\nHemanth T.\nVitidsarn S.\n-\n-\nFlashscore Actualités\nPlus de peur que de mal pour Lamine Yamal, sorti sur blessure face à l'Atlético\nLe Barça remporte le choc face à l'Atlético de Madrid, mais perd Lamine Yamal sur blessure\nArsenal laisse filer des points, Brentford arrache un match nul au terme d’un combat acharné\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nNa S. S.\nWang C.\nGaraga P.\nKrishnamurthy Roy P.\nKoh E.\nWong J. H. H.\nCharoenkitamorn C.\nThongsa-Nga W.\nMadee T.\nThongkham P.\nArigela B. R.\nGobburu V. T.\nCattoen M.\nRenoir L.\nLai P. Y.\nTsai F. C.\nAdam E.\nRossi L.\nWei C. W.\nYang P. C.\nAmsakarunan H.\nM.R. Arjun\nHarper R.\nWakefield H.\nArif J.\nHaikal M.\nBegga N.\nDeschamp G.\nDoddavarapu A. R.\nPochana A.\nButler O.\nJones S.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nSingh S.\nThaker R.\nKonjengbam P.\nMishra S.\nHiramoto R.\nShida C.\nK"
       },
       "flashscore_match_audit": {
         "url": "https://www.flashscore.fr/match/badminton/bansod-malvika-0hJCdDFe/phannachet-passa-orn-KzftZDjL/#/cotes/home-away/temps-regulier/",
@@ -211,8 +211,8 @@
       "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "109",
-      "body_sha256": "e5c01cb2d92cc1a80ba9f2b9f777e48cf8cc3e393e438189da2db73c722b4eb8",
+      "cache_age_seconds": "0",
+      "body_sha256": "05742d29b65d3f4fc91c8efb5ec62e5c4228f3c3825cd172738335c103d80ada",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
