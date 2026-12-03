@@ -1,17 +1,17 @@
 {
-  "asof_utc": "2026-12-02T07:19:18.620825+00:00",
+  "asof_utc": "2026-12-03T04:45:06.083270+00:00",
   "discipline": "WS",
   "model_id": "75bec879527c6fd8",
   "quality": {
-    "asof_exclusive": "2026-12-02",
+    "asof_exclusive": "2026-12-03",
     "archives": 419,
-    "raw_ws": 11887,
-    "valid_ws": 11430,
+    "raw_ws": 11895,
+    "valid_ws": 11446,
     "rejected": {
       "abnormal_status": 360,
       "incomplete_score": 2,
       "missing_player_ids": 5,
-      "no_winner": 19,
+      "no_winner": 11,
       "invalid_game_score": 71
     },
     "players": 1235,
@@ -25,7 +25,7 @@
       "2023": 1602,
       "2024": 1622,
       "2025": 1627,
-      "2026": 1590
+      "2026": 1606
     },
     "months": {
       "2018-01": 123,
@@ -124,9 +124,9 @@
       "2026-09": 147,
       "2026-10": 212,
       "2026-11": 177,
-      "2026-12": 12
+      "2026-12": 28
     },
-    "latest_match": "2026-12-01",
+    "latest_match": "2026-12-02",
     "missing_indexed_elite": [
       {
         "id": 5410,
@@ -205,6 +205,12 @@
         "name": "SYOG2026",
         "start": "2026-11-01 00:00:00",
         "category": "Grade 1 – Individual Tournaments"
+      },
+      {
+        "id": 6129,
+        "name": "2027 European Mixed Team Championships Qualification",
+        "start": "2026-12-02 00:00:00",
+        "category": "Continental Team Championships"
       }
     ],
     "completeness": "UNPROVEN: indexed missing archives may include cancellations; cache is not the complete calendar",
