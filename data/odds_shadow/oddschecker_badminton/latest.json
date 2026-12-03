@@ -1,11 +1,11 @@
 {
-  "body_sha256": "a17402fc976396a2f1a315ac148119e76713cccc95903b6529c1e42a1155acff",
+  "body_sha256": "0c18f5e6afbc8264525b5be87e81d197fb29827e682622223a5f908d11cffbe6",
   "bookmaker_price_updated_at": null,
   "cache_age_seconds": null,
-  "finished_at_utc": "2026-12-03T07:13:18+00:00",
+  "finished_at_utc": "2026-12-03T08:09:08+00:00",
   "http_status": 403,
   "notes": "Timestamp of reading is NOT bookmaker's price update timestamp.",
-  "observed_at_utc": "2026-12-03T07:13:15+00:00",
+  "observed_at_utc": "2026-12-03T08:09:06+00:00",
   "operator": "Oddschecker (aggregator)",
   "operator_kind": "AGGREGATOR_AUDIT_ONLY",
   "public_badminton_event_links": [],
@@ -14,10 +14,10 @@
   "resolved_url": "https://www.oddschecker.com/badminton",
   "robots_status": "ALLOWED_BY_ROBOTS",
   "screenshot_error": null,
-  "server_date": "Thu, 03 Dec 2026 07:13:16 GMT",
+  "server_date": "Thu, 03 Dec 2026 08:09:06 GMT",
   "source_key": "oddschecker_badminton",
   "source_url": "https://www.oddschecker.com/badminton",
   "status": "REJECT_HTTP_STATUS_OR_REDIRECT",
-  "text_excerpt_for_debug": "Sorry, you have been blocked\nYou are unable to access oddschecker.com\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a640c48c3cb40ccf • Your IP: Click to reveal • Performance & security by Cloudflare",
+  "text_excerpt_for_debug": "Sorry, you have been blocked\nYou are unable to access oddschecker.com\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6411657bfedf90b • Your IP: Click to reveal • Performance & security by Cloudflare",
   "validation": "SHADOW_ONLY_NO_BET_NO_SHEETS_WRITE"
 }

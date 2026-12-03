@@ -1,9 +1,9 @@
 {
   "snapshot_age_hours": 0.0,
   "snapshot_freshness": "FRESH",
-  "generated_at_utc": "2026-12-03T07:13:41+00:00",
+  "generated_at_utc": "2026-12-03T08:09:28+00:00",
   "policy": "RESEARCH_ONLY_NO_BET",
-  "model_fixtures": 8,
+  "model_fixtures": 7,
   "public_quotes": 0,
   "unique_matched_fixtures": 0,
   "matched_bookmaker_observations": 0,
