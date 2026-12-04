@@ -6,11 +6,11 @@
   "chosen_k": 48,
   "data_quality": {
     "archives_read": 419,
-    "clean_MS_matches": 14092,
+    "clean_MS_matches": 14104,
     "missing_player_ids": 5,
     "no_full_score": 294,
-    "no_winner": 20,
-    "not_MS": 53794,
+    "no_winner": 14,
+    "not_MS": 53893,
     "score_not_completed": 228
   },
   "discipline": "MS",
@@ -28,7 +28,7 @@
     "2023": 2057,
     "2024": 2023,
     "2025": 1976,
-    "2026": 1916
+    "2026": 1928
   },
   "model": "bwf_elo_ms_v0",
   "notes": [
