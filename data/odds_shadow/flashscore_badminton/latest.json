@@ -1,10 +1,10 @@
 {
   "audit_only_stale_content_allowed": true,
   "audit_warning": "Diagnostic only; no bookmaker prices are extracted or accepted.",
-  "body_sha256": "aeddec1592eafcd70db6cb3341ba11a4ee4d412d40bc5728a577edef7bb5ea9e",
+  "body_sha256": "f20ea0b52c94e8615e59fe887e3bc24bbd068a3d60dc14341c7f76b9cf8e763e",
   "bookmaker_price_updated_at": null,
-  "cache_age_seconds": "208",
-  "finished_at_utc": "2026-12-04T14:35:46+00:00",
+  "cache_age_seconds": "245",
+  "finished_at_utc": "2026-12-04T16:59:11+00:00",
   "flashscore_discovery": {
     "index_match_link_count": 20,
     "index_match_links": [
@@ -25,13 +25,13 @@
       "https://www.flashscore.fr/match/badminton/2gH1Qe5d/"
     ],
     "index_ms_context_visible": true,
-    "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n04/12 VE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nSubramanian S. M.\nChouhan R.\n0\n2\n14\n21\n13\n21\nTerminé\nWu Z. Y.\nCheam J. W.\n0\n2\n18\n21\n16\n21\nTerminé\nDwi Wardoyo Ch. A.\nTalasila T. G. D.\n2\n1\n11\n21\n24\n22\n21\n8\nTerminé\nShettigar P.\nMerkle A.\n0\n2\n19\n21\n19\n21\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nKetklieng Y.\nBaruah I.\n0\n2\n15\n21\n19\n21\nTerminé\nJaiswal I.\nChaliha A.\n2\n1\n21\n11\n14\n21\n21\n18\nTerminé\nKharb A.\nVitidsarn S.\n2\n0\n21\n16\n21\n13\nTerminé\nSharma T.\nBansod M.\n2\n1\n21\n11\n16\n21\n21\n10\nFlashscore Actualités\nRecord du monde pour Léon Marchand, et argent pour le relais 4x200 m nage libre français !\nInterview Flashscore - Eric Blahic, sélectionneur du Maroc, raconte ses retrouvailles avec les Bleues : \"J'ai reçu quelques messages...\"\nOcéane Michelon sur le podium du sprint d'Hochfilzen, Lisa Vittozzi arrache la victoire\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nWei C. W.\nYang P. C.\nArigela B. R.\nGobburu V. T.\n2\n0\n21\n9\n22\n20\nButler O.\nJones S.\nCharoenkitamorn C.\nThongsa-Nga W.\nNa S. S.\nWang C.\nLai P. Y.\nTsai F. C.\nAmsakarunan H.\nM.R. Arjun\nArif J.\nHaikal M.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nKonjengbam P.\nMishra S.\nLambert M.\nPognante C.\nMijad H.\nTungkasatan N.\nKamata N.\nTaguchi M.\nAiamvareesrisakul P.\nJanpeng S.\nSunil Oasis N. S. O.\nViswanath Sri V.\nKelly S.\nTolman L.\nHara N.\nKiyose R.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nAlimov R.\nDavletova A.\nBegga N.\nJacob E.\nHemming C.\nVan L"
+    "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n04/12 VE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nSubramanian S. M.\nChouhan R.\n0\n2\n14\n21\n13\n21\nTerminé\nWu Z. Y.\nCheam J. W.\n0\n2\n18\n21\n16\n21\nTerminé\nDwi Wardoyo Ch. A.\nTalasila T. G. D.\n2\n1\n11\n21\n24\n22\n21\n8\nTerminé\nShettigar P.\nMerkle A.\n0\n2\n19\n21\n19\n21\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nKetklieng Y.\nBaruah I.\n0\n2\n15\n21\n19\n21\nTerminé\nJaiswal I.\nChaliha A.\n2\n1\n21\n11\n14\n21\n21\n18\nTerminé\nKharb A.\nVitidsarn S.\n2\n0\n21\n16\n21\n13\nTerminé\nSharma T.\nBansod M.\n2\n1\n21\n11\n16\n21\n21\n10\nFlashscore Actualités\nL'équipe de France U17 arrache sa place en quarts de la Coupe du monde dans les arrêts de jeu\nRecord du monde pour Léon Marchand, et argent pour le relais 4x200 m nage libre français !\nInterview Flashscore - Eric Blahic, sélectionneur du Maroc, raconte ses retrouvailles avec les Bleues : \"J'ai reçu quelques messages...\"\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nWei C. W.\nYang P. C.\nArigela B. R.\nGobburu V. T.\n2\n0\n21\n9\n22\n20\nButler O.\nJones S.\nCharoenkitamorn C.\nThongsa-Nga W.\nNa S. S.\nWang C.\nLai P. Y.\nTsai F. C.\nAmsakarunan H.\nM.R. Arjun\nArif J.\nHaikal M.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nKonjengbam P.\nMishra S.\nLambert M.\nPognante C.\nMijad H.\nTungkasatan N.\nKamata N.\nTaguchi M.\nAiamvareesrisakul P.\nJanpeng S.\nSunil Oasis N. S. O.\nViswanath Sri V.\nKelly S.\nTolman L.\nHara N.\nKiyose R.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nAlimov R.\nDavletova A.\nBegga N.\nJacob E.\nHemming C."
   },
   "flashscore_match_audit": {
     "appears_doubles": false,
     "appears_mens_singles": false,
-    "body_characters": 6258,
-    "body_sha256": "091db1f72a3099cdfa9c3c6d88d0aad3e4d253a157d43436c2f18689af7dc35a",
+    "body_characters": 5130,
+    "body_sha256": "63abff59b34112b8b2eefc528f5a2491cf12731b96cc18b76f3ace06f4a68b59",
     "candidate_from_index": true,
     "candidate_selection": "last_named_public_link_not_verified_upcoming",
     "comparison_block_reason": "ODDS_SECTION_PLACEHOLDERS",
@@ -41,18 +41,12 @@
     "http_status": 200,
     "match_finished": false,
     "odds_section_bookmaker_names": [],
-    "odds_section_dash_count": 10,
+    "odds_section_dash_count": 4,
     "odds_section_decimal_prices": [],
     "odds_section_lines": [
       "HOME/AWAY",
       "1",
       "2",
-      "-",
-      "-",
-      "-",
-      "-",
-      "-",
-      "-",
       "-",
       "-",
       "-",
@@ -66,12 +60,12 @@
     "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
     "screenshot_error": null,
     "status": "PUBLIC_MATCH_PAGE_REACHABLE_AUDIT_ONLY",
-    "text_excerpt_for_debug": "Tanvi Sharma - Malvika Bansod (04/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESGUWAHATI MASTERS - QUARTS DE FINALE\nNouvelle fenêtre\n04.12.2026 13:20\nSharma T.\nBWF\n: 20.\n2\n-\n1\nTERMINÉ\nBansod M.\nBWF\n: 49.\n2\n-\n1\nTERMINÉ\nMATCH\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nSharma T.\n2\n21\n16\n21\nBansod M.\n1\n11\n21\n10\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBetMGM - Up to $1,500 Back in Bonus Bets\nGAMBLING PROBLEM? 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. 1-800-BETS-OFF (IA), New customers only. T&C apply Must opt-in and wager $10+ cash on any market to receive $50 in Bonus Bets each day for your first 5 days\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nLIVE STREAMING\nPublicité\nbe",
+    "text_excerpt_for_debug": "Tanvi Sharma - Malvika Bansod (04/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESGUWAHATI MASTERS - QUARTS DE FINALE\nNouvelle fenêtre\n04.12.2026 13:20\nSharma T.\nBWF\n: 20.\n2\n-\n1\nTERMINÉ\nBansod M.\nBWF\n: 49.\n2\n-\n1\nTERMINÉ\nMATCH\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nSharma T.\n2\n21\n16\n21\nBansod M.\n1\n11\n21\n10\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\nINFORMATIONS DE MATCH\nSTADE:\nIndoor Stadium Sarusajai Sports Complex\n (Guwahati)\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nTOURNOIS ACTUELS\nBWF WT Guwahati Masters Hommes\nBWF WT Guwahati Masters Femmes\nBWF WT Guwahati Masters Doubles Hommes\nBWF WT Guwahati Masters Doubles Femmes\nBWF WT Guwahati Masters Doubles Mixtes\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nSuivez les informations du match Tanvi Sharma - Malvika Bansod le 04/12/2026, les derniers résultats de Tanvi Sha",
     "url": "https://www.flashscore.fr/match/badminton/bansod-malvika-0hJCdDFe/sharma-tanvi-YyRHUU6C/#/cotes/home-away/temps-regulier/"
   },
   "http_status": 200,
   "notes": "Timestamp of reading is NOT bookmaker's price update timestamp.",
-  "observed_at_utc": "2026-12-04T14:35:32+00:00",
+  "observed_at_utc": "2026-12-04T16:59:00+00:00",
   "operator": "Flashscore (aggregator)",
   "operator_kind": "AGGREGATOR_AUDIT_ONLY",
   "public_badminton_event_links": [],
@@ -80,10 +74,10 @@
   "resolved_url": "https://www.flashscore.fr/badminton/",
   "robots_status": "ALLOWED_BY_ROBOTS",
   "screenshot_error": null,
-  "server_date": "Fri, 04 Dec 2026 14:35:34 GMT",
+  "server_date": "Fri, 04 Dec 2026 16:59:01 GMT",
   "source_key": "flashscore_badminton",
   "source_url": "https://www.flashscore.fr/badminton/",
   "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
-  "text_excerpt_for_debug": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n04/12 VE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nSubramanian S. M.\nChouhan R.\n0\n2\n14\n21\n13\n21\nTerminé\nWu Z. Y.\nCheam J. W.\n0\n2\n18\n21\n16\n21\nTerminé\nDwi Wardoyo Ch. A.\nTalasila T. G. D.\n2\n1\n11\n21\n24\n22\n21\n8\nTerminé\nShettigar P.\nMerkle A.\n0\n2\n19\n21\n19\n21\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nKetklieng Y.\nBaruah I.\n0\n2\n15\n21\n19\n21\nTerminé\nJaiswal I.\nChaliha A.\n2\n1\n21\n11\n14\n21\n21\n18\nTerminé\nKharb A.\nVitidsarn S.\n2\n0\n21\n16\n21\n13\nTerminé\nSharma T.\nBansod M.\n2\n1\n21\n11\n16\n21\n21\n10\nFlashscore Actualités\nRecord du monde pour Léon Marchand, et argent pour le relais 4x200 m nage libre français !\nInterview Flashscore - Eric Blahic, sélectionneur du Maroc, raconte ses retrouvailles avec les Bleues : \"J'ai reçu quelques messages...\"\nOcéane Michelon sur le podium du sprint d'Hochfilzen, Lisa Vittozzi arrache la victoire\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nWei C. W.\nYang P. C.\nArigela B. R.\nGobburu V. T.\n2\n0\n21\n9\n22\n20\nButler O.\nJones S.\nCharoenkitamorn C.\nThongsa-Nga W.\nNa S. S.\nWang C.\nLai P. Y.\nTsai F. C.\nAmsakarunan H.\nM.R. Arjun\nArif J.\nHaikal M.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nKonjengbam P.\nMishra S.\nLambert M.\nPognante C.\nMijad H.\nTungkasatan N.\nKamata N.\nTaguchi M.\nAiamvareesrisakul P.\nJanpeng S",
+  "text_excerpt_for_debug": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n04/12 VE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nSubramanian S. M.\nChouhan R.\n0\n2\n14\n21\n13\n21\nTerminé\nWu Z. Y.\nCheam J. W.\n0\n2\n18\n21\n16\n21\nTerminé\nDwi Wardoyo Ch. A.\nTalasila T. G. D.\n2\n1\n11\n21\n24\n22\n21\n8\nTerminé\nShettigar P.\nMerkle A.\n0\n2\n19\n21\n19\n21\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nKetklieng Y.\nBaruah I.\n0\n2\n15\n21\n19\n21\nTerminé\nJaiswal I.\nChaliha A.\n2\n1\n21\n11\n14\n21\n21\n18\nTerminé\nKharb A.\nVitidsarn S.\n2\n0\n21\n16\n21\n13\nTerminé\nSharma T.\nBansod M.\n2\n1\n21\n11\n16\n21\n21\n10\nFlashscore Actualités\nL'équipe de France U17 arrache sa place en quarts de la Coupe du monde dans les arrêts de jeu\nRecord du monde pour Léon Marchand, et argent pour le relais 4x200 m nage libre français !\nInterview Flashscore - Eric Blahic, sélectionneur du Maroc, raconte ses retrouvailles avec les Bleues : \"J'ai reçu quelques messages...\"\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nWei C. W.\nYang P. C.\nArigela B. R.\nGobburu V. T.\n2\n0\n21\n9\n22\n20\nButler O.\nJones S.\nCharoenkitamorn C.\nThongsa-Nga W.\nNa S. S.\nWang C.\nLai P. Y.\nTsai F. C.\nAmsakarunan H.\nM.R. Arjun\nArif J.\nHaikal M.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nKonjengbam P.\nMishra S.\nLambert M.\nPognante C.\nMijad H.\nTungkasatan N.\nKamata N.\nTaguchi M.\nAiamvareesrisakul P.\nJan",
   "validation": "SHADOW_ONLY_NO_BET_NO_SHEETS_WRITE"
 }

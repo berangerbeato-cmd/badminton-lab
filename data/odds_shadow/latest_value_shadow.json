@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T06:51:43+00:00",
+  "generated_at_utc": "2026-12-04T16:59:21+00:00",
   "matched_fixtures_count": 0,
   "matches": [],
   "model_snapshot": "data/model/snapshots/2026-12-04.csv",
@@ -9,9 +9,9 @@
   "operator": "Unibet.fr",
   "policy": "NO_BET_SHADOW_ONLY_NO_SHEETS_WRITE",
   "rejections": {},
-  "source_archive": "data/odds_shadow/unibet_fr/2026-12-04T065052Z.json",
-  "source_observed_at_utc": "2026-12-04T06:50:54+00:00",
+  "source_archive": "data/odds_shadow/unibet_fr/2026-12-04T165824Z.json",
+  "source_observed_at_utc": "2026-12-04T16:58:26+00:00",
   "source_quotes_count": 0,
-  "source_sha256": "937053959b134e90d6af52a08c589f5acf0d75ad35cde5afb3cd494e0ce97cd0",
+  "source_sha256": "1d1b9f1383c39240573a22f2df606a90d5f6c921aacdb006b25ca34449cdd661",
   "status": "SOURCE_NOT_READY"
 }
