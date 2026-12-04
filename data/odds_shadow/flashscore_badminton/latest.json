@@ -3,8 +3,8 @@
   "audit_warning": "Diagnostic only; no bookmaker prices are extracted or accepted.",
   "body_sha256": "f20ea0b52c94e8615e59fe887e3bc24bbd068a3d60dc14341c7f76b9cf8e763e",
   "bookmaker_price_updated_at": null,
-  "cache_age_seconds": "245",
-  "finished_at_utc": "2026-12-04T16:59:11+00:00",
+  "cache_age_seconds": "0",
+  "finished_at_utc": "2026-12-04T17:01:19+00:00",
   "flashscore_discovery": {
     "index_match_link_count": 20,
     "index_match_links": [
@@ -65,7 +65,7 @@
   },
   "http_status": 200,
   "notes": "Timestamp of reading is NOT bookmaker's price update timestamp.",
-  "observed_at_utc": "2026-12-04T16:59:00+00:00",
+  "observed_at_utc": "2026-12-04T17:01:05+00:00",
   "operator": "Flashscore (aggregator)",
   "operator_kind": "AGGREGATOR_AUDIT_ONLY",
   "public_badminton_event_links": [],
@@ -74,7 +74,7 @@
   "resolved_url": "https://www.flashscore.fr/badminton/",
   "robots_status": "ALLOWED_BY_ROBOTS",
   "screenshot_error": null,
-  "server_date": "Fri, 04 Dec 2026 16:59:01 GMT",
+  "server_date": "Fri, 04 Dec 2026 17:01:07 GMT",
   "source_key": "flashscore_badminton",
   "source_url": "https://www.flashscore.fr/badminton/",
   "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
