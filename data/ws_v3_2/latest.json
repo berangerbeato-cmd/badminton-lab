@@ -1,19 +1,18 @@
 {
-  "asof_utc": "2026-12-03T12:05:31.568700+00:00",
+  "asof_utc": "2026-12-04T05:48:48.842313+00:00",
   "discipline": "WS",
   "model_id": "75bec879527c6fd8",
   "quality": {
-    "asof_exclusive": "2026-12-03",
+    "asof_exclusive": "2026-12-04",
     "archives": 419,
-    "raw_ws": 11895,
-    "valid_ws": 11446,
+    "raw_ws": 11899,
+    "valid_ws": 11454,
     "rejected": {
       "abnormal_status": 360,
       "incomplete_score": 2,
       "missing_player_ids": 5,
-      "no_winner": 10,
-      "invalid_game_score": 71,
-      "outside_asof_window": 1
+      "no_winner": 7,
+      "invalid_game_score": 71
     },
     "players": 1235,
     "tournaments": 333,
@@ -26,7 +25,7 @@
       "2023": 1602,
       "2024": 1622,
       "2025": 1627,
-      "2026": 1606
+      "2026": 1614
     },
     "months": {
       "2018-01": 123,
@@ -125,9 +124,9 @@
       "2026-09": 147,
       "2026-10": 212,
       "2026-11": 177,
-      "2026-12": 28
+      "2026-12": 36
     },
-    "latest_match": "2026-12-02",
+    "latest_match": "2026-12-03",
     "missing_indexed_elite": [
       {
         "id": 5410,
