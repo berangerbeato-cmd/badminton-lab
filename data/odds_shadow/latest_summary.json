@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-04T17:00:31+00:00",
+  "observed_at_utc": "2026-12-04T17:21:57+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "6c990fac7f9b2cfd9346f44f255135d05dde41d32960399bb6c7cd5cd492f57b",
+      "body_sha256": "c7f1eb890041120ce4c74f2e20301709bf7e579c8e56daf8a8c2924fdcf6fbd0",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "85775f04ffe6bdffce5119e0879152cd4d2dacc3ddeb0847840fa79399f02bb4",
+      "body_sha256": "accb58dcaeae532d427981291db107083a0316b647614bbbb56e2c835bcf3eac",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "b81e5d4ec6feaccf04ed1f87d1526e4aaaa319ccc0d0d0ff9eaf77980ce0fc95",
+      "body_sha256": "7cd7d4b62729ee742eeafd9516138b0f05fa59a1aa294f28a310e2330fa649b9",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "0",
-      "body_sha256": "f20ea0b52c94e8615e59fe887e3bc24bbd068a3d60dc14341c7f76b9cf8e763e",
+      "cache_age_seconds": "216",
+      "body_sha256": "18d433f8a7920d4f0fbbf9fedf04d3b0ddd1739266d8bec61dcaf5a33e2752d7",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/chouhan-rounak-MD9OaEIL/subramanian-s-sankar-muthusamy-IwLDzTVa/?mid=ljm8KFct",
@@ -164,7 +164,7 @@
         ],
         "index_match_link_count": 20,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n04/12 VE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nSubramanian S. M.\nChouhan R.\n0\n2\n14\n21\n13\n21\nTerminé\nWu Z. Y.\nCheam J. W.\n0\n2\n18\n21\n16\n21\nTerminé\nDwi Wardoyo Ch. A.\nTalasila T. G. D.\n2\n1\n11\n21\n24\n22\n21\n8\nTerminé\nShettigar P.\nMerkle A.\n0\n2\n19\n21\n19\n21\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nKetklieng Y.\nBaruah I.\n0\n2\n15\n21\n19\n21\nTerminé\nJaiswal I.\nChaliha A.\n2\n1\n21\n11\n14\n21\n21\n18\nTerminé\nKharb A.\nVitidsarn S.\n2\n0\n21\n16\n21\n13\nTerminé\nSharma T.\nBansod M.\n2\n1\n21\n11\n16\n21\n21\n10\nFlashscore Actualités\nL'équipe de France U17 arrache sa place en quarts de la Coupe du monde dans les arrêts de jeu\nRecord du monde pour Léon Marchand, et argent pour le relais 4x200 m nage libre français !\nInterview Flashscore - Eric Blahic, sélectionneur du Maroc, raconte ses retrouvailles avec les Bleues : \"J'ai reçu quelques messages...\"\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nWei C. W.\nYang P. C.\nArigela B. R.\nGobburu V. T.\n2\n0\n21\n9\n22\n20\nButler O.\nJones S.\nCharoenkitamorn C.\nThongsa-Nga W.\nNa S. S.\nWang C.\nLai P. Y.\nTsai F. C.\nAmsakarunan H.\nM.R. Arjun\nArif J.\nHaikal M.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nKonjengbam P.\nMishra S.\nLambert M.\nPognante C.\nMijad H.\nTungkasatan N.\nKamata N.\nTaguchi M.\nAiamvareesrisakul P.\nJanpeng S.\nSunil Oasis N. S. O.\nViswanath Sri V.\nKelly S.\nTolman L.\nHara N.\nKiyose R.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nAlimov R.\nDavletova A.\nBegga N.\nJacob E.\nHemming C."
+        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n04/12 VE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nSubramanian S. M.\nChouhan R.\n0\n2\n14\n21\n13\n21\nTerminé\nWu Z. Y.\nCheam J. W.\n0\n2\n18\n21\n16\n21\nTerminé\nDwi Wardoyo Ch. A.\nTalasila T. G. D.\n2\n1\n11\n21\n24\n22\n21\n8\nTerminé\nShettigar P.\nMerkle A.\n0\n2\n19\n21\n19\n21\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nKetklieng Y.\nBaruah I.\n0\n2\n15\n21\n19\n21\nTerminé\nJaiswal I.\nChaliha A.\n2\n1\n21\n11\n14\n21\n21\n18\nTerminé\nKharb A.\nVitidsarn S.\n2\n0\n21\n16\n21\n13\nTerminé\nSharma T.\nBansod M.\n2\n1\n21\n11\n16\n21\n21\n10\nFlashscore Actualités\nL'équipe de France U17 arrache sa place en quarts de la Coupe du monde dans les arrêts de jeu\nRecord du monde pour Léon Marchand, et argent pour le relais 4x200 m nage libre français !\nInterview Flashscore - Eric Blahic, sélectionneur du Maroc, raconte ses retrouvailles avec les Bleues : \"J'ai reçu quelques messages...\"\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nWei C. W.\nYang P. C.\nArigela B. R.\nGobburu V. T.\n2\n0\n21\n9\n22\n20\nButler O.\nJones S.\nCharoenkitamorn C.\nThongsa-Nga W.\nNa S. S.\nWang C.\nLai P. Y.\nTsai F. C.\nAmsakarunan H.\nM.R. Arjun\nArif J.\nHaikal M.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nKonjengbam P.\nMishra S.\nLambert M.\nPognante C.\nMijad H.\nTungkasatan N.\nKamata N.\nTaguchi M.\nAiamvareesrisakul P.\nJanpeng S.\nSunil Oasis N. S. O.\nViswanath Sri V.\nKelly S.\nTolman L.\nHara N.\nKiyose R.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nAlimov R.\nD"
       },
       "flashscore_match_audit": {
         "url": "https://www.flashscore.fr/match/badminton/bansod-malvika-0hJCdDFe/sharma-tanvi-YyRHUU6C/#/cotes/home-away/temps-regulier/",
@@ -175,11 +175,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/bansod-malvika-0hJCdDFe/sharma-tanvi-YyRHUU6C/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "63abff59b34112b8b2eefc528f5a2491cf12731b96cc18b76f3ace06f4a68b59",
+        "body_sha256": "4f005bdeb26c8ce3e5971b34b0b96645b0b5be5a85256e2faea7b0dc627ae4ee",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Tanvi Sharma - Malvika Bansod (04/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESGUWAHATI MASTERS - QUARTS DE FINALE\nNouvelle fenêtre\n04.12.2026 13:20\nSharma T.\nBWF\n: 20.\n2\n-\n1\nTERMINÉ\nBansod M.\nBWF\n: 49.\n2\n-\n1\nTERMINÉ\nMATCH\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nSharma T.\n2\n21\n16\n21\nBansod M.\n1\n11\n21\n10\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\nINFORMATIONS DE MATCH\nSTADE:\nIndoor Stadium Sarusajai Sports Complex\n (Guwahati)\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nTOURNOIS ACTUELS\nBWF WT Guwahati Masters Hommes\nBWF WT Guwahati Masters Femmes\nBWF WT Guwahati Masters Doubles Hommes\nBWF WT Guwahati Masters Doubles Femmes\nBWF WT Guwahati Masters Doubles Mixtes\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nSuivez les informations du match Tanvi Sharma - Malvika Bansod le 04/12/2026, les derniers résultats de Tanvi Sha",
+        "text_excerpt_for_debug": "Tanvi Sharma - Malvika Bansod (04/12/2026)\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nPublicité\nBADMINTONBWF WORLD TOUR - FEMMESGUWAHATI MASTERS - QUARTS DE FINALE\nNouvelle fenêtre\n04.12.2026 13:20\nSharma T.\nBWF\n: 20.\n2\n-\n1\nTERMINÉ\nBansod M.\nBWF\n: 49.\n2\n-\n1\nTERMINÉ\nMATCH\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nSharma T.\n2\n21\n16\n21\nBansod M.\n1\n11\n21\n10\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only.",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 5130,
+        "body_characters": 6427,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -194,9 +194,17 @@
           "-",
           "-",
           "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
           "-"
         ],
-        "odds_section_dash_count": 4,
+        "odds_section_dash_count": 12,
         "odds_section_decimal_prices": [],
         "odds_section_placeholder_only": true,
         "odds_section_bookmaker_names": [],
@@ -204,15 +212,15 @@
       }
     },
     "oddsportal_badminton": {
-      "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
+      "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quotes": 0,
-      "robots_status": "ROBOTS_HTTP_429",
-      "http_status": null,
-      "resolved_url": null,
+      "robots_status": "ALLOWED_BY_ROBOTS",
+      "http_status": 200,
+      "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": null,
-      "body_sha256": null,
+      "cache_age_seconds": "0",
+      "body_sha256": "a89163d9fa754b912b4cf14e863e0eb19b33ba0e57dbc00710dc75d4fae6fb4c",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
