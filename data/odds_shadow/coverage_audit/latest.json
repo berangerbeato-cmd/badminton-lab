@@ -42,64 +42,40 @@
     "NO_CONFIDENT_QUOTES_EXTRACTED": 2,
     "UNKNOWN_OR_UNCLASSIFIED": 2
   },
-  "generated_at_utc": "2026-12-03T08:09:29.611967+00:00",
+  "generated_at_utc": "2026-12-04T05:51:19.750909+00:00",
   "policy": "RESEARCH_ONLY_NO_BET",
   "status": "NO_CONFIRMED_PREMATCH_QUOTES",
-  "model_fixture_count": 7,
+  "model_fixture_count": 4,
   "model_fixtures": [
     {
-      "match_id": "5276:1575260",
-      "players": [
-        "Rounak CHOUHAN",
-        "Enogat ROY"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575262",
-      "players": [
-        "Lokesh Reddy KALAGOTLA",
-        "S.Sankar Muthusamy SUBRAMANIAN"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575264",
-      "players": [
-        "Pranauv Ram NAGALINGAM",
-        "Tankara Gnana Dattu TALASILA"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575265",
-      "players": [
-        "Saneeth DAYANAND",
-        "Chico  Aura DWI WARDOYO"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575272",
+      "match_id": "5276:1575339",
       "players": [
         "Pranay SHETTIGAR",
-        "Harry HUANG"
-      ],
-      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
-    },
-    {
-      "match_id": "5276:1575276",
-      "players": [
-        "Ginpaul SONNA",
         "Arnaud MERKLE"
       ],
       "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
     },
     {
-      "match_id": "5276:1575345",
+      "match_id": "5276:1575342",
       "players": [
-        "CHEAM June Wei",
-        "Wongsup WONGSUP-IN"
+        "Chico  Aura DWI WARDOYO",
+        "Tankara Gnana Dattu TALASILA"
+      ],
+      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
+    },
+    {
+      "match_id": "5276:1575355",
+      "players": [
+        "S.Sankar Muthusamy SUBRAMANIAN",
+        "Rounak CHOUHAN"
+      ],
+      "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
+    },
+    {
+      "match_id": "5276:1575357",
+      "players": [
+        "Zhe Ying WU",
+        "CHEAM June Wei"
       ],
       "start_status": "DATE_ONLY_START_UNVERIFIED_NO_BET"
     }
@@ -108,7 +84,7 @@
     "unibet_fr": {
       "status": "REJECT_HTTP_STATUS_OR_REDIRECT",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-03T08:08:39+00:00",
+      "observed_at_utc": "2026-12-04T05:50:28+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -117,7 +93,7 @@
     "netbet_quotes": {
       "status": "NO_CONFIDENT_QUOTES",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-03T08:09:24+00:00",
+      "observed_at_utc": "2026-12-04T05:51:14+00:00",
       "parser_notes": null,
       "index_market_audit": {
         "eligible_listing_rows": 0,
@@ -131,7 +107,7 @@
     "betclic_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-03T08:08:50+00:00",
+      "observed_at_utc": "2026-12-04T05:50:39+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -140,7 +116,7 @@
     "betsson_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-03T08:09:03+00:00",
+      "observed_at_utc": "2026-12-04T05:50:53+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -149,7 +125,7 @@
     "bwin_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-03T08:08:44+00:00",
+      "observed_at_utc": "2026-12-04T05:50:33+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -158,7 +134,7 @@
     "fdj_pos_fr": {
       "status": "NO_CONFIDENT_PREMATCH_QUOTES",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-03T08:08:45+00:00",
+      "observed_at_utc": "2026-12-04T05:50:34+00:00",
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "index_market_audit": null,
       "reason_counts": null,
@@ -167,7 +143,7 @@
     "winamax_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-03T08:08:51+00:00",
+      "observed_at_utc": "2026-12-04T05:50:40+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -176,7 +152,7 @@
     "pmu_fr": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-03T08:08:59+00:00",
+      "observed_at_utc": "2026-12-04T05:50:49+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -185,7 +161,7 @@
     "oddschecker_badminton": {
       "status": "REJECT_HTTP_STATUS_OR_REDIRECT",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-03T08:09:06+00:00",
+      "observed_at_utc": "2026-12-04T05:50:55+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -194,7 +170,7 @@
     "oddspedia_badminton": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-03T08:09:05+00:00",
+      "observed_at_utc": "2026-12-04T05:50:54+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -203,7 +179,7 @@
     "oddsportal_badminton": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-03T08:09:20+00:00",
+      "observed_at_utc": "2026-12-04T05:51:10+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
