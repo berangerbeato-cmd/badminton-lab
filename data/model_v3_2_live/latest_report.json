@@ -1,6 +1,6 @@
 {
   "schema_version": "badminton_v3_2_live_v1",
-  "generated_at_utc": "2026-12-03T08:07:49.174222+00:00",
+  "generated_at_utc": "2026-12-04T05:48:44.654813+00:00",
   "policy": "MODEL_ONLY_NO_BET_NO_T0_REWRITE",
   "model": "bwf_v3_2_score_rest_live",
   "selected_variant": "elo_plus_score_rest",
@@ -40,34 +40,34 @@
     }
   },
   "retrospective_2026_current_cache": {
-    "n": 1917,
-    "brier": 0.205316,
-    "log_loss": 0.595976,
-    "accuracy": 0.682316
+    "n": 1924,
+    "brier": 0.205498,
+    "log_loss": 0.596368,
+    "accuracy": 0.681393
   },
-  "upcoming_count": 7,
+  "upcoming_count": 4,
   "snapshot_policy": "Current player state uses completed results strictly before the current UTC date; same-day results are excluded.",
   "selection_policy": "Feature set and K were selected before this daily publication. 2026 outcomes never refit coefficients.",
   "trading_policy": "NO BET. Bookmaker prices and verified prematch timing are separate requirements handled downstream.",
   "data_quality": {
-    "not_MS": 53794,
+    "not_MS": 53855,
     "no_full_score": 294,
     "score_not_completed": 228,
-    "no_winner": 19,
+    "no_winner": 16,
     "missing_player_ids": 5,
     "archives_read": 419,
-    "clean_MS_matches": 14093
+    "clean_MS_matches": 14100
   },
   "scored_match_history_freshness": {
     "latest_loaded_scored_match_day_utc": "2026-12-03",
-    "days_since_latest_scored_match": 0,
+    "days_since_latest_scored_match": 1,
     "freshness_status": "RECENT",
-    "last_7_days_count_including_today": 58,
-    "last_21_days_count_including_today": 164,
+    "last_7_days_count_including_today": 62,
+    "last_21_days_count_including_today": 155,
     "daily_loaded_scored_match_counts": [
       {
         "day_utc": "2026-12-03",
-        "scored_ms_matches": 1
+        "scored_ms_matches": 8
       },
       {
         "day_utc": "2026-12-02",
@@ -132,10 +132,6 @@
       {
         "day_utc": "2026-11-13",
         "scored_ms_matches": 8
-      },
-      {
-        "day_utc": "2026-11-12",
-        "scored_ms_matches": 16
       }
     ],
     "last_loaded_examples": [
@@ -150,44 +146,44 @@
         "winner": "Zhe Ying WU"
       },
       {
-        "day_utc": "2026-12-02",
-        "match_id": "5276:1575430",
+        "day_utc": "2026-12-03",
+        "match_id": "5276:1575345",
         "tournament": "YONEX-SUNRISE Guwahati Masters 2026",
         "players": [
-          "Nicholas RAJ",
-          "Pranay SHETTIGAR"
+          "CHEAM June Wei",
+          "Wongsup WONGSUP-IN"
+        ],
+        "winner": "CHEAM June Wei"
+      },
+      {
+        "day_utc": "2026-12-03",
+        "match_id": "5276:1575276",
+        "tournament": "YONEX-SUNRISE Guwahati Masters 2026",
+        "players": [
+          "Ginpaul SONNA",
+          "Arnaud MERKLE"
+        ],
+        "winner": "Arnaud MERKLE"
+      },
+      {
+        "day_utc": "2026-12-03",
+        "match_id": "5276:1575272",
+        "tournament": "YONEX-SUNRISE Guwahati Masters 2026",
+        "players": [
+          "Pranay SHETTIGAR",
+          "Harry HUANG"
         ],
         "winner": "Pranay SHETTIGAR"
       },
       {
-        "day_utc": "2026-12-02",
-        "match_id": "5276:1575394",
+        "day_utc": "2026-12-03",
+        "match_id": "5276:1575265",
         "tournament": "YONEX-SUNRISE Guwahati Masters 2026",
         "players": [
-          "Tankara Gnana Dattu TALASILA",
-          "Kiran GEORGE"
+          "Saneeth DAYANAND",
+          "Chico  Aura DWI WARDOYO"
         ],
-        "winner": "Tankara Gnana Dattu TALASILA"
-      },
-      {
-        "day_utc": "2026-12-02",
-        "match_id": "5276:1575365",
-        "tournament": "YONEX-SUNRISE Guwahati Masters 2026",
-        "players": [
-          "Samarveer SAMARVEER",
-          "Raghu MARISWAMY"
-        ],
-        "winner": "Samarveer SAMARVEER"
-      },
-      {
-        "day_utc": "2026-12-02",
-        "match_id": "5276:1575360",
-        "tournament": "YONEX-SUNRISE Guwahati Masters 2026",
-        "players": [
-          "Eogene EWE",
-          "Lokesh Reddy KALAGOTLA"
-        ],
-        "winner": "Lokesh Reddy KALAGOTLA"
+        "winner": "Chico  Aura DWI WARDOYO"
       }
     ],
     "date_note": "Match day is derived from the BWF archive start_time; it is not a separately verified score-publication timestamp. Same-UTC-day results remain excluded from the current V3.2 Elo snapshot."
