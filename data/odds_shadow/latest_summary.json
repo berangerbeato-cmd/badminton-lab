@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-04T06:53:14+00:00",
+  "observed_at_utc": "2026-12-04T14:34:58+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -39,7 +39,7 @@
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "56b25a7a8faf7deada860a278c1b84d8e09f839238908af0194310420166f85c",
+      "body_sha256": "40172389f5401df45c1bb46a0abc081b66c03b3dca09fb60ab9523532e9b4b28",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "9d88be1ad2d86a38bae9aa7afd39c65b2ed946e1d840bb9e2f9dd2717c55564e",
+      "body_sha256": "7997346655cdce7dcb58ab40ba6916f4307c9c8d23e805f35fd3597f98eb17a1",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "650a6f1fa00cfba229091223d9041637a3ad67999b895c6a9190f8e57eedffa0",
+      "body_sha256": "de9e46e9ab2e37a61d5ee23a8a9dd0e664a4c2075da0ef45bf2677bf401cb3e2",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "3f7ef44797d78d2e27447e4429b1f7c63829444a864c17a6ebfbdc73ec3414f4",
+      "body_sha256": "af78b0bd127d96820760b1e297dd8de862f035ab3b035cdfe8129610c15436f2",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "554",
-      "body_sha256": "9d8a16a5a59399c5ef7af250ee991c82fdef3290c4823030d0a26a54dfbfddb7",
+      "cache_age_seconds": "208",
+      "body_sha256": "aeddec1592eafcd70db6cb3341ba11a4ee4d412d40bc5728a577edef7bb5ea9e",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/chouhan-rounak-MD9OaEIL/subramanian-s-sankar-muthusamy-IwLDzTVa/?mid=ljm8KFct",
@@ -156,15 +156,15 @@
           "https://www.flashscore.fr/match/badminton/bansod-malvika-0hJCdDFe/sharma-tanvi-YyRHUU6C/?mid=dGjGIgSh",
           "https://www.flashscore.fr/match/badminton/fuv9NV0E/",
           "https://www.flashscore.fr/match/badminton/ver6P02C/",
-          "https://www.flashscore.fr/match/badminton/8tNLgfsA/",
           "https://www.flashscore.fr/match/badminton/IZE7pj4d/",
+          "https://www.flashscore.fr/match/badminton/8tNLgfsA/",
           "https://www.flashscore.fr/match/badminton/nBx4oHWa/",
           "https://www.flashscore.fr/match/badminton/ADTarUQs/",
           "https://www.flashscore.fr/match/badminton/2gH1Qe5d/"
         ],
         "index_match_link_count": 20,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n04/12 VE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\n09:50\nSubramanian S. M.\nChouhan R.\n-\n-\n09:50\nWu Z. Y.\nCheam J. W.\n-\n-\n10:40\nDwi Wardoyo Ch. A.\nTalasila T. G. D.\n-\n-\n10:40\nShettigar P.\nMerkle A.\n-\n-\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\n10:40\nKetklieng Y.\nBaruah I.\n-\n-\n11:30\nJaiswal I.\nChaliha A.\n-\n-\n12:20\nKharb A.\nVitidsarn S.\n-\n-\n13:10\nSharma T.\nBansod M.\n-\n-\nFlashscore Actualités\nInterview Flashscore - Eric Blahic, sélectionneur du Maroc, raconte ses retrouvailles avec les Bleues : \"J'ai reçu quelques messages...\"\nMiami coiffe Washington, Thompson parmi les meilleurs à trois points\nHamilton fera \"mieux\" en 2027 avec Leclerc pour que Ferrari soit sacré\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\n12:20\nWei C. W.\nYang P. C.\nArigela B. R.\nGobburu V. T.\n-\n-\nButler O.\nJones S.\nCharoenkitamorn C.\nThongsa-Nga W.\nAmsakarunan H.\nM.R. Arjun\nArif J.\nHaikal M.\nNa S. S.\nWang C.\nLai P. Y.\nTsai F. C.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nKonjengbam P.\nMishra S.\nLambert M.\nPognante C.\nMijad H.\nTungkasatan N.\nKamata N.\nTaguchi M.\nAiamvareesrisakul P.\nJanpeng S.\nSunil Oasis N. S. O.\nViswanath Sri V.\nKelly S.\nTolman L.\nHara N.\nKiyose R.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nAlimov R.\nDavletova A.\nBegga N.\nJacob E.\nHemming C.\nVan Leeuwen E.\nAmsakarunan H.\nSharma R.\nLiew X.\nHo L. E.\nJones S.\nTolman L.\nWee Y. H.\nGobi V.\nChhabra B.\nBhatt A.\nPublicité\nLIGUES ÉPINGLÉES\nPour "
+        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n04/12 VE\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nSubramanian S. M.\nChouhan R.\n0\n2\n14\n21\n13\n21\nTerminé\nWu Z. Y.\nCheam J. W.\n0\n2\n18\n21\n16\n21\nTerminé\nDwi Wardoyo Ch. A.\nTalasila T. G. D.\n2\n1\n11\n21\n24\n22\n21\n8\nTerminé\nShettigar P.\nMerkle A.\n0\n2\n19\n21\n19\n21\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nKetklieng Y.\nBaruah I.\n0\n2\n15\n21\n19\n21\nTerminé\nJaiswal I.\nChaliha A.\n2\n1\n21\n11\n14\n21\n21\n18\nTerminé\nKharb A.\nVitidsarn S.\n2\n0\n21\n16\n21\n13\nTerminé\nSharma T.\nBansod M.\n2\n1\n21\n11\n16\n21\n21\n10\nFlashscore Actualités\nRecord du monde pour Léon Marchand, et argent pour le relais 4x200 m nage libre français !\nInterview Flashscore - Eric Blahic, sélectionneur du Maroc, raconte ses retrouvailles avec les Bleues : \"J'ai reçu quelques messages...\"\nOcéane Michelon sur le podium du sprint d'Hochfilzen, Lisa Vittozzi arrache la victoire\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nWei C. W.\nYang P. C.\nArigela B. R.\nGobburu V. T.\n2\n0\n21\n9\n22\n20\nButler O.\nJones S.\nCharoenkitamorn C.\nThongsa-Nga W.\nNa S. S.\nWang C.\nLai P. Y.\nTsai F. C.\nAmsakarunan H.\nM.R. Arjun\nArif J.\nHaikal M.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nKonjengbam P.\nMishra S.\nLambert M.\nPognante C.\nMijad H.\nTungkasatan N.\nKamata N.\nTaguchi M.\nAiamvareesrisakul P.\nJanpeng S.\nSunil Oasis N. S. O.\nViswanath Sri V.\nKelly S.\nTolman L.\nHara N.\nKiyose R.\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nAlimov R.\nDavletova A.\nBegga N.\nJacob E.\nHemming C.\nVan L"
       },
       "flashscore_match_audit": {
         "url": "https://www.flashscore.fr/match/badminton/bansod-malvika-0hJCdDFe/sharma-tanvi-YyRHUU6C/#/cotes/home-away/temps-regulier/",
@@ -175,11 +175,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/bansod-malvika-0hJCdDFe/sharma-tanvi-YyRHUU6C/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "a514914ebed00754aae1952e46bdf61810374c64f9663527c51237e7d8ad538b",
+        "body_sha256": "091db1f72a3099cdfa9c3c6d88d0aad3e4d253a157d43436c2f18689af7dc35a",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Tanvi Sharma - Malvika Bansod (04/12/2026)\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nAD\nBADMINTONBWF WORLD TOUR - FEMMESGUWAHATI MASTERS - QUARTS DE FINALE\nNouvelle fenêtre\n04.12.2026 13:10\nSharma T.\nBWF\n: 20.\n-\nSTREAM\nBansod M.\nBWF\n: 49.\n-\n04.12.2026 13:10\nRÉSUMÉ\nTÀT\nTABLEAU\nCOTES\nHOME/AWAY\n1\n2\n-\n-\nLIVE STREAM\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nBETR - Sign up for the #1 Super App in the US.\n18+ (19+ in AL & CO; 21+ in AZ, MA, & VA).",
+        "text_excerpt_for_debug": "Tanvi Sharma - Malvika Bansod (04/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESGUWAHATI MASTERS - QUARTS DE FINALE\nNouvelle fenêtre\n04.12.2026 13:20\nSharma T.\nBWF\n: 20.\n2\n-\n1\nTERMINÉ\nBansod M.\nBWF\n: 49.\n2\n-\n1\nTERMINÉ\nMATCH\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nSharma T.\n2\n21\n16\n21\nBansod M.\n1\n11\n21\n10\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBetMGM - Up to $1,500 Back in Bonus Bets\nGAMBLING PROBLEM? 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. 1-800-BETS-OFF (IA), New customers only. T&C apply Must opt-in and wager $10+ cash on any market to receive $50 in Bonus Bets each day for your first 5 days\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nLIVE STREAMING\nPublicité\nbe",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 6450,
+        "body_characters": 6258,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -193,9 +193,6 @@
           "2",
           "-",
           "-",
-          "LIVE STREAM",
-          "-",
-          "-",
           "-",
           "-",
           "-",
@@ -205,7 +202,7 @@
           "-",
           "-"
         ],
-        "odds_section_dash_count": 12,
+        "odds_section_dash_count": 10,
         "odds_section_decimal_prices": [],
         "odds_section_placeholder_only": true,
         "odds_section_bookmaker_names": [],
@@ -220,8 +217,8 @@
       "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "141",
-      "body_sha256": "bcad2c40199ae08f468c647a5c6b9631592867e2c3d37a5508d9473dc6740f70",
+      "cache_age_seconds": "0",
+      "body_sha256": "c347c13ba1b7336a28d998c3a9a99083971970d67345a9eb29c0c6ea1f4ff748",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
