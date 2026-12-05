@@ -1,6 +1,6 @@
 {
   "schema_version": "badminton_v3_2_walkforward_v1",
-  "generated_at_utc": "2026-12-04T05:53:25+00:00",
+  "generated_at_utc": "2026-12-05T14:16:30+00:00",
   "policy": "MODEL_RESEARCH_ONLY_NO_ODDS_NO_BET_NO_T0_REWRITE",
   "model": "bwf_v3_2_walkforward",
   "fit_start_year": 2019,
@@ -72,10 +72,10 @@
         }
       },
       "replay_2026": {
-        "n": 1924,
-        "brier": 0.208932,
-        "log_loss": 0.604713,
-        "accuracy": 0.675156
+        "n": 1930,
+        "brier": 0.208708,
+        "log_loss": 0.604224,
+        "accuracy": 0.675648
       }
     },
     "elo_plus_score": {
@@ -149,10 +149,10 @@
         }
       },
       "replay_2026": {
-        "n": 1924,
-        "brier": 0.205378,
-        "log_loss": 0.596176,
-        "accuracy": 0.678274
+        "n": 1930,
+        "brier": 0.20517,
+        "log_loss": 0.595731,
+        "accuracy": 0.678756
       }
     },
     "elo_plus_score_rest": {
@@ -236,10 +236,10 @@
         }
       },
       "replay_2026": {
-        "n": 1924,
-        "brier": 0.205498,
-        "log_loss": 0.596368,
-        "accuracy": 0.681393
+        "n": 1930,
+        "brier": 0.20529,
+        "log_loss": 0.595926,
+        "accuracy": 0.681865
       }
     },
     "elo_plus_score_h2h": {
@@ -318,10 +318,10 @@
         }
       },
       "replay_2026": {
-        "n": 1924,
-        "brier": 0.20595,
-        "log_loss": 0.59748,
-        "accuracy": 0.677235
+        "n": 1930,
+        "brier": 0.205747,
+        "log_loss": 0.597042,
+        "accuracy": 0.67772
       }
     },
     "elo_plus_score_rest_h2h": {
@@ -410,10 +410,10 @@
         }
       },
       "replay_2026": {
-        "n": 1924,
-        "brier": 0.206104,
-        "log_loss": 0.597723,
-        "accuracy": 0.679834
+        "n": 1930,
+        "brier": 0.205902,
+        "log_loss": 0.597288,
+        "accuracy": 0.680311
       }
     },
     "elo_v3_1_all": {
@@ -532,10 +532,10 @@
         }
       },
       "replay_2026": {
-        "n": 1924,
-        "brier": 0.205502,
-        "log_loss": 0.596306,
-        "accuracy": 0.681913
+        "n": 1930,
+        "brier": 0.205279,
+        "log_loss": 0.595832,
+        "accuracy": 0.682383
       }
     }
   },
@@ -614,13 +614,13 @@
     }
   },
   "source_quality": {
-    "not_MS": 53855,
+    "not_MS": 53969,
     "no_full_score": 294,
     "score_not_completed": 228,
-    "no_winner": 16,
+    "no_winner": 21,
     "missing_player_ids": 5,
-    "archives_read": 419,
-    "clean_MS_matches": 14100
+    "archives_read": 420,
+    "clean_MS_matches": 14106
   },
   "methodology": [
     "All pre-match features use only results strictly before the UTC match date.",
@@ -776,13 +776,13 @@
       2025
     ],
     "train_n": 10178,
-    "test_n": 1924,
+    "test_n": 1930,
     "status": "RETROSPECTIVE_ONLY_NOT_ARCHIVED_LIVE_T0"
   },
   "selected_variant_calibration_2026_replay": {
     "variant": "elo_plus_score_rest",
     "status": "RETROSPECTIVE_ONLY_NOT_ARCHIVED_LIVE_T0",
-    "n": 1924,
+    "n": 1930,
     "player_a_probability_bins": [
       {
         "range_low": 0.0,
@@ -803,18 +803,18 @@
       {
         "range_low": 0.2,
         "range_high": 0.3,
-        "n": 178,
-        "mean_predicted": 0.251887,
-        "observed_frequency": 0.235955,
-        "calibration_gap": -0.015932
+        "n": 180,
+        "mean_predicted": 0.251561,
+        "observed_frequency": 0.233333,
+        "calibration_gap": -0.018228
       },
       {
         "range_low": 0.3,
         "range_high": 0.4,
-        "n": 249,
-        "mean_predicted": 0.351234,
-        "observed_frequency": 0.341365,
-        "calibration_gap": -0.009869
+        "n": 251,
+        "mean_predicted": 0.351417,
+        "observed_frequency": 0.338645,
+        "calibration_gap": -0.012772
       },
       {
         "range_low": 0.4,
@@ -827,18 +827,18 @@
       {
         "range_low": 0.5,
         "range_high": 0.6,
-        "n": 311,
-        "mean_predicted": 0.546795,
-        "observed_frequency": 0.530547,
-        "calibration_gap": -0.016248
+        "n": 312,
+        "mean_predicted": 0.546945,
+        "observed_frequency": 0.528846,
+        "calibration_gap": -0.018098
       },
       {
         "range_low": 0.6,
         "range_high": 0.7,
-        "n": 276,
-        "mean_predicted": 0.651453,
-        "observed_frequency": 0.597826,
-        "calibration_gap": -0.053627
+        "n": 277,
+        "mean_predicted": 0.651565,
+        "observed_frequency": 0.599278,
+        "calibration_gap": -0.052287
       },
       {
         "range_low": 0.7,
@@ -869,26 +869,26 @@
       {
         "range_low": 0.5,
         "range_high": 0.6,
-        "n": 586,
-        "mean_predicted": 0.547093,
-        "observed_frequency": 0.56314,
-        "calibration_gap": 0.016046
+        "n": 587,
+        "mean_predicted": 0.547173,
+        "observed_frequency": 0.562181,
+        "calibration_gap": 0.015008
       },
       {
         "range_low": 0.6,
         "range_high": 0.7,
-        "n": 525,
-        "mean_predicted": 0.650178,
-        "observed_frequency": 0.626667,
-        "calibration_gap": -0.023512
+        "n": 528,
+        "mean_predicted": 0.650147,
+        "observed_frequency": 0.628788,
+        "calibration_gap": -0.021359
       },
       {
         "range_low": 0.7,
         "range_high": 0.8,
-        "n": 403,
-        "mean_predicted": 0.749487,
-        "observed_frequency": 0.759305,
-        "calibration_gap": 0.009818
+        "n": 405,
+        "mean_predicted": 0.749625,
+        "observed_frequency": 0.760494,
+        "calibration_gap": 0.010869
       },
       {
         "range_low": 0.8,
