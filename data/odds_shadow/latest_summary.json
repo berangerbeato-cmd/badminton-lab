@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-05T15:35:49+00:00",
+  "observed_at_utc": "2026-12-05T15:54:57+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -38,8 +38,8 @@
       "resolved_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
-      "cache_age_seconds": "131",
-      "body_sha256": "796c5cadfb30c272750f527fda3aaa1d353b8accba2a6d98d3eae894ed9aaaa8",
+      "cache_age_seconds": null,
+      "body_sha256": "93e012a6578ce7bf32215465049dbfef70d49f23db6023269037e3ffcd2eeaad",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "704417abbf591bbc5b073664a98ff10212af273f854bb10030a2b0f43b533f51",
+      "body_sha256": "55bb7ce9006ec4e4abc5cbd39d605ffcfdb8c447115aa6c939d57f320949f95b",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "5e56a035346868843e98a3fd0f63736bcb8567bc2612e6a2d7759c78b1a28e4d",
+      "body_sha256": "f16ef651696983f62b01533c1da035fdbb31a0e2e111f9900be59022e5d2880b",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "d09fac9f15966c012aac6b81437faf0e46552d219ad64396c313806415128df9",
+      "body_sha256": "948aeed4432497ee7c94ac0939e21fcc75c52c9cfcc550a655732479839a5758",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "260",
-      "body_sha256": "86f3ac41cb01d5bd2f5c3b000ba8cbe688ca5ad923615ad931645d341a272d81",
+      "cache_age_seconds": "0",
+      "body_sha256": "98caf32dc5df423250bc05e5cfc8fc8c3c2e67a83934c9e00993f1946f2d79d8",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/dwi-wardoyo-chico-aura-QLBuUYoh/merkle-arnaud-nwi5quc0/?mid=lKdjpuLF",
@@ -170,11 +170,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/baruah-isharani-joi91SGC/jaiswal-ishika-dfWJBfoo/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "ef1902f303b4b57011b431698491217384fe3f88acc84065a11025b800aa79c4",
+        "body_sha256": "b35a3ba9106f3cfa423873d95132b8978c9b82c334fd1e10e0c05e53f249fc09",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Isharani Baruah - Ishika Jaiswal (05/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESGUWAHATI MASTERS - DEMI-FINALES\nNouvelle fenêtre\n05.12.2026 11:45\nBaruah I.\nBWF\n: 39.\n2\n-\n0\nTERMINÉ\nJaiswal I.\nBWF\n: 53.\n2\n-\n0\nTERMINÉ\nMATCH\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nBaruah I.\n2\n21\n21\nJaiswal I.\n0\n15\n16\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nBETR - Sign up for the #1 Super App in the U",
+        "text_excerpt_for_debug": "Isharani Baruah - Ishika Jaiswal (05/12/2026)\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nPublicité\nBADMINTONBWF WORLD TOUR - FEMMESGUWAHATI MASTERS - DEMI-FINALES\nNouvelle fenêtre\n05.12.2026 11:45\nBaruah I.\nBWF\n: 39.\n2\n-\n0\nTERMINÉ\nJaiswal I.\nBWF\n: 53.\n2\n-\n0\nTERMINÉ\nMATCH\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nBaruah I.\n2\n21\n21\nJaiswal I.\n0\n15\n16\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nBET365 - Bet $10 Get $150 in Bonus Bets Win or Lose\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET Please gamble responsibly. Minimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nFANATICS - Bet $20, Get $",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 6377,
+        "body_characters": 6661,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -195,11 +195,9 @@
           "-",
           "-",
           "-",
-          "-",
-          "-",
           "-"
         ],
-        "odds_section_dash_count": 12,
+        "odds_section_dash_count": 10,
         "odds_section_decimal_prices": [],
         "odds_section_placeholder_only": true,
         "odds_section_bookmaker_names": [],
@@ -207,15 +205,15 @@
       }
     },
     "oddsportal_badminton": {
-      "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
+      "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quotes": 0,
-      "robots_status": "ALLOWED_BY_ROBOTS",
-      "http_status": 200,
-      "resolved_url": "https://www.oddsportal.com/badminton/",
+      "robots_status": "ROBOTS_HTTP_503",
+      "http_status": null,
+      "resolved_url": null,
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "0",
-      "body_sha256": "6cd0d4ea13167088f39448fe4866b09d129beb6d3ff2bee643df30341d81bf2d",
+      "cache_age_seconds": null,
+      "body_sha256": null,
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
