@@ -120,6 +120,12 @@
     "matches": 95
   },
   {
+    "player_id": "99042",
+    "name": "Tanvi SHARMA",
+    "elo": 1995.848981028529,
+    "matches": 81
+  },
+  {
     "player_id": "91422",
     "name": "Supanida KATETHONG",
     "elo": 1992.005415753004,
@@ -130,12 +136,6 @@
     "name": "Putri Kusuma WARDANI",
     "elo": 1986.7312208295023,
     "matches": 199
-  },
-  {
-    "player_id": "99042",
-    "name": "Tanvi SHARMA",
-    "elo": 1974.5168734486756,
-    "matches": 80
   },
   {
     "player_id": "76079",
@@ -198,16 +198,16 @@
     "matches": 25
   },
   {
-    "player_id": "58664",
-    "name": "Anmol KHARB",
-    "elo": 1854.08990296253,
-    "matches": 73
-  },
-  {
     "player_id": "75678",
     "name": "Thuy Linh NGUYEN",
     "elo": 1849.7600399319945,
     "matches": 168
+  },
+  {
+    "player_id": "58664",
+    "name": "Anmol KHARB",
+    "elo": 1832.7577953826767,
+    "matches": 74
   },
   {
     "player_id": "91896",
@@ -294,6 +294,12 @@
     "matches": 13
   },
   {
+    "player_id": "76851",
+    "name": "Isharani BARUAH",
+    "elo": 1761.0853405975538,
+    "matches": 76
+  },
+  {
     "player_id": "76632",
     "name": "LI Yun",
     "elo": 1756.670261913736,
@@ -310,12 +316,6 @@
     "name": "Shaunna LI",
     "elo": 1752.223700106799,
     "matches": 37
-  },
-  {
-    "player_id": "76851",
-    "name": "Isharani BARUAH",
-    "elo": 1741.310337230064,
-    "matches": 75
   },
   {
     "player_id": "53807",
@@ -708,12 +708,6 @@
     "matches": 5
   },
   {
-    "player_id": "88399",
-    "name": "Ishika JAISWAL",
-    "elo": 1601.4898402753415,
-    "matches": 54
-  },
-  {
     "player_id": "74809",
     "name": "Sofiat Arinola OBANISHOLA",
     "elo": 1601.3828421076319,
@@ -868,6 +862,12 @@
     "name": "Joo Eun KIM",
     "elo": 1582.4734912471047,
     "matches": 43
+  },
+  {
+    "player_id": "88399",
+    "name": "Ishika JAISWAL",
+    "elo": 1581.7148369078518,
+    "matches": 55
   },
   {
     "player_id": "94348",
