@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-06T15:37:07+00:00",
+  "observed_at_utc": "2026-12-06T15:39:06+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "928fa16e7a36a6580d9bcc657c2cd9eae8a578c21b5fbf7dfb6a528218e35dbe",
+      "body_sha256": "e695b5ad08e6a365ce33bfe7d0e5efe0c84e1e0f80901b39767bf719a774c3b3",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "915318b132e267641cfccc2a18025b9f0320d1ed716a3e3ea1dfc6e4b9bb49bb",
+      "body_sha256": "867a0737f36b24b309ccc574ee1c543d599a71b237e8c9a68cc91d9293c2589f",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "03a6532158ac45dd26e3d0380e351dc62f40958e62c91015856e468f749c5416",
+      "body_sha256": "ce953477ed7ae2e59d406039f0addf708be510c8f66a6710bbd0b220323016d3",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "301",
-      "body_sha256": "44b19b3d8b09f1ab930da75f90e6b1fea6ef81cb3d7ae51edc522957dabd6ffd",
+      "cache_age_seconds": "117",
+      "body_sha256": "a18b1c76937965c9ee77699b15ee662f4e18693172073cd4923a047f2e2f011a",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/chouhan-rounak-MD9OaEIL/merkle-arnaud-nwi5quc0/?mid=4OKTgOk4",
@@ -154,7 +154,7 @@
         ],
         "index_match_link_count": 5,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n06/12 DI\nGuwahati Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nChouhan R.\nMerkle A.\n0\n2\n13\n21\n19\n21\nGuwahati Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nSharma T.\nBaruah I.\n0\n2\n15\n21\n12\n21\nFlashscore Actualités\nAprès de gros efforts et une belle construction, Max Verstappen s'offre le dernier GP de l'année\nMbappé remplaçant contre l'Athletic à trois jours du choc Arsenal-Real Madrid\nQuelle démonstration ! Le relais féminin français sans rival à Hochfilzen\nAller vers Actualités\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nWei C. W.\nYang P. C.\nCharoenkitamorn C.\nThongsa-Nga W.\n2\n1\n21\n17\n17\n21\n21\n18\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nTerminé\nKamata N.\nTaguchi M.\nLambert M.\nPognante C.\n2\n1\n21\n17\n19\n21\n21\n14\nGuwahati Masters (Inde)\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nTerminé\nHemming C.\nVan Leeuwen E.\nWee Y. H.\nGobi V.\n2\n1\n21\n15\n18\n21\n25\n23\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nTOURNOIS ACTUELS\nBWF WT Guwahati Masters Hommes\nBWF WT Guwahati Masters Femmes\nBWF WT Guwahati Masters Doubles Hommes\nBWF WT Guwahati Masters Doubles Femmes\nBWF WT Guwahati Masters Doubles Mixtes\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSupe"
+        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n06/12 DI\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nTOURNOIS ACTUELS\nBWF WT Guwahati Masters Hommes\nBWF WT Guwahati Masters Femmes\nBWF WT Guwahati Masters Doubles Hommes\nBWF WT Guwahati Masters Doubles Femmes\nBWF WT Guwahati Masters Doubles Mixtes\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Monde, des championnats continentaux individuels et par équipe (ex. les Championnats d'Asie de badminton, les Jeux européens) et d'autres compétitions de badminton. Suivez l'actualité badminton, les scores de tous les tournois de badminton en cours sur cette page, le Classement mondial BWF, les tournois (ex. Open d'Angleterre, Open du Japon, Open d'Indonésie) ou les pages des joueurs (Toma Junior Popov, Yamaguchi Aka"
       },
       "flashscore_match_audit": {
         "url": "https://www.flashscore.fr/match/badminton/baruah-isharani-joi91SGC/sharma-tanvi-YyRHUU6C/#/cotes/home-away/temps-regulier/",
@@ -165,11 +165,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/baruah-isharani-joi91SGC/sharma-tanvi-YyRHUU6C/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "276756428f38aadc5c8255768f9b1ce3143b6a2d429c1986610afd4caeacab66",
+        "body_sha256": "07b0cb0d50262ad8127d3836ec231ac0c6f35c735d24f48fac75132c896207a8",
         "screenshot_error": null,
         "text_excerpt_for_debug": "Tanvi Sharma - Isharani Baruah (06/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESGUWAHATI MASTERS - FINALE\nNouvelle fenêtre\n06.12.2026 11:45\nSharma T.\nBWF\n: 20.\n0\n-\n2\nTERMINÉ\nBaruah I.\nBWF\n: 39.\n0\n-\n2\nTERMINÉ\nMATCH\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nSharma T.\n0\n15\n12\nBaruah I.\n2\n21\n21\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nBETR - Sign up for the #1 Super App in the US.\n18+ (19",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 4786,
+        "body_characters": 6359,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -209,8 +209,8 @@
       "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "0",
-      "body_sha256": "b64ed7703100e43806eca7c8a70e601ee044ff3e7385be4b4d2f768a5d404b88",
+      "cache_age_seconds": "121",
+      "body_sha256": "c8ddde8909f3fca9fffb8b7f26dacba4c4a980f645f16b8938f68d9086cc8ba2",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
