@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-05T15:34:28+00:00",
+  "observed_at_utc": "2026-12-06T15:37:56+00:00",
   "source": "https://www.netbet.fr/badminton",
   "operator": "NetBet.fr",
   "status": "NO_PUBLIC_BADMINTON_EVENTS_LISTED",
@@ -9,7 +9,7 @@
   "http_status": 200,
   "resolved_url": "https://www.netbet.fr/badminton",
   "cache_age_seconds": null,
-  "body_sha256": "c296e51f06938b08a5d4f742c6450b9bb0dbd1003c316ed209f3f869cdc70b43",
+  "body_sha256": "928fa16e7a36a6580d9bcc657c2cd9eae8a578c21b5fbf7dfb6a528218e35dbe",
   "event_area_excerpt": "Aucun événement n'est actuellement disponible pour ce sport, cette catégorie ou cette compétition.\nVeuillez revenir à la page d'accueil pour consulter notre offre de paris.\npage d'accueil\n",
   "explicit_no_events": true,
   "public_badminton_links": [
