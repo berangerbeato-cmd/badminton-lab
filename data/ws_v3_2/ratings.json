@@ -120,12 +120,6 @@
     "matches": 95
   },
   {
-    "player_id": "99042",
-    "name": "Tanvi SHARMA",
-    "elo": 1995.848981028529,
-    "matches": 81
-  },
-  {
     "player_id": "91422",
     "name": "Supanida KATETHONG",
     "elo": 1992.005415753004,
@@ -160,6 +154,12 @@
     "name": "ZHANG Yi Man",
     "elo": 1960.8128310009245,
     "matches": 179
+  },
+  {
+    "player_id": "99042",
+    "name": "Tanvi SHARMA",
+    "elo": 1945.009957177928,
+    "matches": 82
   },
   {
     "player_id": "96725",
@@ -240,6 +240,12 @@
     "matches": 98
   },
   {
+    "player_id": "76851",
+    "name": "Isharani BARUAH",
+    "elo": 1811.9243644481546,
+    "matches": 77
+  },
+  {
     "player_id": "89700",
     "name": "CAI Yan Yan",
     "elo": 1811.0194140504598,
@@ -292,12 +298,6 @@
     "name": "CHEN Lu",
     "elo": 1762.4372010960344,
     "matches": 13
-  },
-  {
-    "player_id": "76851",
-    "name": "Isharani BARUAH",
-    "elo": 1761.0853405975538,
-    "matches": 76
   },
   {
     "player_id": "76632",

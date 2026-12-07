@@ -1,15 +1,14 @@
 {
-  "asof_exclusive": "2026-12-06",
+  "asof_exclusive": "2026-12-07",
   "archives": 420,
   "raw_ws": 11910,
-  "valid_ws": 11460,
+  "valid_ws": 11461,
   "rejected": {
     "abnormal_status": 360,
     "incomplete_score": 2,
     "missing_player_ids": 5,
     "no_winner": 11,
-    "invalid_game_score": 71,
-    "outside_asof_window": 1
+    "invalid_game_score": 71
   },
   "players": 1235,
   "tournaments": 333,
@@ -22,7 +21,7 @@
     "2023": 1602,
     "2024": 1622,
     "2025": 1627,
-    "2026": 1620
+    "2026": 1621
   },
   "months": {
     "2018-01": 123,
@@ -121,9 +120,9 @@
     "2026-09": 147,
     "2026-10": 212,
     "2026-11": 177,
-    "2026-12": 42
+    "2026-12": 43
   },
-  "latest_match": "2026-12-05",
+  "latest_match": "2026-12-06",
   "missing_indexed_elite": [
     {
       "id": 5410,
