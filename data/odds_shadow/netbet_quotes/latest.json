@@ -108,7 +108,7 @@
     "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-mixtes",
     "https://www.netbet.fr/badminton/international/world-tour-finals-f"
   ],
-  "index_body_sha256": "94660497d74853a479e5459b910cb0e0ba670a40030b1ad594130eb9ae4973f3",
+  "index_body_sha256": "6de4505b912875af0a9f994ddeb1f54139bd0d071c30e96f70e3ba9c0bdbb69e",
   "index_eligible_quotes": 2,
   "index_http_status": 200,
   "index_link_count": 125,
@@ -137,7 +137,7 @@
           "Stoeva-Stoeva",
           "4.40"
         ],
-        "market_line": 103,
+        "market_line": 101,
         "preceding_lines": [
           "Scores en direct",
           "Format des cotes",
@@ -163,7 +163,7 @@
           "Vendy-Lane",
           "2.40"
         ],
-        "market_line": 114,
+        "market_line": 112,
         "preceding_lines": [
           "02:30",
           "Fukushima-Matsutomo",
@@ -189,7 +189,7 @@
           "Watanabe-Taguchi",
           "1.60"
         ],
-        "market_line": 125,
+        "market_line": 123,
         "preceding_lines": [
           "02:30",
           "Hoki-Kobayashi",
@@ -215,7 +215,7 @@
           "Ratchanok Intanon",
           "10.00"
         ],
-        "market_line": 136,
+        "market_line": 134,
         "preceding_lines": [
           "03:20",
           "Koga-Saito",
@@ -241,7 +241,7 @@
           "Hsu-Lin",
           "10.00"
         ],
-        "market_line": 158,
+        "market_line": 156,
         "preceding_lines": [
           "04:10",
           "Alwi Farhan",
@@ -267,7 +267,7 @@
           "Lundgaard-Vestergaard",
           "2.72"
         ],
-        "market_line": 169,
+        "market_line": 167,
         "preceding_lines": [
           "04:10",
           "Liu-Tan",
@@ -296,7 +296,7 @@
   "index_url": "https://www.netbet.fr/badminton",
   "model_snapshot": "data/model/snapshots/2026-12-07.csv",
   "model_snapshot_sha256": "73fc088c20cf6f7b9e919a7321d18b7665c9371ce69e0eb46bed0b3fb62346ac",
-  "observed_at_utc": "2026-12-07T19:58:32+00:00",
+  "observed_at_utc": "2026-12-07T20:08:59+00:00",
   "operator": "NetBet.fr",
   "page_audit_limit": 8,
   "page_audits": [],

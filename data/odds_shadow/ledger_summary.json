@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-07T16:47:57+00:00",
+  "generated_at_utc": "2026-12-07T20:09:06+00:00",
   "policy": "SHADOW_ONLY_NO_BET",
-  "run_count": 203,
-  "observation_count": 540,
-  "distinct_observation_keys": 174,
-  "repeated_observation_keys": 366,
-  "matched_unverified_observation_count": 154,
-  "no_bet_observation_count": 540,
+  "run_count": 204,
+  "observation_count": 542,
+  "distinct_observation_keys": 175,
+  "repeated_observation_keys": 367,
+  "matched_unverified_observation_count": 155,
+  "no_bet_observation_count": 542,
   "distinct_observation_note": "Unique by source, BWF match, prices and observation time; not statistically independent matches.",
   "unique_bwf_matches": 40,
   "quality_flag_counts": {
-    "MARKET_DETAIL_UNVERIFIED": 154,
-    "KICKOFF_UNVERIFIED": 154,
-    "EXECUTABLE_PRICE_UNVERIFIED": 154,
-    "BOOKMAKER_PRICE_TIMESTAMP_UNKNOWN": 154,
-    "BWF_KICKOFF_DATE_ONLY": 154
+    "MARKET_DETAIL_UNVERIFIED": 155,
+    "KICKOFF_UNVERIFIED": 155,
+    "EXECUTABLE_PRICE_UNVERIFIED": 155,
+    "BOOKMAKER_PRICE_TIMESTAMP_UNKNOWN": 155,
+    "BWF_KICKOFF_DATE_ONLY": 155
   },
   "source_status_counts": {
     "unibet_fr:FRESH_SNAPSHOT": 18,
-    "netbet_quotes:FRESH_SNAPSHOT": 111,
-    "unibet_fr:FRESH_EMPTY": 185,
+    "netbet_quotes:FRESH_SNAPSHOT": 112,
+    "unibet_fr:FRESH_EMPTY": 186,
     "netbet_quotes:FRESH_EMPTY": 92
   },
   "roi": null,
@@ -835,6 +835,10 @@
     },
     {
       "run_id": "47870425756",
+      "comparison_count": 2
+    },
+    {
+      "run_id": "47907553724",
       "comparison_count": 2
     }
   ]
