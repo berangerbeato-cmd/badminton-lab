@@ -1,0 +1,60 @@
+{
+  "body_sha256": "d9247627b9754b012dd5481dc12f9e79bd4adb67eb6729bb73a7882d6a635fc6",
+  "bookmaker_price_updated_at": null,
+  "cache_age_seconds": null,
+  "finished_at_utc": "2026-12-07T19:11:05+00:00",
+  "http_status": 200,
+  "notes": "Timestamp of reading is NOT bookmaker's price update timestamp.",
+  "observed_at_utc": "2026-12-07T19:10:52+00:00",
+  "operator": "Parions Sport Point de Vente (FDJ)",
+  "operator_kind": "RETAIL_NOT_ONLINE",
+  "parser_notes": "retail face-à-face rows; audited 1 retail MS pages",
+  "public_badminton_event_links": [
+    "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-df/48133",
+    "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-dh/48132",
+    "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-f/48135",
+    "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-h/48131",
+    "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-df/48133/match_fukumatsumoto_stoevastoeva/1330803",
+    "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-dh/48132/match_hokikobayas_lanevendy/1330814",
+    "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-f/48135/match_syan_rintanon/1330796",
+    "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-h/48131/match_afarhan_vlai/1330790",
+    "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-df/48133/match_liutan_hsulin/1330800",
+    "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-dh/48132/match_gohizzuddin_lundgaardvest/1330787",
+    "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-f/48135/match_zwang_tmiyazaki/1330797"
+  ],
+  "public_page_screenshot": "data/odds_shadow/visual_evidence/fdj_pos_fr.png",
+  "quotes": [
+    {
+      "discipline": "MS",
+      "market": "H2H_FULL_MATCH",
+      "market_verification": "RETAIL_NOT_EXECUTABLE_ONLINE_NEEDS_CONFIRMATION",
+      "odds_1": 1.71,
+      "odds_2": 1.77,
+      "player_1_display": "A.Farhan",
+      "player_2_display": "V.Lai",
+      "retail_competition_display": "W.Tour Final H",
+      "retail_event_display": "A.Farhan-V.Lai",
+      "valid_until_paris": "2026-12-09T04:05+01:00"
+    }
+  ],
+  "resolved_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
+  "retail_page_cached": false,
+  "retail_pages_audited": [
+    {
+      "cache_age_seconds": null,
+      "http_status": 200,
+      "quotes": 1,
+      "status": "retail face-à-face rows",
+      "url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton/w-tour-final-h/48131"
+    }
+  ],
+  "retail_price_notice": "Point-of-sale only. Odds can change before purchase; receipt is authoritative.",
+  "robots_status": "ALLOWED_BY_ROBOTS",
+  "screenshot_error": null,
+  "server_date": "Mon, 07 Dec 2026 19:10:56 GMT",
+  "source_key": "fdj_pos_fr",
+  "source_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
+  "status": "OBSERVED_SHADOW_RETAIL_NOT_EXECUTABLE_ONLINE",
+  "text_excerpt_for_debug": "PARCE QU'UN PARIEUR DOIT SAVOIR QUAND QUITTER LE JEU.\nNOS CONSEILS SUR JOUEURS-INFO-SERVICE.FR (09-74-75-13-13, APPEL NON SURTAXÉ)\n\nPARIS OUVERTS\nCOTES BOOSTÉES\nLOTO SPORTS\nRÉSULTATS\nBesoin d'aide ?\nPromos & Actus\nAide et contact\nParier en point de vente\nPaiement des gains\nPromotions et actus\nComprendre les paris\nRègles générales des paris\nJeu responsable\nTélécharger les listes\nFDJ\nRéducteur de grilles\nEn savoir +\nInstagram\nYouTube\nTikTok\nFacebook\nToute l’offre\nTop des paris\nFootball\nToutes les compétitions\nMultiButs\nChampionsLeague\nLigue 2 BKT\nLaLiga\nSerie A\nEuropa League\nEuropa Conf.\nL1 McDonald's\n+\nAfficher plus\nTennis\nToutes les compétitions\nNext Gen\nBasketball\nToutes les compétitions\nNBA\nEuroleague (H)\nNBL\nEurocup (H)\nChampionsLeague\nEurope Cup\nLiga ACB\nBNXT League\n+\nAfficher plus\nHandball\nVolley-ball\nHockey s/g\nFoot américain\nBadminton\nBoxe\nMMA\nParions Sport Point de Vente > Paris ouverts > Badminton\nBadminton\n\nTous les paris du jour\n\nListe des matchs et paris du jour et des jours à venir.\n\nFace à Face\nFace à Face - 1er Set\nScore exact\nmercredi 9 décembre\nFuku/Matsumoto-Stoeva/Stoeva\nW.Tour Final DF\n\nN°19243 Face à Face I Fin de valid. 09/12 02h25\n\nAfficher\nFuku/Matsumoto\n1,12\nStoeva/Stoeva\n3,95\n97%\n2%\nHoki/Kobayas-Lane/Vendy\nW.Tour Final DH\n\nN°19391 Face à Face I Fin de valid. 09/12 02h25\n\nAfficher\nHoki/Kobayas\n1,38\nLane/Vendy\n2,35\n97%\n2%\nSY.An-R.Intanon\nW.Tour Final F\n\nN°19250 Face à Face I Fin de valid. 09/12 03h15\n\nAfficher\nSY.An\n1,01\nR.Intanon\n6,20\n98%\n1%\nA.Farhan-V.Lai\nW.Tour Final H\n\nN°19236 Face à Face I Fin de valid. 09/12 04h05\n\nAfficher\nA.Farhan\n1,71\nV.Lai\n",
+  "validation": "SHADOW_ONLY_NO_BET_NO_SHEETS_WRITE"
+}
