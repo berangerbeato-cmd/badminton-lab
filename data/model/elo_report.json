@@ -5,12 +5,12 @@
   },
   "chosen_k": 48,
   "data_quality": {
-    "archives_read": 420,
+    "archives_read": 421,
     "clean_MS_matches": 14107,
     "missing_player_ids": 5,
     "no_full_score": 294,
-    "no_winner": 20,
-    "not_MS": 54039,
+    "no_winner": 38,
+    "not_MS": 54062,
     "score_not_completed": 228
   },
   "discipline": "MS",
