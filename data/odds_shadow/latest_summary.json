@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-08T16:27:43+00:00",
+  "observed_at_utc": "2026-12-08T18:16:50+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 4,
@@ -10,10 +10,10 @@
       "robots_status": "ALLOWED_BY_ROBOTS",
       "http_status": 200,
       "resolved_url": "https://www.unibet.fr/paris-badminton",
-      "parser_notes": "no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-08T17:27:43.884873+01:00",
+      "parser_notes": "no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-08T19:16:50.343812+01:00",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "fb5288505eda62b23b01856649c5d9bbeb277d5a3e334fa0e7e343876880db37",
+      "body_sha256": "2bf9b02656d7a995265f9be8c0d0502f562170a7bbdef92a53f90f4abe9cdc0e",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -39,7 +39,7 @@
       "parser_notes": "retail face-à-face rows; audited 1 retail MS pages",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "fc696185db47258d23392d300dcf8ffcdf4a4bf97dcfca7a5ccf707fa4bb2fe1",
+      "body_sha256": "38c0997e26ae04e7c064f5aa7c0f159bfa76ed3ad37e660b857b284180c2f137",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "912c2c1e5ed541fac86cb851bdb67c89f3a333aaa20da31a6298b977581b3c9d",
+      "body_sha256": "9f9d66ad44e4c5916f0aa09c1422c210516f259a87d6319c4bf724f6188353e6",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "0e27288f2d4b7c52f7efa6522c55fa6bedcf8361bef4ab9e1c6236d6ac2da225",
+      "body_sha256": "1902fcb70285caf4427fcbdee8d04f5d39e44c868292b8045c3955af5467689d",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "8237c944772ee613b01cecfc6940ae283f4726076abb5af392b89dc3c7b1ae6e",
+      "body_sha256": "fb9f51ec10bb8fb8f7124c6127bb5d1e513cbdefae072a189938659c295f8c23",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "299",
-      "body_sha256": "e821058949a9a317ee7ec80d99fb3dd6673df25a4c0c1b469720145a6d64c465",
+      "cache_age_seconds": "0",
+      "body_sha256": "2f6c96d10ba88949f5f5dd455596da2f15f8fac1f25418179faedff851762e4c",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/hayati-ali-rXtWQcI9/latheesh-bharath-CM0gpFga/?mid=44vOLKsf",
@@ -164,7 +164,7 @@
         ],
         "index_match_link_count": 33,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n08/12 MA\nOdisha Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nHayati A.\nLatheesh B.\n2\n0\n24\n22\n21\n11\nTerminé\nLalthazuala H.\nKavin K. T.\n2\n0\n21\n15\n21\n15\nTerminé\nTalasila T. G. D.\nRoy E.\n0\n2\n20\n22\n15\n21\nForfait\nWalter I. A.\nNegi D.\n-\n-\nTerminé\nWongsup In W.\nRaghav B.\n1\n2\n21\n16\n8\n21\n12\n21\nTerminé\n(abandon)\nDayanand S.\nManjunath M.\n0\n0\n2\n0\nTerminé\nPujari D.\nSaraswat S.\n0\n2\n15\n21\n14\n21\nTerminé\nKarunakaran S.\nDhand S.\n2\n1\n24\n22\n18\n21\n21\n10\nTerminé\nSonna G.\nMishra A.\n2\n1\n14\n21\n21\n10\n21\n7\nTerminé\nShashwat D.\nStephen Sam E.\n2\n1\n21\n19\n15\n21\n21\n17\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nTerminé\nG N Nandakumar N.\nNardhana V. R.\nHarper R.\nTang Y.\n1\n2\n21\n18\n18\n21\n17\n21\nTerminé\nHorbanluekit P.\nKorpthammakit F.\nMakhija A.\nPai A. A.\n2\n1\n21\n15\n16\n21\n21\n12\nTerminé\nLee Y. B.\nHow Y. X.\nAlimov R.\nDavletova A.\n2\n1\n21\n17\n15\n21\n22\n20\nTerminé\nWakefield H.\nKelly S.\nKarunakaran S.\nPonnappa A.\n0\n2\n9\n21\n17\n21\nTerminé\nDash A.\nPanda P. P.\nJones S.\nTolman L.\n0\n2\n16\n21\n10\n21\nLalramsanga C.\nManchala K.\nOgloblin M.\nBoiarun A.\nRawat D.\nManeesha K.\nKajla J. S.\nPunera A.\nSanjay A. F.\nAbbigail Z.\nBegga N.\nJacob E.\nChhabra B.\nBhatt A.\nJomkoh S.\nSudjaipraparat J.\nJaglan M.\nJaglan L.\nYunmongkol T.\nLaisuan N.\nKok A. Y. T.\nFeng K. Y. Q.\nSurya A.\nKarandikar A.\nFlashscore Actualités\nMbappé présent dans le groupe du Real Madrid pour affronter Arsenal\nTest pour l'attaque du PSG, Lille pour confirmer, Lens au rattrapage\nFlorentino Pérez opéré avec succès d'une rupture du tendon d'achille\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionne"
+        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n08/12 MA\nOdisha Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nHayati A.\nLatheesh B.\n2\n0\n24\n22\n21\n11\nTerminé\nLalthazuala H.\nKavin K. T.\n2\n0\n21\n15\n21\n15\nTerminé\nTalasila T. G. D.\nRoy E.\n0\n2\n20\n22\n15\n21\nForfait\nWalter I. A.\nNegi D.\n-\n-\nTerminé\nWongsup In W.\nRaghav B.\n1\n2\n21\n16\n8\n21\n12\n21\nTerminé\n(abandon)\nDayanand S.\nManjunath M.\n0\n0\n2\n0\nTerminé\nPujari D.\nSaraswat S.\n0\n2\n15\n21\n14\n21\nTerminé\nKarunakaran S.\nDhand S.\n2\n1\n24\n22\n18\n21\n21\n10\nTerminé\nSonna G.\nMishra A.\n2\n1\n14\n21\n21\n10\n21\n7\nTerminé\nShashwat D.\nStephen Sam E.\n2\n1\n21\n19\n15\n21\n21\n17\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nTerminé\nG N Nandakumar N.\nNardhana V. R.\nHarper R.\nTang Y.\n1\n2\n21\n18\n18\n21\n17\n21\nTerminé\nHorbanluekit P.\nKorpthammakit F.\nMakhija A.\nPai A. A.\n2\n1\n21\n15\n16\n21\n21\n12\nTerminé\nLee Y. B.\nHow Y. X.\nAlimov R.\nDavletova A.\n2\n1\n21\n17\n15\n21\n22\n20\nTerminé\nWakefield H.\nKelly S.\nKarunakaran S.\nPonnappa A.\n0\n2\n9\n21\n17\n21\nTerminé\nDash A.\nPanda P. P.\nJones S.\nTolman L.\n0\n2\n16\n21\n10\n21\nLalramsanga C.\nManchala K.\nOgloblin M.\nBoiarun A.\nRawat D.\nManeesha K.\nKajla J. S.\nPunera A.\nSanjay A. F.\nAbbigail Z.\nBegga N.\nJacob E.\nChhabra B.\nBhatt A.\nJomkoh S.\nSudjaipraparat J.\nJaglan M.\nJaglan L.\nYunmongkol T.\nLaisuan N.\nKok A. Y. T.\nFeng K. Y. Q.\nSurya A.\nKarandikar A.\nFlashscore Actualités\nLes droits TV 2027-2032 de la Ligue 1 attribués officiellement à beIN Sports\n\"Une grosse erreur de se baser sur leur dernier match\", prévient Benjamin André\nMbappé présent dans le groupe du Real Madrid pour affronter Arsenal\nAller vers Actualités\nLIGUES ÉPINGLÉ"
       },
       "flashscore_match_audit": {
         "url": "https://www.flashscore.fr/match/badminton/shashwat-dalal-rmdChrfj/stephen-sam-ephraim-A5ATslhr/#/cotes/home-away/temps-regulier/",
@@ -175,11 +175,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/shashwat-dalal-rmdChrfj/stephen-sam-ephraim-A5ATslhr/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "9722c2b7efdc3a313f913ec1a60ec91f2bab36e8e6d9e686657c356f783b5bc7",
+        "body_sha256": "22963057581ecb9e818bae89335df2f133ae569141bd032ff40c212e7bf8bc97",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Dalal Shashwat - Ephraim Stephen Sam (08/12/2026)\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nPublicité\nBADMINTONBWF WORLD TOUR - HOMMESODISHA MASTERS - 1/32 DE FINALE\nNouvelle fenêtre\n08.12.2026 12:30\nShashwat D.\nBWF\n: 112.\n2\n-\n1\nTERMINÉ\nStephen Sam E.\nBWF\n: 172.\n2\n-\n1\nTERMINÉ\nMATCH\nCOTES\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nShashwat D.\n2\n21\n15\n21\nStephen Sam E.\n1\n19\n21\n17\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nVoir plus\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL",
+        "text_excerpt_for_debug": "Dalal Shashwat - Ephraim Stephen Sam (08/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - HOMMESODISHA MASTERS - 1/32 DE FINALE\nNouvelle fenêtre\n08.12.2026 12:30\nShashwat D.\nBWF\n: 112.\n2\n-\n1\nTERMINÉ\nStephen Sam E.\nBWF\n: 172.\n2\n-\n1\nTERMINÉ\nMATCH\nCOTES\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nShashwat D.\n2\n21\n15\n21\nStephen Sam E.\n1\n19\n21\n17\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nVoir plus\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nBETR",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 6609,
+        "body_characters": 4967,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -220,7 +220,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "db9c6d5e9dcd23ff64dc3028c3bb28ac3e96bee153735060f56356a5c4e821cb",
+      "body_sha256": "c9c9e47ac46ca14f8fd348664dee871fc83ea62a01138b0b7ea82a7f4ea092d4",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
