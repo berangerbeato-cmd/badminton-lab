@@ -2,8 +2,8 @@
   "next_actions": [
     {
       "source": "unibet_fr",
-      "priority": 2,
-      "action": "Inspect public page structure and discipline/date sections; do not interpret live prices as prematch."
+      "priority": 3,
+      "action": "Record access limitation; do not bypass robots, authentication or geoblocks."
     },
     {
       "source": "betclic_fr",
@@ -38,12 +38,11 @@
   ],
   "blocker_counts": {
     "ACCESS_NOT_PERMITTED_OR_UNAVAILABLE": 5,
-    "HTTP_OR_REDIRECT_REJECTED": 1,
-    "NO_CONFIDENT_QUOTES_EXTRACTED": 1,
+    "HTTP_OR_REDIRECT_REJECTED": 2,
     "QUOTE_OBSERVED_REQUIRES_VALIDATION": 2,
     "UNKNOWN_OR_UNCLASSIFIED": 2
   },
-  "generated_at_utc": "2026-12-08T18:20:42.420604+00:00",
+  "generated_at_utc": "2026-12-08T19:00:16.672769+00:00",
   "policy": "RESEARCH_ONLY_NO_BET",
   "status": "QUOTES_REQUIRE_MATCH_AND_TIME_VALIDATION",
   "model_fixture_count": 24,
@@ -243,18 +242,18 @@
   ],
   "source_audit": {
     "unibet_fr": {
-      "status": "NO_CONFIDENT_PREMATCH_QUOTES",
+      "status": "REJECT_HTTP_CACHE_AGE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-08T18:19:34+00:00",
-      "parser_notes": "no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-08T19:19:32.230671+01:00",
+      "observed_at_utc": "2026-12-08T18:59:11+00:00",
+      "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
-      "blocker": "NO_CONFIDENT_QUOTES_EXTRACTED"
+      "blocker": "HTTP_OR_REDIRECT_REJECTED"
     },
     "netbet_quotes": {
       "status": "OBSERVED_SHADOW_NEEDS_CONFIRMATION",
       "quote_count": 2,
-      "observed_at_utc": "2026-12-08T18:20:34+00:00",
+      "observed_at_utc": "2026-12-08T19:00:10+00:00",
       "parser_notes": null,
       "index_market_audit": {
         "eligible_listing_rows": 2,
@@ -265,7 +264,7 @@
               "Fukushima-Matsutomo",
               "1.06",
               "Stoeva-Stoeva",
-              "4.60"
+              "4.50"
             ],
             "market_line": 107,
             "preceding_lines": [
@@ -302,7 +301,7 @@
               "Fukushima-Matsutomo",
               "1.06",
               "Stoeva-Stoeva",
-              "4.60",
+              "4.50",
               "+ 18",
               "World Tour Finals, Doubles",
               "mer. 9 déc.",
@@ -427,7 +426,7 @@
     "betclic_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-08T18:19:56+00:00",
+      "observed_at_utc": "2026-12-08T18:59:31+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -436,7 +435,7 @@
     "betsson_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-08T18:20:12+00:00",
+      "observed_at_utc": "2026-12-08T18:59:46+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -445,7 +444,7 @@
     "bwin_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-08T18:19:43+00:00",
+      "observed_at_utc": "2026-12-08T18:59:18+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -454,7 +453,7 @@
     "fdj_pos_fr": {
       "status": "OBSERVED_SHADOW_RETAIL_NOT_EXECUTABLE_ONLINE",
       "quote_count": 4,
-      "observed_at_utc": "2026-12-08T18:19:44+00:00",
+      "observed_at_utc": "2026-12-08T18:59:19+00:00",
       "parser_notes": "retail face-à-face rows; audited 1 retail MS pages",
       "index_market_audit": null,
       "reason_counts": null,
@@ -463,7 +462,7 @@
     "winamax_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-08T18:19:57+00:00",
+      "observed_at_utc": "2026-12-08T18:59:32+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -472,7 +471,7 @@
     "pmu_fr": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-08T18:20:07+00:00",
+      "observed_at_utc": "2026-12-08T18:59:41+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -481,7 +480,7 @@
     "oddschecker_badminton": {
       "status": "REJECT_HTTP_STATUS_OR_REDIRECT",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-08T18:20:14+00:00",
+      "observed_at_utc": "2026-12-08T18:59:48+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -490,7 +489,7 @@
     "oddspedia_badminton": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-08T18:20:13+00:00",
+      "observed_at_utc": "2026-12-08T18:59:47+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -499,7 +498,7 @@
     "oddsportal_badminton": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-08T18:20:29+00:00",
+      "observed_at_utc": "2026-12-08T19:00:05+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
