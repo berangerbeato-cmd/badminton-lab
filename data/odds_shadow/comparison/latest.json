@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T20:16:16+00:00",
+  "generated_at_utc": "2026-12-08T18:52:55+00:00",
   "match_count": 2,
   "matches": [
     {
@@ -9,14 +9,14 @@
       "executable_price_verified": false,
       "kickoff_verified": false,
       "model": "bwf_elo_ms_platt_v1",
-      "model_asof_utc": "2026-12-07T16:53:51+00:00",
-      "model_snapshot_sha256": "73fc088c20cf6f7b9e919a7321d18b7665c9371ce69e0eb46bed0b3fb62346ac",
+      "model_asof_utc": "2026-12-08T16:35:21+00:00",
+      "model_snapshot_sha256": "2cbd6ce4127dfa5475badfd877edc9b55d89ba5474449aca6aaf1f241f1ab7b5",
       "observation_gap_seconds": null,
       "players": [
         {
           "best_historical_observation": {
-            "decimal_odds": 1.13,
-            "ev_pct": -14.85,
+            "decimal_odds": 1.18,
+            "ev_pct": -11.08,
             "operator": "NetBet.fr",
             "qualifier": "HISTORICAL_OBSERVED_NOT_PROVEN_SIMULTANEOUS"
           },
@@ -25,13 +25,13 @@
           "model_probability": 0.75356743,
           "name": "Christo POPOV",
           "observed_odds": {
-            "NetBet.fr": 1.13
+            "NetBet.fr": 1.18
           }
         },
         {
           "best_historical_observation": {
-            "decimal_odds": 3.55,
-            "ev_pct": -12.52,
+            "decimal_odds": 3.2,
+            "ev_pct": -21.14,
             "operator": "NetBet.fr",
             "qualifier": "HISTORICAL_OBSERVED_NOT_PROVEN_SIMULTANEOUS"
           },
@@ -40,16 +40,16 @@
           "model_probability": 0.24643257,
           "name": "CHOU Tien Chen",
           "observed_odds": {
-            "NetBet.fr": 3.55
+            "NetBet.fr": 3.2
           }
         }
       ],
       "source_details": {
         "NetBet.fr": {
-          "age_seconds": 437,
+          "age_seconds": 40,
           "current": true,
-          "model_snapshot_sha256": "73fc088c20cf6f7b9e919a7321d18b7665c9371ce69e0eb46bed0b3fb62346ac",
-          "observed_at_utc": "2026-12-07T20:08:59+00:00",
+          "model_snapshot_sha256": "2cbd6ce4127dfa5475badfd877edc9b55d89ba5474449aca6aaf1f241f1ab7b5",
+          "observed_at_utc": "2026-12-08T18:52:15+00:00",
           "quality_flags": [
             "BOOKMAKER_UPDATE_TIME_UNKNOWN",
             "EVENT_KICKOFF_UNVERIFIED",
@@ -69,14 +69,14 @@
       "executable_price_verified": false,
       "kickoff_verified": false,
       "model": "bwf_elo_ms_platt_v1",
-      "model_asof_utc": "2026-12-07T16:53:51+00:00",
-      "model_snapshot_sha256": "73fc088c20cf6f7b9e919a7321d18b7665c9371ce69e0eb46bed0b3fb62346ac",
+      "model_asof_utc": "2026-12-08T16:35:21+00:00",
+      "model_snapshot_sha256": "2cbd6ce4127dfa5475badfd877edc9b55d89ba5474449aca6aaf1f241f1ab7b5",
       "observation_gap_seconds": null,
       "players": [
         {
           "best_historical_observation": {
-            "decimal_odds": 1.68,
-            "ev_pct": -27.59,
+            "decimal_odds": 1.83,
+            "ev_pct": -21.13,
             "operator": "NetBet.fr",
             "qualifier": "HISTORICAL_OBSERVED_NOT_PROVEN_SIMULTANEOUS"
           },
@@ -85,13 +85,13 @@
           "model_probability": 0.43099503,
           "name": "Alwi FARHAN",
           "observed_odds": {
-            "NetBet.fr": 1.68
+            "NetBet.fr": 1.83
           }
         },
         {
           "best_historical_observation": {
-            "decimal_odds": 1.75,
-            "ev_pct": -0.42,
+            "decimal_odds": 1.61,
+            "ev_pct": -8.39,
             "operator": "NetBet.fr",
             "qualifier": "HISTORICAL_OBSERVED_NOT_PROVEN_SIMULTANEOUS"
           },
@@ -100,16 +100,16 @@
           "model_probability": 0.56900497,
           "name": "Victor LAI",
           "observed_odds": {
-            "NetBet.fr": 1.75
+            "NetBet.fr": 1.61
           }
         }
       ],
       "source_details": {
         "NetBet.fr": {
-          "age_seconds": 437,
+          "age_seconds": 40,
           "current": true,
-          "model_snapshot_sha256": "73fc088c20cf6f7b9e919a7321d18b7665c9371ce69e0eb46bed0b3fb62346ac",
-          "observed_at_utc": "2026-12-07T20:08:59+00:00",
+          "model_snapshot_sha256": "2cbd6ce4127dfa5475badfd877edc9b55d89ba5474449aca6aaf1f241f1ab7b5",
+          "observed_at_utc": "2026-12-08T18:52:15+00:00",
           "quality_flags": [
             "BOOKMAKER_UPDATE_TIME_UNKNOWN",
             "EVENT_KICKOFF_UNVERIFIED",
@@ -135,7 +135,7 @@
   "schema_version": "badminton_shadow_comparator_v2.1",
   "sources": {
     "NetBet.fr": {
-      "observation_utc": "2026-12-07T20:08:59+00:00",
+      "observation_utc": "2026-12-08T18:52:15+00:00",
       "operator": "NetBet.fr",
       "rejected": [],
       "rows_current": 2,
