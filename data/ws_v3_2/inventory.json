@@ -1,14 +1,15 @@
 {
-  "asof_exclusive": "2026-12-07",
+  "asof_exclusive": "2026-12-08",
   "archives": 421,
-  "raw_ws": 11914,
+  "raw_ws": 11930,
   "valid_ws": 11461,
   "rejected": {
-    "abnormal_status": 360,
+    "abnormal_status": 361,
     "incomplete_score": 2,
     "missing_player_ids": 5,
-    "no_winner": 15,
-    "invalid_game_score": 71
+    "no_winner": 27,
+    "invalid_game_score": 71,
+    "outside_asof_window": 3
   },
   "players": 1235,
   "tournaments": 333,
