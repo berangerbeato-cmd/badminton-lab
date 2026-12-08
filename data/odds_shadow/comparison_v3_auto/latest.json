@@ -35,7 +35,7 @@
     "missing_kickoff_count": 1,
     "missing_executable_price_count": 1
   },
-  "generated_at_utc": "2026-12-08T16:28:48+00:00",
+  "generated_at_utc": "2026-12-08T18:20:40+00:00",
   "policy": "RESEARCH_ONLY_NO_BET_NO_T0",
   "comparison_count": 2,
   "rejected_sources": [],
@@ -70,9 +70,9 @@
       "kickoff_evidence_status": "SOURCE_MISSING",
       "kickoff_source": null,
       "kickoff_source_url": null,
-      "observed_at_utc": "2026-12-08T16:28:42+00:00",
-      "model_asof_utc": "2026-12-08T16:27:06+00:00",
-      "model_age_seconds": 96,
+      "observed_at_utc": "2026-12-08T18:20:34+00:00",
+      "model_asof_utc": "2026-12-08T18:18:42+00:00",
+      "model_age_seconds": 112,
       "model_probability_a": 0.39081604,
       "bookmaker_player_order_reversed": false,
       "odds": [
