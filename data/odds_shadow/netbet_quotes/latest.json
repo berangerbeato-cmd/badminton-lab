@@ -108,7 +108,7 @@
     "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-mixtes",
     "https://www.netbet.fr/badminton/international/world-tour-finals-f"
   ],
-  "index_body_sha256": "9f9d66ad44e4c5916f0aa09c1422c210516f259a87d6319c4bf724f6188353e6",
+  "index_body_sha256": "46f05b7b30dc6f57ba660c3c6ac02657146e020ad8150abbf751e78986f62a02",
   "index_eligible_quotes": 2,
   "index_http_status": 200,
   "index_link_count": 127,
@@ -135,7 +135,7 @@
           "Fukushima-Matsutomo",
           "1.06",
           "Stoeva-Stoeva",
-          "4.60"
+          "4.50"
         ],
         "market_line": 107,
         "preceding_lines": [
@@ -172,7 +172,7 @@
           "Fukushima-Matsutomo",
           "1.06",
           "Stoeva-Stoeva",
-          "4.60",
+          "4.50",
           "+ 18",
           "World Tour Finals, Doubles",
           "mer. 9 déc.",
@@ -199,7 +199,7 @@
           "1.34",
           "Vendy-Lane",
           "2.42",
-          "+ 18",
+          "+ 16",
           "World Tour Finals, Doubles Mixtes",
           "mer. 9 déc.",
           "03:20",
@@ -296,7 +296,7 @@
   "index_url": "https://www.netbet.fr/badminton",
   "model_snapshot": "data/model/snapshots/2026-12-08.csv",
   "model_snapshot_sha256": "2cbd6ce4127dfa5475badfd877edc9b55d89ba5474449aca6aaf1f241f1ab7b5",
-  "observed_at_utc": "2026-12-08T18:20:34+00:00",
+  "observed_at_utc": "2026-12-08T18:52:15+00:00",
   "operator": "NetBet.fr",
   "page_audit_limit": 8,
   "page_audits": [],
