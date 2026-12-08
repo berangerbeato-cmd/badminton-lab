@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T19:53:53+00:00",
+  "generated_at_utc": "2026-12-08T16:36:39+00:00",
   "selected_variant": "elo_plus_score_rest",
   "walkforward_2022_2025": {
     "variant": "elo_plus_score_rest",
@@ -133,7 +133,7 @@
   "replay_2026": {
     "variant": "elo_plus_score_rest",
     "status": "RETROSPECTIVE_ONLY_NOT_ARCHIVED_LIVE_T0",
-    "n": 1931,
+    "n": 1947,
     "player_a_probability_bins": [
       {
         "range_low": 0.0,
@@ -154,50 +154,50 @@
       {
         "range_low": 0.2,
         "range_high": 0.3,
-        "n": 180,
-        "mean_predicted": 0.251561,
-        "observed_frequency": 0.233333,
-        "calibration_gap": -0.018228
+        "n": 183,
+        "mean_predicted": 0.251649,
+        "observed_frequency": 0.234973,
+        "calibration_gap": -0.016676
       },
       {
         "range_low": 0.3,
         "range_high": 0.4,
-        "n": 251,
-        "mean_predicted": 0.351417,
-        "observed_frequency": 0.338645,
-        "calibration_gap": -0.012772
+        "n": 252,
+        "mean_predicted": 0.351328,
+        "observed_frequency": 0.34127,
+        "calibration_gap": -0.010058
       },
       {
         "range_low": 0.4,
         "range_high": 0.5,
-        "n": 276,
-        "mean_predicted": 0.452683,
-        "observed_frequency": 0.398551,
-        "calibration_gap": -0.054132
+        "n": 279,
+        "mean_predicted": 0.452403,
+        "observed_frequency": 0.397849,
+        "calibration_gap": -0.054554
       },
       {
         "range_low": 0.5,
         "range_high": 0.6,
-        "n": 312,
-        "mean_predicted": 0.546945,
-        "observed_frequency": 0.528846,
-        "calibration_gap": -0.018098
+        "n": 317,
+        "mean_predicted": 0.546817,
+        "observed_frequency": 0.529968,
+        "calibration_gap": -0.016849
       },
       {
         "range_low": 0.6,
         "range_high": 0.7,
-        "n": 277,
-        "mean_predicted": 0.651565,
-        "observed_frequency": 0.599278,
-        "calibration_gap": -0.052287
+        "n": 280,
+        "mean_predicted": 0.651239,
+        "observed_frequency": 0.603571,
+        "calibration_gap": -0.047667
       },
       {
         "range_low": 0.7,
         "range_high": 0.8,
-        "n": 225,
-        "mean_predicted": 0.750574,
-        "observed_frequency": 0.755556,
-        "calibration_gap": 0.004981
+        "n": 226,
+        "mean_predicted": 0.750402,
+        "observed_frequency": 0.756637,
+        "calibration_gap": 0.006235
       },
       {
         "range_low": 0.8,
@@ -220,26 +220,26 @@
       {
         "range_low": 0.5,
         "range_high": 0.6,
-        "n": 588,
-        "mean_predicted": 0.547119,
-        "observed_frequency": 0.562925,
-        "calibration_gap": 0.015806
+        "n": 596,
+        "mean_predicted": 0.547182,
+        "observed_frequency": 0.563758,
+        "calibration_gap": 0.016576
       },
       {
         "range_low": 0.6,
         "range_high": 0.7,
-        "n": 528,
-        "mean_predicted": 0.650147,
-        "observed_frequency": 0.628788,
-        "calibration_gap": -0.021359
+        "n": 532,
+        "mean_predicted": 0.650023,
+        "observed_frequency": 0.629699,
+        "calibration_gap": -0.020324
       },
       {
         "range_low": 0.7,
         "range_high": 0.8,
-        "n": 405,
-        "mean_predicted": 0.749625,
-        "observed_frequency": 0.760494,
-        "calibration_gap": 0.010869
+        "n": 409,
+        "mean_predicted": 0.749484,
+        "observed_frequency": 0.760391,
+        "calibration_gap": 0.010907
       },
       {
         "range_low": 0.8,

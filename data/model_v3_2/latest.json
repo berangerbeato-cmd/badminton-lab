@@ -1,6 +1,6 @@
 {
   "schema_version": "badminton_v3_2_walkforward_v1",
-  "generated_at_utc": "2026-12-07T19:53:53+00:00",
+  "generated_at_utc": "2026-12-08T16:36:39+00:00",
   "policy": "MODEL_RESEARCH_ONLY_NO_ODDS_NO_BET_NO_T0_REWRITE",
   "model": "bwf_v3_2_walkforward",
   "fit_start_year": 2019,
@@ -72,10 +72,10 @@
         }
       },
       "replay_2026": {
-        "n": 1931,
-        "brier": 0.208677,
-        "log_loss": 0.604164,
-        "accuracy": 0.675816
+        "n": 1947,
+        "brier": 0.20901,
+        "log_loss": 0.604878,
+        "accuracy": 0.674884
       }
     },
     "elo_plus_score": {
@@ -149,10 +149,10 @@
         }
       },
       "replay_2026": {
-        "n": 1931,
-        "brier": 0.205184,
-        "log_loss": 0.595763,
-        "accuracy": 0.678923
+        "n": 1947,
+        "brier": 0.205409,
+        "log_loss": 0.596268,
+        "accuracy": 0.677966
       }
     },
     "elo_plus_score_rest": {
@@ -236,10 +236,10 @@
         }
       },
       "replay_2026": {
-        "n": 1931,
-        "brier": 0.205305,
-        "log_loss": 0.59596,
-        "accuracy": 0.68203
+        "n": 1947,
+        "brier": 0.205396,
+        "log_loss": 0.596177,
+        "accuracy": 0.682075
       }
     },
     "elo_plus_score_h2h": {
@@ -318,10 +318,10 @@
         }
       },
       "replay_2026": {
-        "n": 1931,
-        "brier": 0.205761,
-        "log_loss": 0.597074,
-        "accuracy": 0.677887
+        "n": 1947,
+        "brier": 0.205981,
+        "log_loss": 0.597568,
+        "accuracy": 0.676939
       }
     },
     "elo_plus_score_rest_h2h": {
@@ -410,10 +410,10 @@
         }
       },
       "replay_2026": {
-        "n": 1931,
-        "brier": 0.205917,
-        "log_loss": 0.597322,
-        "accuracy": 0.680476
+        "n": 1947,
+        "brier": 0.206002,
+        "log_loss": 0.597527,
+        "accuracy": 0.680534
       }
     },
     "elo_v3_1_all": {
@@ -532,10 +532,10 @@
         }
       },
       "replay_2026": {
-        "n": 1931,
-        "brier": 0.205291,
-        "log_loss": 0.59586,
-        "accuracy": 0.682548
+        "n": 1947,
+        "brier": 0.205393,
+        "log_loss": 0.596111,
+        "accuracy": 0.682589
       }
     }
   },
@@ -614,13 +614,13 @@
     }
   },
   "source_quality": {
-    "not_MS": 54062,
-    "no_full_score": 294,
+    "not_MS": 54113,
+    "no_full_score": 296,
     "score_not_completed": 228,
-    "no_winner": 38,
+    "no_winner": 42,
     "missing_player_ids": 5,
     "archives_read": 421,
-    "clean_MS_matches": 14107
+    "clean_MS_matches": 14123
   },
   "methodology": [
     "All pre-match features use only results strictly before the UTC match date.",
@@ -776,13 +776,13 @@
       2025
     ],
     "train_n": 10178,
-    "test_n": 1931,
+    "test_n": 1947,
     "status": "RETROSPECTIVE_ONLY_NOT_ARCHIVED_LIVE_T0"
   },
   "selected_variant_calibration_2026_replay": {
     "variant": "elo_plus_score_rest",
     "status": "RETROSPECTIVE_ONLY_NOT_ARCHIVED_LIVE_T0",
-    "n": 1931,
+    "n": 1947,
     "player_a_probability_bins": [
       {
         "range_low": 0.0,
@@ -803,50 +803,50 @@
       {
         "range_low": 0.2,
         "range_high": 0.3,
-        "n": 180,
-        "mean_predicted": 0.251561,
-        "observed_frequency": 0.233333,
-        "calibration_gap": -0.018228
+        "n": 183,
+        "mean_predicted": 0.251649,
+        "observed_frequency": 0.234973,
+        "calibration_gap": -0.016676
       },
       {
         "range_low": 0.3,
         "range_high": 0.4,
-        "n": 251,
-        "mean_predicted": 0.351417,
-        "observed_frequency": 0.338645,
-        "calibration_gap": -0.012772
+        "n": 252,
+        "mean_predicted": 0.351328,
+        "observed_frequency": 0.34127,
+        "calibration_gap": -0.010058
       },
       {
         "range_low": 0.4,
         "range_high": 0.5,
-        "n": 276,
-        "mean_predicted": 0.452683,
-        "observed_frequency": 0.398551,
-        "calibration_gap": -0.054132
+        "n": 279,
+        "mean_predicted": 0.452403,
+        "observed_frequency": 0.397849,
+        "calibration_gap": -0.054554
       },
       {
         "range_low": 0.5,
         "range_high": 0.6,
-        "n": 312,
-        "mean_predicted": 0.546945,
-        "observed_frequency": 0.528846,
-        "calibration_gap": -0.018098
+        "n": 317,
+        "mean_predicted": 0.546817,
+        "observed_frequency": 0.529968,
+        "calibration_gap": -0.016849
       },
       {
         "range_low": 0.6,
         "range_high": 0.7,
-        "n": 277,
-        "mean_predicted": 0.651565,
-        "observed_frequency": 0.599278,
-        "calibration_gap": -0.052287
+        "n": 280,
+        "mean_predicted": 0.651239,
+        "observed_frequency": 0.603571,
+        "calibration_gap": -0.047667
       },
       {
         "range_low": 0.7,
         "range_high": 0.8,
-        "n": 225,
-        "mean_predicted": 0.750574,
-        "observed_frequency": 0.755556,
-        "calibration_gap": 0.004981
+        "n": 226,
+        "mean_predicted": 0.750402,
+        "observed_frequency": 0.756637,
+        "calibration_gap": 0.006235
       },
       {
         "range_low": 0.8,
@@ -869,26 +869,26 @@
       {
         "range_low": 0.5,
         "range_high": 0.6,
-        "n": 588,
-        "mean_predicted": 0.547119,
-        "observed_frequency": 0.562925,
-        "calibration_gap": 0.015806
+        "n": 596,
+        "mean_predicted": 0.547182,
+        "observed_frequency": 0.563758,
+        "calibration_gap": 0.016576
       },
       {
         "range_low": 0.6,
         "range_high": 0.7,
-        "n": 528,
-        "mean_predicted": 0.650147,
-        "observed_frequency": 0.628788,
-        "calibration_gap": -0.021359
+        "n": 532,
+        "mean_predicted": 0.650023,
+        "observed_frequency": 0.629699,
+        "calibration_gap": -0.020324
       },
       {
         "range_low": 0.7,
         "range_high": 0.8,
-        "n": 405,
-        "mean_predicted": 0.749625,
-        "observed_frequency": 0.760494,
-        "calibration_gap": 0.010869
+        "n": 409,
+        "mean_predicted": 0.749484,
+        "observed_frequency": 0.760391,
+        "calibration_gap": 0.010907
       },
       {
         "range_low": 0.8,
