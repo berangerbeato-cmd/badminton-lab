@@ -1,6 +1,6 @@
 {
   "schema_version": "badminton_v3_2_shadow_compare_v1",
-  "generated_at_utc": "2026-12-07T20:16:03+00:00",
+  "generated_at_utc": "2026-12-08T18:52:42+00:00",
   "policy": "SHADOW_ONLY_NO_BET_NO_T0_NO_SHEETS_WRITE",
   "model": "bwf_v3_2_score_rest_live",
   "max_age_seconds": 2700,
@@ -17,10 +17,10 @@
       ]
     },
     "NetBet.fr": {
-      "observation_utc": "2026-12-07T20:08:59+00:00",
+      "observation_utc": "2026-12-08T18:52:15+00:00",
       "snapshot_status": "OK",
-      "snapshot_path": "data/model_v3_2_live/snapshots/2026-12-07.csv",
-      "snapshot_sha256": "7c9ef1017867c06591db681983ed1b1c1514f2d8e7e0e6c013b9dd5874036c84",
+      "snapshot_path": "data/model_v3_2_live/snapshots/2026-12-08.csv",
+      "snapshot_sha256": "236fe19407d82817e50c096a6d23b631a959410c16e7dcf73da11d34655560de",
       "rows_read": 2,
       "rows_validated": 2,
       "rows_current": 2,
@@ -33,8 +33,8 @@
     {
       "bwf_match_id": "5602:1580801",
       "model": "bwf_v3_2_score_rest_live",
-      "model_asof_utc": "2026-12-07T16:46:17+00:00",
-      "model_snapshot_sha256": "7c9ef1017867c06591db681983ed1b1c1514f2d8e7e0e6c013b9dd5874036c84",
+      "model_asof_utc": "2026-12-08T16:26:19+00:00",
+      "model_snapshot_sha256": "236fe19407d82817e50c096a6d23b631a959410c16e7dcf73da11d34655560de",
       "comparison_status": "ONE_BOOKMAKER_ONLY",
       "observation_gap_seconds": null,
       "decision": "NO_BET_SHADOW",
@@ -43,8 +43,8 @@
       "executable_price_verified": false,
       "source_details": {
         "NetBet.fr": {
-          "observed_at_utc": "2026-12-07T20:08:59+00:00",
-          "age_seconds": 424,
+          "observed_at_utc": "2026-12-08T18:52:15+00:00",
+          "age_seconds": 27,
           "current": true,
           "source_url": "https://www.netbet.fr/badminton",
           "quality_flags": [
@@ -63,11 +63,11 @@
           "v3_2_probability": 0.70932294,
           "fair_odds": 1.4098,
           "observed_odds": {
-            "NetBet.fr": 1.13
+            "NetBet.fr": 1.18
           },
           "best_historical_operator": "NetBet.fr",
-          "best_historical_odds": 1.13,
-          "best_historical_ev_pct": -19.85,
+          "best_historical_odds": 1.18,
+          "best_historical_ev_pct": -16.3,
           "best_within_window_ev_pct": null
         },
         {
@@ -76,11 +76,11 @@
           "v3_2_probability": 0.29067706,
           "fair_odds": 3.4402,
           "observed_odds": {
-            "NetBet.fr": 3.55
+            "NetBet.fr": 3.2
           },
           "best_historical_operator": "NetBet.fr",
-          "best_historical_odds": 3.55,
-          "best_historical_ev_pct": 3.19,
+          "best_historical_odds": 3.2,
+          "best_historical_ev_pct": -6.98,
           "best_within_window_ev_pct": null
         }
       ]
@@ -88,8 +88,8 @@
     {
       "bwf_match_id": "5602:1580806",
       "model": "bwf_v3_2_score_rest_live",
-      "model_asof_utc": "2026-12-07T16:46:17+00:00",
-      "model_snapshot_sha256": "7c9ef1017867c06591db681983ed1b1c1514f2d8e7e0e6c013b9dd5874036c84",
+      "model_asof_utc": "2026-12-08T16:26:19+00:00",
+      "model_snapshot_sha256": "236fe19407d82817e50c096a6d23b631a959410c16e7dcf73da11d34655560de",
       "comparison_status": "ONE_BOOKMAKER_ONLY",
       "observation_gap_seconds": null,
       "decision": "NO_BET_SHADOW",
@@ -98,8 +98,8 @@
       "executable_price_verified": false,
       "source_details": {
         "NetBet.fr": {
-          "observed_at_utc": "2026-12-07T20:08:59+00:00",
-          "age_seconds": 424,
+          "observed_at_utc": "2026-12-08T18:52:15+00:00",
+          "age_seconds": 27,
           "current": true,
           "source_url": "https://www.netbet.fr/badminton",
           "quality_flags": [
@@ -118,11 +118,11 @@
           "v3_2_probability": 0.39081604,
           "fair_odds": 2.5587,
           "observed_odds": {
-            "NetBet.fr": 1.68
+            "NetBet.fr": 1.83
           },
           "best_historical_operator": "NetBet.fr",
-          "best_historical_odds": 1.68,
-          "best_historical_ev_pct": -34.34,
+          "best_historical_odds": 1.83,
+          "best_historical_ev_pct": -28.48,
           "best_within_window_ev_pct": null
         },
         {
@@ -131,11 +131,11 @@
           "v3_2_probability": 0.60918396,
           "fair_odds": 1.6415,
           "observed_odds": {
-            "NetBet.fr": 1.75
+            "NetBet.fr": 1.61
           },
           "best_historical_operator": "NetBet.fr",
-          "best_historical_odds": 1.75,
-          "best_historical_ev_pct": 6.61,
+          "best_historical_odds": 1.61,
+          "best_historical_ev_pct": -1.92,
           "best_within_window_ev_pct": null
         }
       ]
