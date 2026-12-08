@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-07T20:09:06+00:00",
-  "comparison_generated_at_utc": "2026-12-07T20:09:04+00:00",
+  "generated_at_utc": "2026-12-08T16:28:49+00:00",
+  "comparison_generated_at_utc": "2026-12-08T16:28:48+00:00",
   "policy": "RESEARCH_ONLY_NO_BET",
   "comparison_count": 2,
   "status_counts": {
@@ -23,8 +23,8 @@
       "player_a": "Alwi FARHAN",
       "player_b": "Victor LAI",
       "model_age_minutes": 1.6,
-      "ev_a_pct": -34.34,
-      "ev_b_pct": 6.61,
+      "ev_a_pct": -28.48,
+      "ev_b_pct": -1.92,
       "quality_status": "BLOCKED_UNVERIFIED",
       "reasons": "BOOKMAKER_PRICE_TIMESTAMP_UNKNOWN|EXECUTABLE_PRICE_UNVERIFIED|KICKOFF_UNVERIFIED|MARKET_DETAIL_UNVERIFIED",
       "decision": "NO_BET"

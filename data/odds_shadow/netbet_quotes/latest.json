@@ -2,104 +2,7 @@
   "bookmaker_price_updated_at": null,
   "candidate_count": 0,
   "candidate_urls": [],
-  "elo_comparisons": [
-    {
-      "bookmaker_price_updated_at": null,
-      "bwf_match_id": "5602:1580806",
-      "date_basis": "PUBLISHED_CALENDAR_DATE",
-      "decision": "NO_BET_SHADOW",
-      "event_url": "https://www.netbet.fr/badminton",
-      "listed_day_paris": "2026-12-09",
-      "market": "H2H_FULL_MATCH",
-      "model_asof_utc": "2026-12-07T16:53:51+00:00",
-      "operator": "NetBet.fr",
-      "quality_flags": [
-        "BOOKMAKER_UPDATE_TIME_UNKNOWN",
-        "EVENT_KICKOFF_UNVERIFIED",
-        "BOOKMAKER_MARKET_NOT_CONFIRMED_AT_BET",
-        "MODEL_PROVISIONAL",
-        "NO_BET"
-      ],
-      "side_1": {
-        "bookmaker_display": "Alwi Farhan",
-        "bwf_name": "Alwi FARHAN",
-        "decimal_odds": 1.68,
-        "illustrative_ev_pct": -27.59,
-        "model_fair_odds": 2.3202,
-        "model_probability": 0.43099503
-      },
-      "side_2": {
-        "bookmaker_display": "Victor Lai",
-        "bwf_name": "Victor LAI",
-        "decimal_odds": 1.75,
-        "illustrative_ev_pct": -0.42,
-        "model_fair_odds": 1.7575,
-        "model_probability": 0.56900497
-      },
-      "valid_pre_match_T0": false
-    },
-    {
-      "bookmaker_price_updated_at": null,
-      "bwf_match_id": "5602:1580801",
-      "date_basis": "PUBLISHED_CALENDAR_DATE",
-      "decision": "NO_BET_SHADOW",
-      "event_url": "https://www.netbet.fr/badminton",
-      "listed_day_paris": "2026-12-09",
-      "market": "H2H_FULL_MATCH",
-      "model_asof_utc": "2026-12-07T16:53:51+00:00",
-      "operator": "NetBet.fr",
-      "quality_flags": [
-        "BOOKMAKER_UPDATE_TIME_UNKNOWN",
-        "EVENT_KICKOFF_UNVERIFIED",
-        "BOOKMAKER_MARKET_NOT_CONFIRMED_AT_BET",
-        "MODEL_PROVISIONAL",
-        "NO_BET"
-      ],
-      "side_1": {
-        "bookmaker_display": "Christo Popov",
-        "bwf_name": "Christo POPOV",
-        "decimal_odds": 1.13,
-        "illustrative_ev_pct": -14.85,
-        "model_fair_odds": 1.327,
-        "model_probability": 0.75356743
-      },
-      "side_2": {
-        "bookmaker_display": "Tien Chen Chou",
-        "bwf_name": "CHOU Tien Chen",
-        "decimal_odds": 3.55,
-        "illustrative_ev_pct": -12.52,
-        "model_fair_odds": 4.0579,
-        "model_probability": 0.24643257
-      },
-      "valid_pre_match_T0": false
-    }
-  ],
-  "fixture_join_audit": [
-    {
-      "comparison_allowed": false,
-      "exact_player_pair_count": 1,
-      "listed_day_paris": "2026-12-09",
-      "model_rows_same_day": 4,
-      "model_rows_same_tournament_and_day": 4,
-      "players": [
-        "Alwi Farhan",
-        "Victor Lai"
-      ],
-      "status": "FIXTURE_PRESENT_REQUIRES_FULL_VALIDATION"
-    },
-    {
-      "comparison_allowed": false,
-      "exact_player_pair_count": 1,
-      "listed_day_paris": "2026-12-09",
-      "model_rows_same_day": 4,
-      "model_rows_same_tournament_and_day": 4,
-      "players": [
-        "Christo Popov",
-        "Tien Chen Chou"
-      ],
-      "status": "FIXTURE_PRESENT_REQUIRES_FULL_VALIDATION"
-    }
-  ],
+  "elo_comparisons": [],
   "index_badminton_link_count": 5,
   "index_badminton_link_examples": [
     "https://www.netbet.fr/badminton",
@@ -108,16 +11,16 @@
     "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-mixtes",
     "https://www.netbet.fr/badminton/international/world-tour-finals-f"
   ],
-  "index_body_sha256": "6de4505b912875af0a9f994ddeb1f54139bd0d071c30e96f70e3ba9c0bdbb69e",
+  "index_body_sha256": "c6cdf1480ac1f7f08c541ebf013d502b7cbbb957605157f7c923ce405fc43d73",
   "index_eligible_quotes": 2,
   "index_http_status": 200,
-  "index_link_count": 125,
+  "index_link_count": 127,
   "index_link_path_counts": {
     "": 9,
     "badminton": 7,
     "basketball": 4,
     "cashout": 2,
-    "evenement": 50,
+    "evenement": 52,
     "football": 8,
     "hockey-glace": 4,
     "paris-en-direct": 5,
@@ -133,11 +36,11 @@
       {
         "following_lines": [
           "Fukushima-Matsutomo",
-          "1.07",
+          "1.06",
           "Stoeva-Stoeva",
-          "4.40"
+          "4.60"
         ],
-        "market_line": 101,
+        "market_line": 107,
         "preceding_lines": [
           "Scores en direct",
           "Format des cotes",
@@ -161,19 +64,19 @@
           "Hoki-Kobayashi",
           "1.34",
           "Vendy-Lane",
-          "2.40"
+          "2.42"
         ],
-        "market_line": 112,
+        "market_line": 118,
         "preceding_lines": [
           "02:30",
           "Fukushima-Matsutomo",
           "Stoeva-Stoeva",
           "Qui va gagner le match ?",
           "Fukushima-Matsutomo",
-          "1.07",
+          "1.06",
           "Stoeva-Stoeva",
-          "4.40",
-          "+ 15",
+          "4.60",
+          "+ 18",
           "World Tour Finals, Doubles",
           "mer. 9 déc.",
           "02:30",
@@ -189,7 +92,7 @@
           "Watanabe-Taguchi",
           "1.60"
         ],
-        "market_line": 123,
+        "market_line": 129,
         "preceding_lines": [
           "02:30",
           "Hoki-Kobayashi",
@@ -198,8 +101,8 @@
           "Hoki-Kobayashi",
           "1.34",
           "Vendy-Lane",
-          "2.40",
-          "+ 15",
+          "2.42",
+          "+ 16",
           "World Tour Finals, Doubles Mixtes",
           "mer. 9 déc.",
           "03:20",
@@ -215,7 +118,7 @@
           "Ratchanok Intanon",
           "10.00"
         ],
-        "market_line": 134,
+        "market_line": 140,
         "preceding_lines": [
           "03:20",
           "Koga-Saito",
@@ -239,18 +142,18 @@
           "Liu-Tan",
           "1.01",
           "Hsu-Lin",
-          "10.00"
+          "9.75"
         ],
-        "market_line": 156,
+        "market_line": 162,
         "preceding_lines": [
           "04:10",
           "Alwi Farhan",
           "Victor Lai",
           "Qui va gagner le match ?",
           "Alwi Farhan",
-          "1.68",
+          "1.83",
           "Victor Lai",
-          "1.75",
+          "1.61",
           "+ 25",
           "World Tour Finals, Doubles (F)",
           "mer. 9 déc.",
@@ -267,7 +170,7 @@
           "Lundgaard-Vestergaard",
           "2.72"
         ],
-        "market_line": 167,
+        "market_line": 173,
         "preceding_lines": [
           "04:10",
           "Liu-Tan",
@@ -276,7 +179,7 @@
           "Liu-Tan",
           "1.01",
           "Hsu-Lin",
-          "10.00",
+          "9.75",
           "+ 15",
           "World Tour Finals, Doubles",
           "mer. 9 déc.",
@@ -294,16 +197,15 @@
   "index_resolved_url": "https://www.netbet.fr/badminton",
   "index_screenshot": "data/odds_shadow/visual_evidence/netbet_index.png",
   "index_url": "https://www.netbet.fr/badminton",
-  "model_snapshot": "data/model/snapshots/2026-12-07.csv",
-  "model_snapshot_sha256": "73fc088c20cf6f7b9e919a7321d18b7665c9371ce69e0eb46bed0b3fb62346ac",
-  "observed_at_utc": "2026-12-07T20:08:59+00:00",
+  "model_snapshot": null,
+  "observed_at_utc": "2026-12-08T16:28:42+00:00",
   "operator": "NetBet.fr",
   "page_audit_limit": 8,
   "page_audits": [],
   "policy": "SHADOW_ONLY_NO_BET_NO_SHEETS_NO_T0",
   "quotes": [
     {
-      "bookmaker_overround_pct": 16.67,
+      "bookmaker_overround_pct": 16.76,
       "competition_display": "World Tour Finals",
       "day_basis": "PUBLISHED_CALENDAR_DATE",
       "discipline": "MS",
@@ -311,18 +213,18 @@
       "listed_day_paris": "2026-12-09",
       "market": "H2H_FULL_MATCH",
       "market_probabilities_only_not_v32_ev": true,
-      "normalized_market_probability_1": 0.510204,
-      "normalized_market_probability_2": 0.489796,
-      "odds_1": 1.68,
-      "odds_2": 1.75,
+      "normalized_market_probability_1": 0.468023,
+      "normalized_market_probability_2": 0.531977,
+      "odds_1": 1.83,
+      "odds_2": 1.61,
       "player_1_display": "Alwi Farhan",
       "player_2_display": "Victor Lai",
-      "raw_implied_probability_1": 0.595238,
-      "raw_implied_probability_2": 0.571429,
+      "raw_implied_probability_1": 0.546448,
+      "raw_implied_probability_2": 0.621118,
       "verification": "LISTING_NEEDS_DETAIL_AND_PREMATCH_CONFIRMATION"
     },
     {
-      "bookmaker_overround_pct": 16.66,
+      "bookmaker_overround_pct": 16.0,
       "competition_display": "World Tour Finals",
       "day_basis": "PUBLISHED_CALENDAR_DATE",
       "discipline": "MS",
@@ -330,18 +232,20 @@
       "listed_day_paris": "2026-12-09",
       "market": "H2H_FULL_MATCH",
       "market_probabilities_only_not_v32_ev": true,
-      "normalized_market_probability_1": 0.758547,
-      "normalized_market_probability_2": 0.241453,
-      "odds_1": 1.13,
-      "odds_2": 3.55,
+      "normalized_market_probability_1": 0.730594,
+      "normalized_market_probability_2": 0.269406,
+      "odds_1": 1.18,
+      "odds_2": 3.2,
       "player_1_display": "Christo Popov",
       "player_2_display": "Tien Chen Chou",
-      "raw_implied_probability_1": 0.884956,
-      "raw_implied_probability_2": 0.28169,
+      "raw_implied_probability_1": 0.847458,
+      "raw_implied_probability_2": 0.3125,
       "verification": "LISTING_NEEDS_DETAIL_AND_PREMATCH_CONFIRMATION"
     }
   ],
-  "reason_counts": {},
+  "reason_counts": {
+    "MISSING_SAME_DAY_ELO_SNAPSHOT": 2
+  },
   "robots_status": "ALLOWED_BY_ROBOTS",
   "status": "OBSERVED_SHADOW_NEEDS_CONFIRMATION"
 }
