@@ -1,25 +1,19 @@
 {
   "policy": "RESEARCH_ONLY_NO_BET",
-  "generated_at_utc": "2026-12-08T18:58:45.730148+00:00",
+  "generated_at_utc": "2026-12-09T18:46:38.235591+00:00",
   "horizon_days": 14,
   "archive_counts": {
     "archives_scanned": 421
   },
   "days": {
-    "2026-12-09": {
-      "ms_unfinished": 26,
-      "paired_singles": 20,
-      "missing_pairing": 6,
-      "date_only_paired": 20
-    },
     "2026-12-10": {
-      "ms_unfinished": 4,
-      "paired_singles": 4,
+      "ms_unfinished": 12,
+      "paired_singles": 12,
       "missing_pairing": 0,
-      "date_only_paired": 4
+      "date_only_paired": 12
     }
   },
-  "total_ms_unfinished": 30,
-  "total_paired_singles": 24,
+  "total_ms_unfinished": 12,
+  "total_paired_singles": 12,
   "note": "BWF archives only; date-only starts are not verified kickoffs."
 }
