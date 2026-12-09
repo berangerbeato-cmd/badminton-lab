@@ -61,7 +61,7 @@
     "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-f",
     "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-mixtes"
   ],
-  "index_body_sha256": "43543642bbe8338d3c1ef50b020b5f6c348d9dbaa513d395010252d65a3faaa5",
+  "index_body_sha256": "99a27b86b267de7ce6f289c26dbba898ca978d71599720c5b7f9b1d803211c5c",
   "index_eligible_quotes": 1,
   "index_http_status": 200,
   "index_link_count": 127,
@@ -166,7 +166,7 @@
           "Zhiyi Wang",
           "1.05",
           "Ratchanok Intanon",
-          "4.80"
+          "4.70"
         ],
         "market_line": 138,
         "preceding_lines": [
@@ -203,8 +203,8 @@
           "Zhiyi Wang",
           "1.05",
           "Ratchanok Intanon",
-          "4.80",
-          "+ 26",
+          "4.70",
+          "+ 25",
           "World Tour Finals, Doubles",
           "jeu. 10 déc.",
           "04:10",
@@ -249,7 +249,7 @@
   "index_url": "https://www.netbet.fr/badminton",
   "model_snapshot": "data/model/snapshots/2026-12-09.csv",
   "model_snapshot_sha256": "f29d29f8c4a2448f0f9c0c865402c7f6275cde3c986cde24555685b98d82a819",
-  "observed_at_utc": "2026-12-09T20:55:01+00:00",
+  "observed_at_utc": "2026-12-09T21:26:35+00:00",
   "operator": "NetBet.fr",
   "page_audit_limit": 8,
   "page_audits": [],

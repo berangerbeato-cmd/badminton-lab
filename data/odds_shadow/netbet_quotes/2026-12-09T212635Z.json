@@ -1,0 +1,281 @@
+{
+  "bookmaker_price_updated_at": null,
+  "candidate_count": 0,
+  "candidate_urls": [],
+  "elo_comparisons": [
+    {
+      "bookmaker_price_updated_at": null,
+      "bwf_match_id": "5602:1580778",
+      "date_basis": "PUBLISHED_CALENDAR_DATE",
+      "decision": "NO_BET_SHADOW",
+      "event_url": "https://www.netbet.fr/badminton",
+      "listed_day_paris": "2026-12-10",
+      "market": "H2H_FULL_MATCH",
+      "model_asof_utc": "2026-12-09T18:52:18+00:00",
+      "operator": "NetBet.fr",
+      "quality_flags": [
+        "BOOKMAKER_UPDATE_TIME_UNKNOWN",
+        "EVENT_KICKOFF_UNVERIFIED",
+        "BOOKMAKER_MARKET_NOT_CONFIRMED_AT_BET",
+        "MODEL_PROVISIONAL",
+        "NO_BET"
+      ],
+      "side_1": {
+        "bookmaker_display": "Alwi Farhan",
+        "bwf_name": "Alwi FARHAN",
+        "decimal_odds": 1.38,
+        "illustrative_ev_pct": -9.81,
+        "model_fair_odds": 1.5301,
+        "model_probability": 0.65353842
+      },
+      "side_2": {
+        "bookmaker_display": "Tien Chen Chou",
+        "bwf_name": "CHOU Tien Chen",
+        "decimal_odds": 2.3,
+        "illustrative_ev_pct": -20.31,
+        "model_fair_odds": 2.8863,
+        "model_probability": 0.34646158
+      },
+      "valid_pre_match_T0": false
+    }
+  ],
+  "fixture_join_audit": [
+    {
+      "comparison_allowed": false,
+      "exact_player_pair_count": 1,
+      "listed_day_paris": "2026-12-10",
+      "model_rows_same_day": 12,
+      "model_rows_same_tournament_and_day": 4,
+      "players": [
+        "Alwi Farhan",
+        "Tien Chen Chou"
+      ],
+      "status": "FIXTURE_PRESENT_REQUIRES_FULL_VALIDATION"
+    }
+  ],
+  "index_badminton_link_count": 5,
+  "index_badminton_link_examples": [
+    "https://www.netbet.fr/badminton",
+    "https://www.netbet.fr/badminton/international/world-tour-finals-doubles",
+    "https://www.netbet.fr/badminton/international/world-tour-finals-f",
+    "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-f",
+    "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-mixtes"
+  ],
+  "index_body_sha256": "99a27b86b267de7ce6f289c26dbba898ca978d71599720c5b7f9b1d803211c5c",
+  "index_eligible_quotes": 1,
+  "index_http_status": 200,
+  "index_link_count": 127,
+  "index_link_path_counts": {
+    "": 9,
+    "badminton": 7,
+    "basketball": 4,
+    "cashout": 2,
+    "evenement": 50,
+    "football": 8,
+    "hockey-glace": 4,
+    "paris-en-direct": 5,
+    "promotions": 2,
+    "ski-alpin": 2,
+    "tennis": 4,
+    "zendesk": 2
+  },
+  "index_market_audit": {
+    "eligible_listing_rows": 1,
+    "markets_seen": 10,
+    "rejection_evidence": [
+      {
+        "following_lines": [
+          "Goh-Izzuddin",
+          "1.34",
+          "Vendy-Lane",
+          "2.40"
+        ],
+        "market_line": 105,
+        "preceding_lines": [
+          "Scores en direct",
+          "Format des cotes",
+          "Accueil",
+          "Badminton",
+          "Pariez sur",
+          "Badminton",
+          "À L'AFFICHE",
+          "TOUTE L'OFFRE BADMINTON",
+          "À Venir",
+          "World Tour Finals, Doubles",
+          "jeu. 10 déc.",
+          "02:30",
+          "Goh-Izzuddin",
+          "Vendy-Lane"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      },
+      {
+        "following_lines": [
+          "Se Young An",
+          "1.01",
+          "Tomoka Miyazaki",
+          "9.00"
+        ],
+        "market_line": 116,
+        "preceding_lines": [
+          "02:30",
+          "Goh-Izzuddin",
+          "Vendy-Lane",
+          "Qui va gagner le match ?",
+          "Goh-Izzuddin",
+          "1.34",
+          "Vendy-Lane",
+          "2.40",
+          "+ 23",
+          "World Tour Finals (F)",
+          "jeu. 10 déc.",
+          "02:30",
+          "Se Young An",
+          "Tomoka Miyazaki"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      },
+      {
+        "following_lines": [
+          "Fukushima-Matsutomo",
+          "1.01",
+          "Hsu-Lin",
+          "7.00"
+        ],
+        "market_line": 127,
+        "preceding_lines": [
+          "02:30",
+          "Se Young An",
+          "Tomoka Miyazaki",
+          "Qui va gagner le match ?",
+          "Se Young An",
+          "1.01",
+          "Tomoka Miyazaki",
+          "9.00",
+          "+ 25",
+          "World Tour Finals, Doubles (F)",
+          "jeu. 10 déc.",
+          "03:20",
+          "Fukushima-Matsutomo",
+          "Hsu-Lin"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      },
+      {
+        "following_lines": [
+          "Zhiyi Wang",
+          "1.05",
+          "Ratchanok Intanon",
+          "4.70"
+        ],
+        "market_line": 138,
+        "preceding_lines": [
+          "03:20",
+          "Fukushima-Matsutomo",
+          "Hsu-Lin",
+          "Qui va gagner le match ?",
+          "Fukushima-Matsutomo",
+          "1.01",
+          "Hsu-Lin",
+          "7.00",
+          "+ 23",
+          "World Tour Finals (F)",
+          "jeu. 10 déc.",
+          "03:20",
+          "Zhiyi Wang",
+          "Ratchanok Intanon"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      },
+      {
+        "following_lines": [
+          "Hoki-Kobayashi",
+          "1.20",
+          "Lundgaard-Vestergaard",
+          "3.05"
+        ],
+        "market_line": 149,
+        "preceding_lines": [
+          "03:20",
+          "Zhiyi Wang",
+          "Ratchanok Intanon",
+          "Qui va gagner le match ?",
+          "Zhiyi Wang",
+          "1.05",
+          "Ratchanok Intanon",
+          "4.70",
+          "+ 25",
+          "World Tour Finals, Doubles",
+          "jeu. 10 déc.",
+          "04:10",
+          "Hoki-Kobayashi",
+          "Lundgaard-Vestergaard"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      },
+      {
+        "following_lines": [
+          "Liu-Tan",
+          "1.01",
+          "Stoeva-Stoeva",
+          "8.50"
+        ],
+        "market_line": 160,
+        "preceding_lines": [
+          "04:10",
+          "Hoki-Kobayashi",
+          "Lundgaard-Vestergaard",
+          "Qui va gagner le match ?",
+          "Hoki-Kobayashi",
+          "1.20",
+          "Lundgaard-Vestergaard",
+          "3.05",
+          "+ 18",
+          "World Tour Finals, Doubles (F)",
+          "jeu. 10 déc.",
+          "04:10",
+          "Liu-Tan",
+          "Stoeva-Stoeva"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      }
+    ],
+    "rejections": {
+      "NON_MS_COMPETITION": 9
+    }
+  },
+  "index_resolved_url": "https://www.netbet.fr/badminton",
+  "index_screenshot": "data/odds_shadow/visual_evidence/netbet_index.png",
+  "index_url": "https://www.netbet.fr/badminton",
+  "model_snapshot": "data/model/snapshots/2026-12-09.csv",
+  "model_snapshot_sha256": "f29d29f8c4a2448f0f9c0c865402c7f6275cde3c986cde24555685b98d82a819",
+  "observed_at_utc": "2026-12-09T21:26:35+00:00",
+  "operator": "NetBet.fr",
+  "page_audit_limit": 8,
+  "page_audits": [],
+  "policy": "SHADOW_ONLY_NO_BET_NO_SHEETS_NO_T0",
+  "quotes": [
+    {
+      "bookmaker_overround_pct": 15.94,
+      "competition_display": "World Tour Finals",
+      "day_basis": "PUBLISHED_CALENDAR_DATE",
+      "discipline": "MS",
+      "event_page_url": "https://www.netbet.fr/badminton",
+      "listed_day_paris": "2026-12-10",
+      "market": "H2H_FULL_MATCH",
+      "market_probabilities_only_not_v32_ev": true,
+      "normalized_market_probability_1": 0.625,
+      "normalized_market_probability_2": 0.375,
+      "odds_1": 1.38,
+      "odds_2": 2.3,
+      "player_1_display": "Alwi Farhan",
+      "player_2_display": "Tien Chen Chou",
+      "raw_implied_probability_1": 0.724638,
+      "raw_implied_probability_2": 0.434783,
+      "verification": "LISTING_NEEDS_DETAIL_AND_PREMATCH_CONFIRMATION"
+    }
+  ],
+  "reason_counts": {},
+  "robots_status": "ALLOWED_BY_ROBOTS",
+  "status": "OBSERVED_SHADOW_NEEDS_CONFIRMATION"
+}
