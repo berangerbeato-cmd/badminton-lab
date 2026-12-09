@@ -43,7 +43,7 @@
     "QUOTE_OBSERVED_REQUIRES_VALIDATION": 2,
     "UNKNOWN_OR_UNCLASSIFIED": 2
   },
-  "generated_at_utc": "2026-12-09T18:48:26.799046+00:00",
+  "generated_at_utc": "2026-12-09T20:55:07.440861+00:00",
   "policy": "RESEARCH_ONLY_NO_BET",
   "status": "QUOTES_REQUIRE_MATCH_AND_TIME_VALIDATION",
   "model_fixture_count": 12,
@@ -149,8 +149,8 @@
     "unibet_fr": {
       "status": "NO_CONFIDENT_PREMATCH_QUOTES",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-09T18:47:27+00:00",
-      "parser_notes": "no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-09T19:47:25.455030+01:00",
+      "observed_at_utc": "2026-12-09T20:54:05+00:00",
+      "parser_notes": "no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-09T21:54:03.129044+01:00",
       "index_market_audit": null,
       "reason_counts": null,
       "blocker": "NO_CONFIDENT_QUOTES_EXTRACTED"
@@ -158,7 +158,7 @@
     "netbet_quotes": {
       "status": "OBSERVED_SHADOW_NEEDS_CONFIRMATION",
       "quote_count": 1,
-      "observed_at_utc": "2026-12-09T18:48:21+00:00",
+      "observed_at_utc": "2026-12-09T20:55:01+00:00",
       "parser_notes": null,
       "index_market_audit": {
         "eligible_listing_rows": 1,
@@ -167,11 +167,11 @@
           {
             "following_lines": [
               "Goh-Izzuddin",
-              "1.40",
+              "1.34",
               "Vendy-Lane",
-              "2.22"
+              "2.40"
             ],
-            "market_line": 109,
+            "market_line": 105,
             "preceding_lines": [
               "Scores en direct",
               "Format des cotes",
@@ -197,17 +197,17 @@
               "Tomoka Miyazaki",
               "9.00"
             ],
-            "market_line": 120,
+            "market_line": 116,
             "preceding_lines": [
               "02:30",
               "Goh-Izzuddin",
               "Vendy-Lane",
               "Qui va gagner le match ?",
               "Goh-Izzuddin",
-              "1.40",
+              "1.34",
               "Vendy-Lane",
-              "2.22",
-              "+ 17",
+              "2.40",
+              "+ 23",
               "World Tour Finals (F)",
               "jeu. 10 déc.",
               "02:30",
@@ -221,9 +221,9 @@
               "Fukushima-Matsutomo",
               "1.01",
               "Hsu-Lin",
-              "6.75"
+              "7.00"
             ],
-            "market_line": 131,
+            "market_line": 127,
             "preceding_lines": [
               "02:30",
               "Se Young An",
@@ -249,7 +249,7 @@
               "Ratchanok Intanon",
               "4.80"
             ],
-            "market_line": 142,
+            "market_line": 138,
             "preceding_lines": [
               "03:20",
               "Fukushima-Matsutomo",
@@ -258,8 +258,8 @@
               "Fukushima-Matsutomo",
               "1.01",
               "Hsu-Lin",
-              "6.75",
-              "+ 17",
+              "7.00",
+              "+ 23",
               "World Tour Finals (F)",
               "jeu. 10 déc.",
               "03:20",
@@ -275,7 +275,7 @@
               "Lundgaard-Vestergaard",
               "3.05"
             ],
-            "market_line": 153,
+            "market_line": 149,
             "preceding_lines": [
               "03:20",
               "Zhiyi Wang",
@@ -301,7 +301,7 @@
               "Stoeva-Stoeva",
               "8.50"
             ],
-            "market_line": 164,
+            "market_line": 160,
             "preceding_lines": [
               "04:10",
               "Hoki-Kobayashi",
@@ -325,15 +325,13 @@
           "NON_MS_COMPETITION": 9
         }
       },
-      "reason_counts": {
-        "MISSING_SAME_DAY_ELO_SNAPSHOT": 1
-      },
+      "reason_counts": {},
       "blocker": "QUOTE_OBSERVED_REQUIRES_VALIDATION"
     },
     "betclic_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-09T18:47:45+00:00",
+      "observed_at_utc": "2026-12-09T20:54:25+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -342,7 +340,7 @@
     "betsson_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-09T18:47:59+00:00",
+      "observed_at_utc": "2026-12-09T20:54:40+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -351,7 +349,7 @@
     "bwin_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-09T18:47:33+00:00",
+      "observed_at_utc": "2026-12-09T20:54:13+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -360,7 +358,7 @@
     "fdj_pos_fr": {
       "status": "OBSERVED_SHADOW_RETAIL_NOT_EXECUTABLE_ONLINE",
       "quote_count": 4,
-      "observed_at_utc": "2026-12-09T18:47:34+00:00",
+      "observed_at_utc": "2026-12-09T20:54:14+00:00",
       "parser_notes": "retail face-à-face rows; audited 1 retail MS pages",
       "index_market_audit": null,
       "reason_counts": null,
@@ -369,7 +367,7 @@
     "winamax_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-09T18:47:46+00:00",
+      "observed_at_utc": "2026-12-09T20:54:26+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -378,7 +376,7 @@
     "pmu_fr": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-09T18:47:55+00:00",
+      "observed_at_utc": "2026-12-09T20:54:35+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -387,7 +385,7 @@
     "oddschecker_badminton": {
       "status": "REJECT_HTTP_STATUS_OR_REDIRECT",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-09T18:48:01+00:00",
+      "observed_at_utc": "2026-12-09T20:54:42+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -396,7 +394,7 @@
     "oddspedia_badminton": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-09T18:48:00+00:00",
+      "observed_at_utc": "2026-12-09T20:54:41+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -405,7 +403,7 @@
     "oddsportal_badminton": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-09T18:48:17+00:00",
+      "observed_at_utc": "2026-12-09T20:54:58+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
