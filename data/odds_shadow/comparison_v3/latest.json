@@ -1,6 +1,6 @@
 {
   "schema_version": "badminton_v3_2_shadow_compare_v1",
-  "generated_at_utc": "2026-12-09T21:27:18+00:00",
+  "generated_at_utc": "2026-12-09T21:47:35+00:00",
   "policy": "SHADOW_ONLY_NO_BET_NO_T0_NO_SHEETS_WRITE",
   "model": "bwf_v3_2_score_rest_live",
   "max_age_seconds": 2700,
@@ -17,7 +17,7 @@
       ]
     },
     "NetBet.fr": {
-      "observation_utc": "2026-12-09T21:26:35+00:00",
+      "observation_utc": "2026-12-09T21:38:22+00:00",
       "snapshot_status": "OK",
       "snapshot_path": "data/model_v3_2_live/snapshots/2026-12-09.csv",
       "snapshot_sha256": "c3b9a8c83aaec9fe1c12b640a290bab62670d58769e195f36264973460cc5904",
@@ -43,8 +43,8 @@
       "executable_price_verified": false,
       "source_details": {
         "NetBet.fr": {
-          "observed_at_utc": "2026-12-09T21:26:35+00:00",
-          "age_seconds": 43,
+          "observed_at_utc": "2026-12-09T21:38:22+00:00",
+          "age_seconds": 554,
           "current": true,
           "source_url": "https://www.netbet.fr/badminton",
           "quality_flags": [
@@ -63,11 +63,11 @@
           "v3_2_probability": 0.55865883,
           "fair_odds": 1.79,
           "observed_odds": {
-            "NetBet.fr": 1.38
+            "NetBet.fr": 1.39
           },
           "best_historical_operator": "NetBet.fr",
-          "best_historical_odds": 1.38,
-          "best_historical_ev_pct": -22.91,
+          "best_historical_odds": 1.39,
+          "best_historical_ev_pct": -22.35,
           "best_within_window_ev_pct": null
         },
         {
@@ -76,11 +76,11 @@
           "v3_2_probability": 0.44134117,
           "fair_odds": 2.2658,
           "observed_odds": {
-            "NetBet.fr": 2.3
+            "NetBet.fr": 2.25
           },
           "best_historical_operator": "NetBet.fr",
-          "best_historical_odds": 2.3,
-          "best_historical_ev_pct": 1.51,
+          "best_historical_odds": 2.25,
+          "best_historical_ev_pct": -0.7,
           "best_within_window_ev_pct": null
         }
       ]
