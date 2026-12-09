@@ -876,6 +876,12 @@
     "matches": 75
   },
   {
+    "player_id": "74022",
+    "name": "Tanvi Reddy ANDLURI",
+    "elo": 1580.250857960125,
+    "matches": 7
+  },
+  {
     "player_id": "74880",
     "name": "Adita RAO",
     "elo": 1580.072513582723,
@@ -1006,12 +1012,6 @@
     "name": "Sydney GO",
     "elo": 1553.1195269341574,
     "matches": 9
-  },
-  {
-    "player_id": "74022",
-    "name": "Tanvi Reddy ANDLURI",
-    "elo": 1553.104199726025,
-    "matches": 6
   },
   {
     "player_id": "64193",
@@ -1806,6 +1806,12 @@
     "matches": 4
   },
   {
+    "player_id": "80615",
+    "name": "Vennala KALAGOTLA",
+    "elo": 1509.2902672892958,
+    "matches": 2
+  },
+  {
     "player_id": "95555",
     "name": "Chih-Yun CHENG",
     "elo": 1509.2517699739915,
@@ -2344,6 +2350,12 @@
     "name": "Xin Yi GUO",
     "elo": 1497.7179735537159,
     "matches": 6
+  },
+  {
+    "player_id": "61594",
+    "name": "Madhumitha SUNDARAPANDIAN",
+    "elo": 1497.61972467216,
+    "matches": 8
   },
   {
     "player_id": "20077",
@@ -2976,12 +2988,6 @@
     "matches": 1
   },
   {
-    "player_id": "80615",
-    "name": "Vennala KALAGOTLA",
-    "elo": 1478.2324371922482,
-    "matches": 1
-  },
-  {
     "player_id": "75567",
     "name": "BU Jin Yi",
     "elo": 1478.0599608787545,
@@ -3226,6 +3232,12 @@
     "name": "Clarisa PIE",
     "elo": 1472.9496111201004,
     "matches": 3
+  },
+  {
+    "player_id": "93403",
+    "name": "Kundu GARIMA",
+    "elo": 1472.8533417659,
+    "matches": 1
   },
   {
     "player_id": "80824",
@@ -4530,12 +4542,6 @@
     "matches": 1
   },
   {
-    "player_id": "66073",
-    "name": "Aneri KOTAK",
-    "elo": 1468.0,
-    "matches": 1
-  },
-  {
     "player_id": "92903",
     "name": "Wening Arviani SABRINA",
     "elo": 1468.0,
@@ -4756,12 +4762,6 @@
     "name": "Paula RODAS",
     "elo": 1465.9787861619993,
     "matches": 1
-  },
-  {
-    "player_id": "61594",
-    "name": "Madhumitha SUNDARAPANDIAN",
-    "elo": 1465.950229198654,
-    "matches": 7
   },
   {
     "player_id": "87987",
@@ -5169,12 +5169,6 @@
     "player_id": "37278",
     "name": "Mariangel GARCIA",
     "elo": 1462.405847918109,
-    "matches": 1
-  },
-  {
-    "player_id": "70689",
-    "name": "Ananya AGRAWAL",
-    "elo": 1462.361694292482,
     "matches": 1
   },
   {
@@ -6132,6 +6126,12 @@
     "matches": 15
   },
   {
+    "player_id": "66073",
+    "name": "Aneri KOTAK",
+    "elo": 1436.9421699029524,
+    "matches": 2
+  },
+  {
     "player_id": "90330",
     "name": "Shalom Tapiwanashe SIBANDA",
     "elo": 1436.6707878206798,
@@ -6328,6 +6328,12 @@
     "name": "Jemimah LEUNG FOR SANG",
     "elo": 1430.7035377465245,
     "matches": 5
+  },
+  {
+    "player_id": "70689",
+    "name": "Ananya AGRAWAL",
+    "elo": 1430.692198818976,
+    "matches": 2
   },
   {
     "player_id": "61189",
