@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T21:26:59+00:00",
+  "generated_at_utc": "2026-12-09T21:46:12+00:00",
   "match_count": 1,
   "matches": [
     {
@@ -15,8 +15,8 @@
       "players": [
         {
           "best_historical_observation": {
-            "decimal_odds": 1.38,
-            "ev_pct": -9.81,
+            "decimal_odds": 1.39,
+            "ev_pct": -9.16,
             "operator": "NetBet.fr",
             "qualifier": "HISTORICAL_OBSERVED_NOT_PROVEN_SIMULTANEOUS"
           },
@@ -25,13 +25,13 @@
           "model_probability": 0.65353842,
           "name": "Alwi FARHAN",
           "observed_odds": {
-            "NetBet.fr": 1.38
+            "NetBet.fr": 1.39
           }
         },
         {
           "best_historical_observation": {
-            "decimal_odds": 2.3,
-            "ev_pct": -20.31,
+            "decimal_odds": 2.25,
+            "ev_pct": -22.05,
             "operator": "NetBet.fr",
             "qualifier": "HISTORICAL_OBSERVED_NOT_PROVEN_SIMULTANEOUS"
           },
@@ -40,16 +40,16 @@
           "model_probability": 0.34646158,
           "name": "CHOU Tien Chen",
           "observed_odds": {
-            "NetBet.fr": 2.3
+            "NetBet.fr": 2.25
           }
         }
       ],
       "source_details": {
         "NetBet.fr": {
-          "age_seconds": 25,
+          "age_seconds": 471,
           "current": true,
           "model_snapshot_sha256": "f29d29f8c4a2448f0f9c0c865402c7f6275cde3c986cde24555685b98d82a819",
-          "observed_at_utc": "2026-12-09T21:26:35+00:00",
+          "observed_at_utc": "2026-12-09T21:38:22+00:00",
           "quality_flags": [
             "BOOKMAKER_UPDATE_TIME_UNKNOWN",
             "EVENT_KICKOFF_UNVERIFIED",
@@ -75,7 +75,7 @@
   "schema_version": "badminton_shadow_comparator_v2.1",
   "sources": {
     "NetBet.fr": {
-      "observation_utc": "2026-12-09T21:26:35+00:00",
+      "observation_utc": "2026-12-09T21:38:22+00:00",
       "operator": "NetBet.fr",
       "rejected": [],
       "rows_current": 1,
