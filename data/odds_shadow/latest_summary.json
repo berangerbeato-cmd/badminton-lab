@@ -1,19 +1,19 @@
 {
-  "observed_at_utc": "2026-12-10T22:34:14+00:00",
+  "observed_at_utc": "2026-12-10T22:36:44+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 4,
   "sources": {
     "unibet_fr": {
-      "status": "NO_CONFIDENT_PREMATCH_QUOTES",
+      "status": "REJECT_HTTP_CACHE_AGE",
       "quotes": 0,
       "robots_status": "ALLOWED_BY_ROBOTS",
       "http_status": 200,
       "resolved_url": "https://www.unibet.fr/paris-badminton",
-      "parser_notes": "no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-10T23:34:14.801924+01:00",
+      "parser_notes": null,
       "error": null,
-      "cache_age_seconds": null,
-      "body_sha256": "946a66a12e30d873380ad6481bebc03ad2edb6b1466ada76ffa92418e17b8514",
+      "cache_age_seconds": "166",
+      "body_sha256": "9d0f6b29aa2fd1e1b61d9a25dd6b3456e7fe19982b9b8ab95d94e2e0c8c48701",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "52b883cf7525878ed5b230a803d9a004e8ad759df0f02c46502b58e672365040",
+      "body_sha256": "ca4739456967865d55874ebee93e243031d715dffe79b493724163630a327347",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "cdfba245a28c98100ff77e65f2caf969a026c6f70582b80eabc3bef3b3d0b216",
+      "body_sha256": "be558d90caf64d12ad7881325d510d67772290ba920d4aaa459aa07dfed12b86",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "8e3f250f5d812b3c0af099a397fc9f2cee13e2a56df3c34ea8fe71e12de0e088",
+      "body_sha256": "2f96fdb0c828ca9b20c6bc52017d90474fd57b7044393d205b3fef3867a9ac14",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "95",
-      "body_sha256": "c4bd0c746c80cefb3212f88afc568207ad4b622a72a9fcbe9809541766563e8b",
+      "cache_age_seconds": "251",
+      "body_sha256": "50624e22e20ba703576defac5dfa3512cca3c500eab1fa4b85d421b56f7029cc",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/huang-harry-tUNv8gSR/shettigar-pranay-fkSTKaxe/?mid=WpqvvJk5",
@@ -175,17 +175,17 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/vitidsarn-sarunrak-txNVWOq3/wang-pei-yu-4vvMs4th/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "be2ca55351baea24a061538aec7d11e13c5b0ac3b272b9d5381ba2bfcda380d8",
+        "body_sha256": "5f3fe25534810ef4657e117679536ae9b29e2154828cd3fbb531ec7a9574f196",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Sarunrak Vitidsarn - Pei Yu Wang (10/12/2026)\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nPublicité\nBADMINTONBWF WORLD TOUR - FEMMESODISHA MASTERS - 1/8 DE FINALE\nNouvelle fenêtre\n10.12.2026 06:15\nVitidsarn S.\nBWF\n: 66.\n1\n-\n2\nTERMINÉ\nWang P. Y.\nBWF\n: 86.\n1\n-\n2\nTERMINÉ\nMATCH\nCOTES\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nVitidsarn S.\n1\n18\n21\n17\nWang P. Y.\n2\n21\n14\n21\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n1.20\n4.30\nVoir plus\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nBET365 - Bet $10 Get $150 in Bonus Bets Win or Lose\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET Please gamble responsibly. Minimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions",
+        "text_excerpt_for_debug": "Sarunrak Vitidsarn - Pei Yu Wang (10/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESODISHA MASTERS - 1/8 DE FINALE\nNouvelle fenêtre\n10.12.2026 06:15\nVitidsarn S.\nBWF\n: 66.\n1\n-\n2\nTERMINÉ\nWang P. Y.\nBWF\n: 86.\n1\n-\n2\nTERMINÉ\nMATCH\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nVitidsarn S.\n1\n18\n21\n17\nWang P. Y.\n2\n21\n14\n21\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\nINFORMATIONS DE MATCH\nSTADE:\nJawaharlal Nehru Indoor Stadium\n (Cuttack)\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nTOURNOIS ACTUELS\nBWF WT Odisha Masters Hommes\nBWF WT World Tour Finals Hommes\nBWF WT Odisha Masters Femmes\nBWF WT World Tour Finals Femmes\nBWF WT Odisha Masters Doubles Hommes\nBWF WT World Tour Finals Doubles Hommes\nBWF WT Odisha Masters Doubles Femmes\nBWF WT World Tour Finals Doubles Femmes\nBWF WT Odisha Masters Doubles Mixtes\nBWF WT World Tour Finals Doubles Mixtes\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Pr",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 6904,
+        "body_characters": 5371,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
         "appears_mens_singles": false,
         "eligible_for_odds_comparison": false,
-        "comparison_block_reason": "NO_VERIFIED_BOOKMAKER_PRICES",
+        "comparison_block_reason": "ODDS_SECTION_PLACEHOLDERS",
         "contains_odds_heading": true,
         "odds_section_lines": [
           "HOME/AWAY",
@@ -194,20 +194,11 @@
           "-",
           "-",
           "-",
-          "-",
-          "-",
-          "-",
-          "-",
-          "-",
-          "1.20",
-          "4.30"
+          "-"
         ],
-        "odds_section_dash_count": 8,
-        "odds_section_decimal_prices": [
-          "1.20",
-          "4.30"
-        ],
-        "odds_section_placeholder_only": false,
+        "odds_section_dash_count": 4,
+        "odds_section_decimal_prices": [],
+        "odds_section_placeholder_only": true,
         "odds_section_bookmaker_names": [],
         "contains_bookmaker_names": []
       }
@@ -221,7 +212,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "31e439fa791bb283aa73017dc74c3225222af3800d2fe5d9914133ff689b3a6c",
+      "body_sha256": "867041f035c835c04354c838a4685a2eb162d5bf51798923d505c1376b5fe710",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }

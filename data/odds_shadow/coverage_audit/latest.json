@@ -7,8 +7,8 @@
     },
     {
       "source": "unibet_fr",
-      "priority": 2,
-      "action": "Inspect public page structure and discipline/date sections; do not interpret live prices as prematch."
+      "priority": 3,
+      "action": "Record access limitation; do not bypass robots, authentication or geoblocks."
     },
     {
       "source": "betclic_fr",
@@ -43,13 +43,12 @@
   ],
   "blocker_counts": {
     "ACCESS_NOT_PERMITTED_OR_UNAVAILABLE": 5,
-    "HTTP_OR_REDIRECT_REJECTED": 1,
+    "HTTP_OR_REDIRECT_REJECTED": 2,
     "MARKETS_SEEN_BUT_UNVERIFIED": 1,
-    "NO_CONFIDENT_QUOTES_EXTRACTED": 1,
     "QUOTE_OBSERVED_REQUIRES_VALIDATION": 1,
     "UNKNOWN_OR_UNCLASSIFIED": 2
   },
-  "generated_at_utc": "2026-12-10T20:44:54.580701+00:00",
+  "generated_at_utc": "2026-12-10T22:37:57.190021+00:00",
   "policy": "RESEARCH_ONLY_NO_BET",
   "status": "QUOTES_REQUIRE_MATCH_AND_TIME_VALIDATION",
   "model_fixture_count": 8,
@@ -121,31 +120,31 @@
   ],
   "source_audit": {
     "unibet_fr": {
-      "status": "NO_CONFIDENT_PREMATCH_QUOTES",
+      "status": "REJECT_HTTP_CACHE_AGE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-10T20:43:49+00:00",
-      "parser_notes": "no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-10T21:43:49.141605+01:00",
+      "observed_at_utc": "2026-12-10T22:36:46+00:00",
+      "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
-      "blocker": "NO_CONFIDENT_QUOTES_EXTRACTED"
+      "blocker": "HTTP_OR_REDIRECT_REJECTED"
     },
     "netbet_quotes": {
       "status": "NO_CONFIDENT_QUOTES",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-10T20:44:48+00:00",
+      "observed_at_utc": "2026-12-10T22:37:50+00:00",
       "parser_notes": null,
       "index_market_audit": {
         "eligible_listing_rows": 0,
-        "markets_seen": 10,
+        "markets_seen": 11,
         "rejection_evidence": [
           {
             "following_lines": [
               "Goh-Izzuddin",
-              "1.57",
+              "1.47",
               "Hoki-Kobayashi",
-              "1.90"
+              "2.07"
             ],
-            "market_line": 103,
+            "market_line": 109,
             "preceding_lines": [
               "Scores en direct",
               "Format des cotes",
@@ -155,6 +154,32 @@
               "Badminton",
               "À L'AFFICHE",
               "TOUTE L'OFFRE BADMINTON",
+              "Populaires",
+              "World Tour Finals, Doubles",
+              "ven. 11 déc.",
+              "02:30",
+              "Goh-Izzuddin",
+              "Hoki-Kobayashi"
+            ],
+            "reason": "NON_MS_COMPETITION"
+          },
+          {
+            "following_lines": [
+              "Goh-Izzuddin",
+              "1.47",
+              "Hoki-Kobayashi",
+              "2.07"
+            ],
+            "market_line": 123,
+            "preceding_lines": [
+              "Qui va gagner le match ?",
+              "Goh-Izzuddin",
+              "1.47",
+              "Hoki-Kobayashi",
+              "2.07",
+              "+ 24",
+              "Toute l'offre Badminton",
+              "(19)",
               "À Venir",
               "World Tour Finals, Doubles",
               "ven. 11 déc.",
@@ -171,16 +196,16 @@
               "Koga-Saito",
               "4.80"
             ],
-            "market_line": 114,
+            "market_line": 134,
             "preceding_lines": [
               "02:30",
               "Goh-Izzuddin",
               "Hoki-Kobayashi",
               "Qui va gagner le match ?",
               "Goh-Izzuddin",
-              "1.57",
+              "1.47",
               "Hoki-Kobayashi",
-              "1.90",
+              "2.07",
               "+ 24",
               "World Tour Finals, Doubles Mixtes",
               "ven. 11 déc.",
@@ -193,11 +218,11 @@
           {
             "following_lines": [
               "Alfian-Fikri",
-              "1.41",
+              "1.34",
               "Chen-Liu",
-              "2.22"
+              "2.40"
             ],
-            "market_line": 125,
+            "market_line": 145,
             "preceding_lines": [
               "02:30",
               "Jiang-Wei",
@@ -218,51 +243,25 @@
           },
           {
             "following_lines": [
-              "Vendy-Lane",
-              "1.39",
-              "Lundgaard-Vestergaard",
-              "2.27"
-            ],
-            "market_line": 136,
-            "preceding_lines": [
-              "03:20",
-              "Alfian-Fikri",
-              "Chen-Liu",
-              "Qui va gagner le match ?",
-              "Alfian-Fikri",
-              "1.41",
-              "Chen-Liu",
-              "2.22",
-              "+ 24",
-              "World Tour Finals, Doubles",
-              "ven. 11 déc.",
-              "03:20",
-              "Vendy-Lane",
-              "Lundgaard-Vestergaard"
-            ],
-            "reason": "NON_MS_COMPETITION"
-          },
-          {
-            "following_lines": [
               "Delrue-Gicquel",
               "1.25",
               "Watanabe-Taguchi",
               "2.75"
             ],
-            "market_line": 147,
+            "market_line": 156,
             "preceding_lines": [
               "03:20",
-              "Vendy-Lane",
-              "Lundgaard-Vestergaard",
+              "Alfian-Fikri",
+              "Chen-Liu",
               "Qui va gagner le match ?",
-              "Vendy-Lane",
-              "1.39",
-              "Lundgaard-Vestergaard",
-              "2.27",
+              "Alfian-Fikri",
+              "1.34",
+              "Chen-Liu",
+              "2.40",
               "+ 24",
               "World Tour Finals, Doubles Mixtes",
               "ven. 11 déc.",
-              "04:10",
+              "03:20",
               "Delrue-Gicquel",
               "Watanabe-Taguchi"
             ],
@@ -270,14 +269,14 @@
           },
           {
             "following_lines": [
-              "Kim-Seo",
-              "1.15",
-              "Liang-Wang",
-              "3.40"
+              "Vendy-Lane",
+              "1.39",
+              "Lundgaard-Vestergaard",
+              "2.25"
             ],
-            "market_line": 158,
+            "market_line": 167,
             "preceding_lines": [
-              "04:10",
+              "03:20",
               "Delrue-Gicquel",
               "Watanabe-Taguchi",
               "Qui va gagner le match ?",
@@ -288,15 +287,15 @@
               "+ 24",
               "World Tour Finals, Doubles",
               "ven. 11 déc.",
-              "04:10",
-              "Kim-Seo",
-              "Liang-Wang"
+              "03:20",
+              "Vendy-Lane",
+              "Lundgaard-Vestergaard"
             ],
             "reason": "NON_MS_COMPETITION"
           }
         ],
         "rejections": {
-          "NON_MS_COMPETITION": 10
+          "NON_MS_COMPETITION": 11
         }
       },
       "reason_counts": {},
@@ -305,7 +304,7 @@
     "betclic_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-10T20:44:08+00:00",
+      "observed_at_utc": "2026-12-10T22:37:08+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -314,7 +313,7 @@
     "betsson_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-10T20:44:24+00:00",
+      "observed_at_utc": "2026-12-10T22:37:24+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -323,7 +322,7 @@
     "bwin_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-10T20:43:56+00:00",
+      "observed_at_utc": "2026-12-10T22:36:53+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -332,7 +331,7 @@
     "fdj_pos_fr": {
       "status": "OBSERVED_SHADOW_RETAIL_NOT_EXECUTABLE_ONLINE",
       "quote_count": 4,
-      "observed_at_utc": "2026-12-10T20:43:57+00:00",
+      "observed_at_utc": "2026-12-10T22:36:54+00:00",
       "parser_notes": "retail face-à-face rows; audited 1 retail MS pages",
       "index_market_audit": null,
       "reason_counts": null,
@@ -341,7 +340,7 @@
     "winamax_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-10T20:44:10+00:00",
+      "observed_at_utc": "2026-12-10T22:37:09+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -350,7 +349,7 @@
     "pmu_fr": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-10T20:44:19+00:00",
+      "observed_at_utc": "2026-12-10T22:37:20+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -359,7 +358,7 @@
     "oddschecker_badminton": {
       "status": "REJECT_HTTP_STATUS_OR_REDIRECT",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-10T20:44:26+00:00",
+      "observed_at_utc": "2026-12-10T22:37:27+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -368,7 +367,7 @@
     "oddspedia_badminton": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-10T20:44:25+00:00",
+      "observed_at_utc": "2026-12-10T22:37:25+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -377,7 +376,7 @@
     "oddsportal_badminton": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-10T20:44:43+00:00",
+      "observed_at_utc": "2026-12-10T22:37:45+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
