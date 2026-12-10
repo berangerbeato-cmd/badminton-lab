@@ -1,6 +1,6 @@
 {
   "model": "bwf_elo_ms_platt_v1",
-  "generated_at_utc": "2026-12-09T18:52:18.496275+00:00",
+  "generated_at_utc": "2026-12-10T20:46:50.269954+00:00",
   "baseline_model": "bwf_elo_ms_v0",
   "k": 48,
   "fit_year": 2024,
@@ -149,17 +149,17 @@
       }
     ]
   },
-  "upcoming_count": 12,
+  "upcoming_count": 8,
   "snapshot_policy": "Rosters and start times from BWF cache; do not infer T0 for completed or already-started matches. Ratings exclude ALL same-UTC-day results.",
   "cold_start_policy": "Flag players without earlier completed matches; never treat unknown as 0 strength.",
   "trading_policy": "NO BET until a separately timestamped operator quote is verified before match, and stronger model-vs-market validation performed.",
   "data_quality": {
-    "not_MS": 54145,
+    "not_MS": 54177,
     "no_full_score": 297,
     "score_not_completed": 228,
-    "no_winner": 24,
+    "no_winner": 20,
     "missing_player_ids": 5,
     "archives_read": 421,
-    "clean_MS_matches": 14148
+    "clean_MS_matches": 14160
   }
 }
