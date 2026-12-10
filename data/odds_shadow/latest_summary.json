@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-10T20:43:49+00:00",
+  "observed_at_utc": "2026-12-10T22:34:14+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 4,
@@ -10,10 +10,10 @@
       "robots_status": "ALLOWED_BY_ROBOTS",
       "http_status": 200,
       "resolved_url": "https://www.unibet.fr/paris-badminton",
-      "parser_notes": "no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-10T21:43:49.141605+01:00",
+      "parser_notes": "no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-10T23:34:14.801924+01:00",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "b63ca2a60575ad3e7c8870370fffdd3a80475b3f351ec8f844b2e715fda1aff4",
+      "body_sha256": "946a66a12e30d873380ad6481bebc03ad2edb6b1466ada76ffa92418e17b8514",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -39,7 +39,7 @@
       "parser_notes": "retail face-à-face rows; audited 1 retail MS pages",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "369be4ef1a97df7463ad7235a56a0c2a2d7d21a4e5d35fd86effe4e2be5f3b87",
+      "body_sha256": "bd04fe86b7b99524b62b9fd2df702774970ec2719e6117a5574806bcc4dcbd29",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "5a34a5618744debdd81dfc9a8ce41df5d9f42e6d51739e4778f7f5ccb624ec71",
+      "body_sha256": "52b883cf7525878ed5b230a803d9a004e8ad759df0f02c46502b58e672365040",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "d8cf379b153cb509ac9a9c09c6f7c68884d6fccbc1d65b851e90f443056cb677",
+      "body_sha256": "cdfba245a28c98100ff77e65f2caf969a026c6f70582b80eabc3bef3b3d0b216",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "6d1dff9e448f61ad1d3e8bbbc627154be9214b8b993d2bbfc68d0c01cbfd2f2e",
+      "body_sha256": "8e3f250f5d812b3c0af099a397fc9f2cee13e2a56df3c34ea8fe71e12de0e088",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "462",
-      "body_sha256": "65b9569323be9abec4973af2a8314e336a187ef99ef94bd65852975a0832194d",
+      "cache_age_seconds": "95",
+      "body_sha256": "c4bd0c746c80cefb3212f88afc568207ad4b622a72a9fcbe9809541766563e8b",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/huang-harry-tUNv8gSR/shettigar-pranay-fkSTKaxe/?mid=WpqvvJk5",
@@ -164,7 +164,7 @@
         ],
         "index_match_link_count": 64,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n10/12 JE\nOdisha Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nHuang H.\nShettigar P.\n1\n2\n15\n21\n21\n7\n18\n21\nTerminé\nAidil S.\nSamarveer\n2\n0\n21\n18\n21\n8\nTerminé\nSonna G.\nEwe E.\n1\n2\n18\n21\n21\n19\n17\n21\nTerminé\nShaik N.\nRoy E.\n2\n1\n21\n17\n19\n21\n21\n14\nTerminé\nRaghav B.\nChouhan R.\n1\n2\n26\n24\n11\n21\n17\n21\nTerminé\nDwi Wardoyo Ch. A.\nGeorge K.\n2\n0\n21\n13\n21\n12\nTerminé\nCheam J. W.\nSharma L.\n0\n2\n11\n21\n14\n21\nTerminé\nSuveer T.\nKarunakaran S.\n2\n1\n21\n19\n15\n21\n21\n18\nWorld Tour Finals (Monde)\nBWF WORLD TOUR - HOMMES: \nClassement\nTerminé\nFarhan A.\nChou T. Ch.\n2\n0\n21\n12\n21\n16\nTerminé\nPopov C.\nLai V.\n2\n0\n21\n19\n21\n13\nTerminé\nAntonsen A.\nSen L.\n1\n2\n21\n18\n19\n21\n15\n21\nTerminé\nVitidsarn K.\nLanier A.\n2\n0\n21\n16\n21\n19\nFlashscore Actualités\nTenu en échec par le Celta, l'OM signe le premier match nul de l'ère Génésio\nAprès 3 matchs sans victoire en Ligue Europa, Rennes s'offre une remontada face au Dinamo Zagreb\nL'Italie surclasse les U17 Français et rejoint l'Espagne en finale de Coupe du monde\nAller vers Actualités\nOdisha Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nKashyap A.\nKalagotla V.\nTamiri S. C.\nAzzahra N. R.\nVitidsarn S.\nWang P. Y.\nKleebyeesun T.\nLim Zhi Shin\nBharath P.\nKetklieng Y.\nBhatoye N. K.\nBansod M.\nPatri T.\nHemanth T.\nChoeikeewong P.\nBaruah I.\nWorld Tour Finals (Monde)\nBWF WORLD TOUR - FEMMES: \nClassement\nAn S. Y.\nMiyazaki T.\nWang Z. Y.\nIntanon R.\nChen Y. F.\nChochuwong Po.\nYamaguchi A.\nSindhu P. V.\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nAgara Raghavendra S.\nGowda A.\nSai Pratheek K.\nRethinasabapathi R. K.\nPhakj"
+        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n10/12 JE\nOdisha Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nHuang H.\nShettigar P.\n1\n2\n15\n21\n21\n7\n18\n21\nTerminé\nAidil S.\nSamarveer\n2\n0\n21\n18\n21\n8\nTerminé\nSonna G.\nEwe E.\n1\n2\n18\n21\n21\n19\n17\n21\nTerminé\nShaik N.\nRoy E.\n2\n1\n21\n17\n19\n21\n21\n14\nTerminé\nRaghav B.\nChouhan R.\n1\n2\n26\n24\n11\n21\n17\n21\nTerminé\nDwi Wardoyo Ch. A.\nGeorge K.\n2\n0\n21\n13\n21\n12\nTerminé\nCheam J. W.\nSharma L.\n0\n2\n11\n21\n14\n21\nTerminé\nSuveer T.\nKarunakaran S.\n2\n1\n21\n19\n15\n21\n21\n18\nWorld Tour Finals (Monde)\nBWF WORLD TOUR - HOMMES: \nClassement\nTerminé\nFarhan A.\nChou T. Ch.\n2\n0\n21\n12\n21\n16\nTerminé\nPopov C.\nLai V.\n2\n0\n21\n19\n21\n13\nTerminé\nAntonsen A.\nSen L.\n1\n2\n21\n18\n19\n21\n15\n21\nTerminé\nVitidsarn K.\nLanier A.\n2\n0\n21\n16\n21\n19\nFlashscore Actualités\nL'OL se fait reprendre par l'Union Saint-Gilloise et glisse loin du top 8 de la Ligue Europa\nWalid Regragui proche de devenir le nouvel entraîneur de Rennes\nAvec un doublé en moins de 90 secondes d'Edan Diop, Monaco arrache le nul à Brighton\nAller vers Actualités\nOdisha Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nKashyap A.\nKalagotla V.\nTamiri S. C.\nAzzahra N. R.\nVitidsarn S.\nWang P. Y.\nKleebyeesun T.\nLim Zhi Shin\nBharath P.\nKetklieng Y.\nBhatoye N. K.\nBansod M.\nPatri T.\nHemanth T.\nChoeikeewong P.\nBaruah I.\nWorld Tour Finals (Monde)\nBWF WORLD TOUR - FEMMES: \nClassement\nAn S. Y.\nMiyazaki T.\nWang Z. Y.\nIntanon R.\nChen Y. F.\nChochuwong Po.\nYamaguchi A.\nSindhu P. V.\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nAgara Raghavendra S.\nGowda A.\nSai Pratheek K.\nRethinasabapathi R. K.\nPhakjarung W.\nViriyang"
       },
       "flashscore_match_audit": {
         "url": "https://www.flashscore.fr/match/badminton/vitidsarn-sarunrak-txNVWOq3/wang-pei-yu-4vvMs4th/#/cotes/home-away/temps-regulier/",
@@ -175,11 +175,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/vitidsarn-sarunrak-txNVWOq3/wang-pei-yu-4vvMs4th/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "0f6ce202b9ea7db44cc0c420a5f347d427f84c0437718b1f888fdcc32cb7c6d6",
+        "body_sha256": "be2ca55351baea24a061538aec7d11e13c5b0ac3b272b9d5381ba2bfcda380d8",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Sarunrak Vitidsarn - Pei Yu Wang (10/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESODISHA MASTERS - 1/8 DE FINALE\nNouvelle fenêtre\n10.12.2026 06:15\nVitidsarn S.\nBWF\n: 66.\n1\n-\n2\nTERMINÉ\nWang P. Y.\nBWF\n: 86.\n1\n-\n2\nTERMINÉ\nMATCH\nCOTES\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nVitidsarn S.\n1\n18\n21\n17\nWang P. Y.\n2\n21\n14\n21\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n1.20\n4.30\n-\n-\nVoir plus\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Bet $20, Get $350 in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nBETR - Sign",
+        "text_excerpt_for_debug": "Sarunrak Vitidsarn - Pei Yu Wang (10/12/2026)\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nPublicité\nBADMINTONBWF WORLD TOUR - FEMMESODISHA MASTERS - 1/8 DE FINALE\nNouvelle fenêtre\n10.12.2026 06:15\nVitidsarn S.\nBWF\n: 66.\n1\n-\n2\nTERMINÉ\nWang P. Y.\nBWF\n: 86.\n1\n-\n2\nTERMINÉ\nMATCH\nCOTES\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nVitidsarn S.\n1\n18\n21\n17\nWang P. Y.\n2\n21\n14\n21\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n1.20\n4.30\nVoir plus\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nBET365 - Bet $10 Get $150 in Bonus Bets Win or Lose\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET Please gamble responsibly. Minimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 6614,
+        "body_characters": 6904,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -200,11 +200,9 @@
           "-",
           "-",
           "1.20",
-          "4.30",
-          "-",
-          "-"
+          "4.30"
         ],
-        "odds_section_dash_count": 10,
+        "odds_section_dash_count": 8,
         "odds_section_decimal_prices": [
           "1.20",
           "4.30"
@@ -223,7 +221,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "72e0b042055b09a7fedbbd9c0ac25dff4d9ae09520de721eb030820e44a2d871",
+      "body_sha256": "31e439fa791bb283aa73017dc74c3225222af3800d2fe5d9914133ff689b3a6c",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
