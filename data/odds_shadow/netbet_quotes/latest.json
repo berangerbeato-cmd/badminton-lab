@@ -11,16 +11,16 @@
     "https://www.netbet.fr/badminton/international/world-tour-finals-f",
     "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-f"
   ],
-  "index_body_sha256": "ca4739456967865d55874ebee93e243031d715dffe79b493724163630a327347",
+  "index_body_sha256": "6eab900757710bedb47c2429f07e67f4751fc8c4295009cf1e60b7849079f843",
   "index_eligible_quotes": 0,
   "index_http_status": 200,
-  "index_link_count": 138,
+  "index_link_count": 140,
   "index_link_path_counts": {
     "": 9,
     "badminton": 7,
     "basketball": 4,
     "cashout": 2,
-    "evenement": 55,
+    "evenement": 57,
     "football": 14,
     "hockey-glace": 4,
     "paris-en-direct": 5,
@@ -40,7 +40,7 @@
           "Hoki-Kobayashi",
           "2.07"
         ],
-        "market_line": 109,
+        "market_line": 113,
         "preceding_lines": [
           "Scores en direct",
           "Format des cotes",
@@ -66,7 +66,7 @@
           "Hoki-Kobayashi",
           "2.07"
         ],
-        "market_line": 123,
+        "market_line": 127,
         "preceding_lines": [
           "Qui va gagner le match ?",
           "Goh-Izzuddin",
@@ -92,7 +92,7 @@
           "Koga-Saito",
           "4.80"
         ],
-        "market_line": 134,
+        "market_line": 138,
         "preceding_lines": [
           "02:30",
           "Goh-Izzuddin",
@@ -118,7 +118,7 @@
           "Chen-Liu",
           "2.40"
         ],
-        "market_line": 145,
+        "market_line": 149,
         "preceding_lines": [
           "02:30",
           "Jiang-Wei",
@@ -128,7 +128,7 @@
           "1.05",
           "Koga-Saito",
           "4.80",
-          "+ 23",
+          "+ 24",
           "World Tour Finals, Doubles",
           "ven. 11 déc.",
           "03:20",
@@ -144,7 +144,7 @@
           "Watanabe-Taguchi",
           "2.75"
         ],
-        "market_line": 156,
+        "market_line": 160,
         "preceding_lines": [
           "03:20",
           "Alfian-Fikri",
@@ -170,7 +170,7 @@
           "Lundgaard-Vestergaard",
           "2.25"
         ],
-        "market_line": 167,
+        "market_line": 171,
         "preceding_lines": [
           "03:20",
           "Delrue-Gicquel",
@@ -198,7 +198,7 @@
   "index_screenshot": "data/odds_shadow/visual_evidence/netbet_index.png",
   "index_url": "https://www.netbet.fr/badminton",
   "model_snapshot": null,
-  "observed_at_utc": "2026-12-10T22:37:50+00:00",
+  "observed_at_utc": "2026-12-10T23:13:59+00:00",
   "operator": "NetBet.fr",
   "page_audit_limit": 8,
   "page_audits": [],
