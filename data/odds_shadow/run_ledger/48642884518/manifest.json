@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "run_id": "48642884518",
+  "archived_at_utc": "2026-12-10T20:44:54+00:00",
+  "policy": "SHADOW_ONLY_NO_BET",
+  "comparison_count": 0,
+  "source_audit": {
+    "unibet_fr": {
+      "status": "FRESH_EMPTY",
+      "snapshot_file": "data/odds_shadow/unibet_fr/latest.json",
+      "quotes_read": 0,
+      "collector_status": "NO_CONFIDENT_PREMATCH_QUOTES"
+    },
+    "netbet_quotes": {
+      "status": "FRESH_EMPTY",
+      "snapshot_file": "data/odds_shadow/netbet_quotes/latest.json",
+      "quotes_read": 0,
+      "collector_status": "NO_CONFIDENT_QUOTES"
+    }
+  },
+  "files": {
+    "model": {
+      "source": "data/model_v3_2_live/latest_report.json",
+      "sha256": "139b3fc3e2e462f5a03537bd2e9b072af0486d27bc91618eade42006a9e4a927",
+      "size_bytes": 5149
+    },
+    "upcoming": {
+      "source": "data/model_v3_2_live/upcoming_latest.csv",
+      "sha256": "63dbb2c7c929044e4609555fc0b3cc69fef2bebd524f5fbb189d2f72e0e3ffe5",
+      "size_bytes": 3154
+    },
+    "comparison": {
+      "source": "data/odds_shadow/comparison_v3_auto/latest.json",
+      "sha256": "1f2ed438c42e034347a5206d1315b4c7900dac1e0e504395bc40535ecff4821a",
+      "size_bytes": 1142
+    },
+    "quality": {
+      "source": "data/odds_shadow/quality_gate/latest.json",
+      "sha256": "66f7f0abf080847e22c09cfd27a02a6d847f5d698bb92474844333a5aa1cdf42",
+      "size_bytes": 315
+    },
+    "unibet": {
+      "source": "data/odds_shadow/unibet_fr/latest.json",
+      "sha256": "ac817c01e08413c00d107ae0b39a6b691f81b4479a857bcf2dc221ed9667dd29",
+      "size_bytes": 3193
+    },
+    "netbet": {
+      "source": "data/odds_shadow/netbet_quotes/latest.json",
+      "sha256": "45316f1af7c4963760fae36498e6bd8ab2448304b6004754c63ffce02cc72d17",
+      "size_bytes": 5331
+    }
+  }
+}

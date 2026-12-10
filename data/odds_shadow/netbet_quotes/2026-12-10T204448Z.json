@@ -1,0 +1,210 @@
+{
+  "bookmaker_price_updated_at": null,
+  "candidate_count": 0,
+  "candidate_urls": [],
+  "elo_comparisons": [],
+  "index_badminton_link_count": 5,
+  "index_badminton_link_examples": [
+    "https://www.netbet.fr/badminton",
+    "https://www.netbet.fr/badminton/international/world-tour-finals-doubles",
+    "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-mixtes",
+    "https://www.netbet.fr/badminton/international/world-tour-finals-f",
+    "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-f"
+  ],
+  "index_body_sha256": "5a34a5618744debdd81dfc9a8ce41df5d9f42e6d51739e4778f7f5ccb624ec71",
+  "index_eligible_quotes": 0,
+  "index_http_status": 200,
+  "index_link_count": 125,
+  "index_link_path_counts": {
+    "": 9,
+    "badminton": 7,
+    "basketball": 4,
+    "cashout": 2,
+    "evenement": 50,
+    "football": 6,
+    "hockey-glace": 4,
+    "paris-en-direct": 5,
+    "promotions": 2,
+    "ski-alpin": 2,
+    "tennis": 6,
+    "zendesk": 2
+  },
+  "index_market_audit": {
+    "eligible_listing_rows": 0,
+    "markets_seen": 10,
+    "rejection_evidence": [
+      {
+        "following_lines": [
+          "Goh-Izzuddin",
+          "1.57",
+          "Hoki-Kobayashi",
+          "1.90"
+        ],
+        "market_line": 103,
+        "preceding_lines": [
+          "Scores en direct",
+          "Format des cotes",
+          "Accueil",
+          "Badminton",
+          "Pariez sur",
+          "Badminton",
+          "À L'AFFICHE",
+          "TOUTE L'OFFRE BADMINTON",
+          "À Venir",
+          "World Tour Finals, Doubles",
+          "ven. 11 déc.",
+          "02:30",
+          "Goh-Izzuddin",
+          "Hoki-Kobayashi"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      },
+      {
+        "following_lines": [
+          "Jiang-Wei",
+          "1.05",
+          "Koga-Saito",
+          "4.80"
+        ],
+        "market_line": 114,
+        "preceding_lines": [
+          "02:30",
+          "Goh-Izzuddin",
+          "Hoki-Kobayashi",
+          "Qui va gagner le match ?",
+          "Goh-Izzuddin",
+          "1.57",
+          "Hoki-Kobayashi",
+          "1.90",
+          "+ 24",
+          "World Tour Finals, Doubles Mixtes",
+          "ven. 11 déc.",
+          "02:30",
+          "Jiang-Wei",
+          "Koga-Saito"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      },
+      {
+        "following_lines": [
+          "Alfian-Fikri",
+          "1.41",
+          "Chen-Liu",
+          "2.22"
+        ],
+        "market_line": 125,
+        "preceding_lines": [
+          "02:30",
+          "Jiang-Wei",
+          "Koga-Saito",
+          "Qui va gagner le match ?",
+          "Jiang-Wei",
+          "1.05",
+          "Koga-Saito",
+          "4.80",
+          "+ 23",
+          "World Tour Finals, Doubles",
+          "ven. 11 déc.",
+          "03:20",
+          "Alfian-Fikri",
+          "Chen-Liu"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      },
+      {
+        "following_lines": [
+          "Vendy-Lane",
+          "1.39",
+          "Lundgaard-Vestergaard",
+          "2.27"
+        ],
+        "market_line": 136,
+        "preceding_lines": [
+          "03:20",
+          "Alfian-Fikri",
+          "Chen-Liu",
+          "Qui va gagner le match ?",
+          "Alfian-Fikri",
+          "1.41",
+          "Chen-Liu",
+          "2.22",
+          "+ 24",
+          "World Tour Finals, Doubles",
+          "ven. 11 déc.",
+          "03:20",
+          "Vendy-Lane",
+          "Lundgaard-Vestergaard"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      },
+      {
+        "following_lines": [
+          "Delrue-Gicquel",
+          "1.25",
+          "Watanabe-Taguchi",
+          "2.75"
+        ],
+        "market_line": 147,
+        "preceding_lines": [
+          "03:20",
+          "Vendy-Lane",
+          "Lundgaard-Vestergaard",
+          "Qui va gagner le match ?",
+          "Vendy-Lane",
+          "1.39",
+          "Lundgaard-Vestergaard",
+          "2.27",
+          "+ 24",
+          "World Tour Finals, Doubles Mixtes",
+          "ven. 11 déc.",
+          "04:10",
+          "Delrue-Gicquel",
+          "Watanabe-Taguchi"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      },
+      {
+        "following_lines": [
+          "Kim-Seo",
+          "1.15",
+          "Liang-Wang",
+          "3.40"
+        ],
+        "market_line": 158,
+        "preceding_lines": [
+          "04:10",
+          "Delrue-Gicquel",
+          "Watanabe-Taguchi",
+          "Qui va gagner le match ?",
+          "Delrue-Gicquel",
+          "1.25",
+          "Watanabe-Taguchi",
+          "2.75",
+          "+ 24",
+          "World Tour Finals, Doubles",
+          "ven. 11 déc.",
+          "04:10",
+          "Kim-Seo",
+          "Liang-Wang"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      }
+    ],
+    "rejections": {
+      "NON_MS_COMPETITION": 10
+    }
+  },
+  "index_resolved_url": "https://www.netbet.fr/badminton",
+  "index_screenshot": "data/odds_shadow/visual_evidence/netbet_index.png",
+  "index_url": "https://www.netbet.fr/badminton",
+  "model_snapshot": null,
+  "observed_at_utc": "2026-12-10T20:44:48+00:00",
+  "operator": "NetBet.fr",
+  "page_audit_limit": 8,
+  "page_audits": [],
+  "policy": "SHADOW_ONLY_NO_BET_NO_SHEETS_NO_T0",
+  "quotes": [],
+  "reason_counts": {},
+  "robots_status": "ALLOWED_BY_ROBOTS",
+  "status": "NO_CONFIDENT_QUOTES"
+}
