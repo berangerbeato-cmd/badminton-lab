@@ -1,21 +1,20 @@
 ﻿source,operator,observed_at_utc,source_status,player_1,player_2,odds_1,odds_2,listed_start_paris,market_verification,decision,reason,source_file
-betclic_fr,Betclic.fr,2026-12-10T22:34:33+00:00,SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE,,,,,,,NO_QUOTE,ROBOTS_HTTP_403,data/odds_shadow/betclic_fr/latest.json
-betsson_fr,Betsson.fr,2026-12-10T22:34:48+00:00,SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE,,,,,,,NO_QUOTE,ROBOTS_HTTP_403,data/odds_shadow/betsson_fr/latest.json
-bwin_fr,bwin.fr,2026-12-10T22:34:21+00:00,SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE,,,,,,,NO_QUOTE,ROBOTS_HTTP_403,data/odds_shadow/bwin_fr/latest.json
+betclic_fr,Betclic.fr,2026-12-11T23:23:51+00:00,SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE,,,,,,,NO_QUOTE,ROBOTS_HTTP_403,data/odds_shadow/betclic_fr/latest.json
+betsson_fr,Betsson.fr,2026-12-11T23:24:06+00:00,SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE,,,,,,,NO_QUOTE,ROBOTS_HTTP_403,data/odds_shadow/betsson_fr/latest.json
+bwin_fr,bwin.fr,2026-12-11T23:23:38+00:00,SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE,,,,,,,NO_QUOTE,ROBOTS_HTTP_403,data/odds_shadow/bwin_fr/latest.json
 comparison_v3_auto,,,,,,,,,,NO_QUOTE,UNKNOWN,data/odds_shadow/comparison_v3_auto/latest.json
 coverage_audit,,,QUOTES_REQUIRE_MATCH_AND_TIME_VALIDATION,,,,,,,NO_QUOTE,QUOTES_REQUIRE_MATCH_AND_TIME_VALIDATION,data/odds_shadow/coverage_audit/latest.json
-fdj_pos_fr,Parions Sport Point de Vente (FDJ),2026-12-10T22:34:22+00:00,OBSERVED_SHADOW_RETAIL_NOT_EXECUTABLE_ONLINE,L.Sen,A.Lanier,2.7,1.28,,RETAIL_NOT_EXECUTABLE_ONLINE_NEEDS_CONFIRMATION,OBSERVED_NOT_ACTIONABLE,Point de vente uniquement; pas de cote executable en ligne confirmee,data/odds_shadow/fdj_pos_fr/latest.json
-fdj_pos_fr,Parions Sport Point de Vente (FDJ),2026-12-10T22:34:22+00:00,OBSERVED_SHADOW_RETAIL_NOT_EXECUTABLE_ONLINE,A.Antonsen,K.Vitidsarn,1.46,2.15,,RETAIL_NOT_EXECUTABLE_ONLINE_NEEDS_CONFIRMATION,OBSERVED_NOT_ACTIONABLE,Point de vente uniquement; pas de cote executable en ligne confirmee,data/odds_shadow/fdj_pos_fr/latest.json
-fdj_pos_fr,Parions Sport Point de Vente (FDJ),2026-12-10T22:34:22+00:00,OBSERVED_SHADOW_RETAIL_NOT_EXECUTABLE_ONLINE,V.Lai,TC.Chou,1.51,2.05,,RETAIL_NOT_EXECUTABLE_ONLINE_NEEDS_CONFIRMATION,OBSERVED_NOT_ACTIONABLE,Point de vente uniquement; pas de cote executable en ligne confirmee,data/odds_shadow/fdj_pos_fr/latest.json
-fdj_pos_fr,Parions Sport Point de Vente (FDJ),2026-12-10T22:34:22+00:00,OBSERVED_SHADOW_RETAIL_NOT_EXECUTABLE_ONLINE,C.Popov,A.Farhan,1.34,2.45,,RETAIL_NOT_EXECUTABLE_ONLINE_NEEDS_CONFIRMATION,OBSERVED_NOT_ACTIONABLE,Point de vente uniquement; pas de cote executable en ligne confirmee,data/odds_shadow/fdj_pos_fr/latest.json
-flashscore_badminton,Flashscore (aggregator),2026-12-10T22:34:54+00:00,PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED,,,,,,,NO_QUOTE,ALLOWED_BY_ROBOTS,data/odds_shadow/flashscore_badminton/latest.json
-netbet_fr,NetBet.fr,2026-12-10T22:34:36+00:00,PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED,,,,,,,NO_QUOTE,ALLOWED_BY_ROBOTS,data/odds_shadow/netbet_fr/latest.json
-netbet_quotes,NetBet.fr,2026-12-10T20:44:48+00:00,NO_CONFIDENT_QUOTES,,,,,,,NO_QUOTE,ALLOWED_BY_ROBOTS,data/odds_shadow/netbet_quotes/latest.json
-oddschecker_badminton,Oddschecker (aggregator),2026-12-10T22:34:51+00:00,REJECT_HTTP_STATUS_OR_REDIRECT,,,,,,,NO_QUOTE,ALLOWED_BY_ROBOTS,data/odds_shadow/oddschecker_badminton/latest.json
-oddspedia_badminton,Oddspedia (aggregator),2026-12-10T22:34:49+00:00,SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE,,,,,,,NO_QUOTE,ROBOTS_HTTP_403,data/odds_shadow/oddspedia_badminton/latest.json
-oddsportal_badminton,OddsPortal (aggregator),2026-12-10T22:35:07+00:00,PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED,,,,,,,NO_QUOTE,ALLOWED_BY_ROBOTS,data/odds_shadow/oddsportal_badminton/latest.json
-pmu_fr,PMU.fr,2026-12-10T22:34:44+00:00,PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED,,,,,,,NO_QUOTE,ALLOWED_BY_ROBOTS,data/odds_shadow/pmu_fr/latest.json
+fdj_pos_fr,Parions Sport Point de Vente (FDJ),2026-12-11T23:23:39+00:00,OBSERVED_SHADOW_RETAIL_NOT_EXECUTABLE_ONLINE,A.Farhan,TC.Chou,1.45,2.15,,RETAIL_NOT_EXECUTABLE_ONLINE_NEEDS_CONFIRMATION,OBSERVED_NOT_ACTIONABLE,Point de vente uniquement; pas de cote executable en ligne confirmee,data/odds_shadow/fdj_pos_fr/latest.json
+fdj_pos_fr,Parions Sport Point de Vente (FDJ),2026-12-11T23:23:39+00:00,OBSERVED_SHADOW_RETAIL_NOT_EXECUTABLE_ONLINE,A.Antonsen,L.Sen,1.69,1.79,,RETAIL_NOT_EXECUTABLE_ONLINE_NEEDS_CONFIRMATION,OBSERVED_NOT_ACTIONABLE,Point de vente uniquement; pas de cote executable en ligne confirmee,data/odds_shadow/fdj_pos_fr/latest.json
+flashscore_badminton,Flashscore (aggregator),2026-12-11T23:24:12+00:00,PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED,,,,,,,NO_QUOTE,ALLOWED_BY_ROBOTS,data/odds_shadow/flashscore_badminton/latest.json
+netbet_fr,NetBet.fr,2026-12-11T23:23:53+00:00,PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED,,,,,,,NO_QUOTE,ALLOWED_BY_ROBOTS,data/odds_shadow/netbet_fr/latest.json
+netbet_quotes,NetBet.fr,2026-12-11T21:51:36+00:00,OBSERVED_SHADOW_NEEDS_CONFIRMATION,Alwi Farhan,Tien Chen Chou,1.42,2.17,,LISTING_NEEDS_DETAIL_AND_PREMATCH_CONFIRMATION,OBSERVED_NOT_ACTIONABLE,Marche et heure de debut non verifies sur page detail,data/odds_shadow/netbet_quotes/latest.json
+netbet_quotes,NetBet.fr,2026-12-11T21:51:36+00:00,OBSERVED_SHADOW_NEEDS_CONFIRMATION,Anders Antonsen,Lakshya Sen,1.65,1.78,,LISTING_NEEDS_DETAIL_AND_PREMATCH_CONFIRMATION,OBSERVED_NOT_ACTIONABLE,Marche et heure de debut non verifies sur page detail,data/odds_shadow/netbet_quotes/latest.json
+oddschecker_badminton,Oddschecker (aggregator),2026-12-11T23:24:09+00:00,REJECT_HTTP_STATUS_OR_REDIRECT,,,,,,,NO_QUOTE,ALLOWED_BY_ROBOTS,data/odds_shadow/oddschecker_badminton/latest.json
+oddspedia_badminton,Oddspedia (aggregator),2026-12-11T23:24:07+00:00,SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE,,,,,,,NO_QUOTE,ROBOTS_HTTP_403,data/odds_shadow/oddspedia_badminton/latest.json
+oddsportal_badminton,OddsPortal (aggregator),2026-12-11T23:24:25+00:00,SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE,,,,,,,NO_QUOTE,ROBOTS_HTTP_429,data/odds_shadow/oddsportal_badminton/latest.json
+pmu_fr,PMU.fr,2026-12-11T23:24:02+00:00,PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED,,,,,,,NO_QUOTE,ALLOWED_BY_ROBOTS,data/odds_shadow/pmu_fr/latest.json
 quality_gate,,,,,,,,,,NO_QUOTE,UNKNOWN,data/odds_shadow/quality_gate/latest.json
-unibet_fr,Unibet.fr,2026-12-10T22:34:15+00:00,NO_CONFIDENT_PREMATCH_QUOTES,,,,,,,NO_QUOTE,no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-10T23:34:14.801924+01:00,data/odds_shadow/unibet_fr/latest.json
+unibet_fr,Unibet.fr,2026-12-11T23:23:31+00:00,NO_CONFIDENT_PREMATCH_QUOTES,,,,,,,NO_QUOTE,"parsed; page_parsed_entries=10; by_discipline_and_status=DF:OBSERVED_DATE_UNVERIFIED=2,DH:OBSERVED_DATE_UNVERIFIED=2,DM:OBSERVED_DATE_UNVERIFIED=2,F:OBSERVED_DATE_UNVERIFIED=2,H:OBSERVED_DATE_UNVERIFIED=2; eligible_MS_H2H=0; local_now=2026-12-12T00:23:30.608021+01:00",data/odds_shadow/unibet_fr/latest.json
 v32_decision_report,,,,,,,,,,NO_QUOTE,UNKNOWN,data/odds_shadow/v32_decision_report/latest.json
-winamax_fr,Winamax.fr,2026-12-10T22:34:34+00:00,SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE,,,,,,,NO_QUOTE,ROBOTS_HTTP_403,data/odds_shadow/winamax_fr/latest.json
+winamax_fr,Winamax.fr,2026-12-11T23:23:52+00:00,SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE,,,,,,,NO_QUOTE,ROBOTS_HTTP_403,data/odds_shadow/winamax_fr/latest.json
