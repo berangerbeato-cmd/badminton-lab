@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-11T21:51:43+00:00",
-  "comparison_generated_at_utc": "2026-12-11T21:51:42+00:00",
+  "generated_at_utc": "2026-12-11T23:26:31+00:00",
+  "comparison_generated_at_utc": "2026-12-11T23:26:30+00:00",
   "policy": "RESEARCH_ONLY_NO_BET",
   "comparison_count": 2,
   "status_counts": {
@@ -34,7 +34,7 @@
       "bwf_match_id": "5602:1580782",
       "player_a": "Anders ANTONSEN",
       "player_b": "Lakshya SEN",
-      "model_age_minutes": 1.7,
+      "model_age_minutes": 1.3,
       "ev_a_pct": -17.41,
       "ev_b_pct": -11.09,
       "quality_status": "BLOCKED_UNVERIFIED",

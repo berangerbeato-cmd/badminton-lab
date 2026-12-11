@@ -6,21 +6,21 @@
   "index_badminton_link_count": 5,
   "index_badminton_link_examples": [
     "https://www.netbet.fr/badminton",
-    "https://www.netbet.fr/badminton/international/world-tour-finals-doubles",
     "https://www.netbet.fr/badminton/international/world-tour-finals-f",
+    "https://www.netbet.fr/badminton/international/world-tour-finals-doubles",
     "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-mixtes",
     "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-f"
   ],
-  "index_body_sha256": "e8766488eec24b234c627737adff6c36efb89e673595e0f3e9c10f80c40e3788",
+  "index_body_sha256": "e445eedb40cb49241fd1affbf31becbe4b32f66750fa1ffde59ebb0ab47c4faa",
   "index_eligible_quotes": 2,
   "index_http_status": 200,
-  "index_link_count": 140,
+  "index_link_count": 146,
   "index_link_path_counts": {
     "": 9,
-    "badminton": 7,
+    "badminton": 8,
     "basketball": 4,
     "cashout": 2,
-    "evenement": 53,
+    "evenement": 60,
     "football": 14,
     "hockey-glace": 4,
     "paris-en-direct": 5,
@@ -31,16 +31,16 @@
   },
   "index_market_audit": {
     "eligible_listing_rows": 2,
-    "markets_seen": 11,
+    "markets_seen": 12,
     "rejection_evidence": [
       {
         "following_lines": [
-          "Goh-Izzuddin",
-          "2.02",
-          "Chen-Liu",
-          "1.48"
+          "Akane Yamaguchi",
+          "1.57",
+          "Zhiyi Wang",
+          "1.90"
         ],
-        "market_line": 115,
+        "market_line": 113,
         "preceding_lines": [
           "Scores en direct",
           "Format des cotes",
@@ -51,6 +51,32 @@
           "À L'AFFICHE",
           "TOUTE L'OFFRE BADMINTON",
           "Populaires",
+          "World Tour Finals (F)",
+          "sam. 12 déc.",
+          "03:15",
+          "Akane Yamaguchi",
+          "Zhiyi Wang"
+        ],
+        "reason": "NON_MS_COMPETITION"
+      },
+      {
+        "following_lines": [
+          "Goh-Izzuddin",
+          "2.00",
+          "Chen-Liu",
+          "1.50"
+        ],
+        "market_line": 124,
+        "preceding_lines": [
+          "03:15",
+          "Akane Yamaguchi",
+          "Zhiyi Wang",
+          "Qui va gagner le match ?",
+          "Akane Yamaguchi",
+          "1.57",
+          "Zhiyi Wang",
+          "1.90",
+          "+ 25",
           "World Tour Finals, Doubles",
           "sam. 12 déc.",
           "04:10",
@@ -66,14 +92,14 @@
           "Kim-Seo",
           "1.01"
         ],
-        "market_line": 129,
+        "market_line": 140,
         "preceding_lines": [
-          "Qui va gagner le match ?",
-          "Goh-Izzuddin",
-          "2.02",
+          "2.00",
           "Chen-Liu",
-          "1.48",
+          "1.50",
           "+ 25",
+          "World Tour Finals (F)",
+          "(2)",
           "Toute l'offre Badminton",
           "(10)",
           "À Venir",
@@ -92,7 +118,7 @@
           "Zhiyi Wang",
           "1.90"
         ],
-        "market_line": 140,
+        "market_line": 151,
         "preceding_lines": [
           "02:30",
           "Lundgaard-Vestergaard",
@@ -118,7 +144,7 @@
           "Tomoka Miyazaki",
           "3.15"
         ],
-        "market_line": 151,
+        "market_line": 162,
         "preceding_lines": [
           "03:15",
           "Akane Yamaguchi",
@@ -144,7 +170,7 @@
           "Koga-Saito",
           "7.25"
         ],
-        "market_line": 162,
+        "market_line": 173,
         "preceding_lines": [
           "03:30",
           "Yu Fei Chen",
@@ -154,7 +180,7 @@
           "1.18",
           "Tomoka Miyazaki",
           "3.15",
-          "+ 16",
+          "+ 25",
           "World Tour Finals, Doubles Mixtes",
           "sam. 12 déc.",
           "03:50",
@@ -162,43 +188,17 @@
           "Koga-Saito"
         ],
         "reason": "NON_MS_COMPETITION"
-      },
-      {
-        "following_lines": [
-          "Goh-Izzuddin",
-          "2.02",
-          "Chen-Liu",
-          "1.48"
-        ],
-        "market_line": 173,
-        "preceding_lines": [
-          "03:50",
-          "Huang-Feng",
-          "Koga-Saito",
-          "Qui va gagner le match ?",
-          "Huang-Feng",
-          "1.01",
-          "Koga-Saito",
-          "7.25",
-          "+ 14",
-          "World Tour Finals, Doubles",
-          "sam. 12 déc.",
-          "04:10",
-          "Goh-Izzuddin",
-          "Chen-Liu"
-        ],
-        "reason": "NON_MS_COMPETITION"
       }
     ],
     "rejections": {
-      "NON_MS_COMPETITION": 9
+      "NON_MS_COMPETITION": 10
     }
   },
   "index_resolved_url": "https://www.netbet.fr/badminton",
   "index_screenshot": "data/odds_shadow/visual_evidence/netbet_index.png",
   "index_url": "https://www.netbet.fr/badminton",
   "model_snapshot": null,
-  "observed_at_utc": "2026-12-11T21:51:36+00:00",
+  "observed_at_utc": "2026-12-11T23:26:25+00:00",
   "operator": "NetBet.fr",
   "page_audit_limit": 8,
   "page_audits": [],
