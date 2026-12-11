@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-11T23:25:28+00:00",
+  "observed_at_utc": "2026-12-11T23:53:22+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 2,
@@ -10,10 +10,10 @@
       "robots_status": "ALLOWED_BY_ROBOTS",
       "http_status": 200,
       "resolved_url": "https://www.unibet.fr/paris-badminton",
-      "parser_notes": "parsed; page_parsed_entries=10; by_discipline_and_status=DF:OBSERVED_DATE_UNVERIFIED=2,DH:OBSERVED_DATE_UNVERIFIED=2,DM:OBSERVED_DATE_UNVERIFIED=2,F:OBSERVED_DATE_UNVERIFIED=2,H:OBSERVED_DATE_UNVERIFIED=2; eligible_MS_H2H=0; local_now=2026-12-12T00:25:28.355903+01:00",
+      "parser_notes": "parsed; page_parsed_entries=10; by_discipline_and_status=DF:OBSERVED_DATE_UNVERIFIED=2,DH:OBSERVED_DATE_UNVERIFIED=2,DM:OBSERVED_DATE_UNVERIFIED=2,F:OBSERVED_DATE_UNVERIFIED=2,H:OBSERVED_DATE_UNVERIFIED=2; eligible_MS_H2H=0; local_now=2026-12-12T00:53:22.537877+01:00",
       "error": null,
-      "cache_age_seconds": "116",
-      "body_sha256": "1da693f82958a3bb1b146ad95fae2b226beb6ac60116158262be05dd9d8fddf9",
+      "cache_age_seconds": null,
+      "body_sha256": "3b1008833debbf8e8f44091ea57af1f602c840a29c0107b754ac37f4777cb0ba",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -38,8 +38,8 @@
       "resolved_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
       "parser_notes": "retail face-à-face rows; audited 1 retail MS pages",
       "error": null,
-      "cache_age_seconds": "118",
-      "body_sha256": "acb4cecace5ad68735735e5d55c68de4ff03f533a3381eed394eeef7eeedb8e6",
+      "cache_age_seconds": null,
+      "body_sha256": "65342945a0ba89ede3cf9f8f3d7d3c5ff7d829bc65710ca0aace15265d394a61",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "15981842558d1070505705f4d1513569602cb0b4eb23a1807cea673ccf7d7991",
+      "body_sha256": "bf22420152da015d12b4dbc19028fd67019faa227ca5e8cbfe0c6cdb57f3fe6d",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "34d5b05ec68fbcc075a5d5817a1d5cb644fec7fc8b25000436f691915f1da4a8",
+      "body_sha256": "6f30beda7aee6cb6a352215ebaf46977909ff24276fb3a7a0960280331042361",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "119",
-      "body_sha256": "842bb56eb6a746931cc1e3c8c5de3d830fd89f8f9800a6a5534822b786dcb7de",
+      "cache_age_seconds": "48",
+      "body_sha256": "796d625d5fb691fe4ae8df10e387afa9bcf5cb67867259d6503eed607df2e67c",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/shettigar-pranay-fkSTKaxe/suveer-tushar-xjsSsjVN/?mid=6NmGBhmf",
@@ -175,11 +175,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/chen-yufei-YLiWVObR/miyazaki-tomoka-Eq6xmXhj/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "a509bd6224be1017ffc4f99b16cd7063ee19b56528ea57e673d12e931ff53766",
+        "body_sha256": "848e714352c843ffa977eccaeafa3b74a7bb89079079f714798911e1aeed6443",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Yu Fei Chen - Tomoka Miyazaki (12/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESWORLD TOUR FINALS - PLAY OFFS - DEMI-FINALES\nNouvelle fenêtre\n12.12.2026 05:00\nChen Y. F.\nBWF\n: 4.\n-\nSTREAM\nMiyazaki T.\nBWF\n: 8.\n-\n12.12.2026 05:00\nRÉSUMÉ\nCOTES\nTÀT\nTABLEAU\nCOTES\nHOME/AWAY\n1\n2\nLIVE STREAM\n1.25\n3.20\nFAIRE UN PARI\n-\n-\nVoir plus\nLIVE STREAMING\nPublicité\nBetclic.fr\nINFORMATIONS DE MATCH\nSTADE:\nHangzhou OSC Gymnasium\n (Hangzhou)\nFORME\nChen Y. F.\n?\nD\nV\nV\nD\nV\nMiyazaki T.\n?\nV\nD\nV\nD\nV\nTÊTE-À-TÊTE\n24.09.26\nAG\nChen Y. F.\nMiyazaki T.\n2\n0\n25.07.26\nOCV\nChen Y. F.\nMiyazaki T.\n2\n0\n29.05.26\nOSIN\nChen Y. F.\nMiyazaki T.\n2\n1\nMontrer plus de matchs\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nTOURNOIS ACTUELS\nBWF WT Odisha Masters Hommes\nBWF WT World Tour Finals Hommes\nBWF WT Odisha Masters Femmes\nBWF WT World Tour Finals Femmes\nBWF WT Odisha Masters Doubles Hommes\nBWF WT World Tour Finals Doubles Hommes\nBWF WT Odisha Masters Doubles Femmes\nBWF WT World Tour Finals Doubles Femmes\nBWF WT Odisha Masters Doubles Mixtes\nBWF WT World Tour Finals Doubles Mixtes\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuper",
+        "text_excerpt_for_debug": "Yu Fei Chen - Tomoka Miyazaki (12/12/2026)\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nPublicité\nBADMINTONBWF WORLD TOUR - FEMMESWORLD TOUR FINALS - PLAY OFFS - DEMI-FINALES\nNouvelle fenêtre\n12.12.2026 05:00\nChen Y. F.\nBWF\n: 4.\n-\nSTREAM\nMiyazaki T.\nBWF\n: 8.\n-\n12.12.2026 05:00\nRÉSUMÉ\nCOTES\nTÀT\nTABLEAU\nCOTES\nHOME/AWAY\n1\n2\n-\n-\nLIVE STREAM\n-\n-\n-\n-\n-\n-\n1.28\n3.50\nFAIRE UN PARI\nVoir plus\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Up to $1,500 Back in Bonus Bets\nGAMBLING PROBLEM? 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. 1-800-BETS-OFF (IA), New customers only. T&C apply Must opt-in and wager $10+ cash on any market to receive $50 in Bonus Bets each day for your first 5 days\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Get Up To $1000 Matched in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 5550,
+        "body_characters": 6730,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -191,23 +191,27 @@
           "HOME/AWAY",
           "1",
           "2",
-          "LIVE STREAM",
-          "1.25",
-          "3.20",
-          "FAIRE UN PARI",
           "-",
-          "-"
+          "-",
+          "LIVE STREAM",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "1.28",
+          "3.50",
+          "FAIRE UN PARI"
         ],
-        "odds_section_dash_count": 2,
+        "odds_section_dash_count": 8,
         "odds_section_decimal_prices": [
-          "1.25",
-          "3.20"
+          "1.28",
+          "3.50"
         ],
         "odds_section_placeholder_only": false,
         "odds_section_bookmaker_names": [],
-        "contains_bookmaker_names": [
-          "Betclic"
-        ]
+        "contains_bookmaker_names": []
       }
     },
     "oddsportal_badminton": {
@@ -218,8 +222,8 @@
       "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "209",
-      "body_sha256": "aaba85b54b794c10cf6ea51698a8ac1e8fe5703453579ef9b54faf63b519d570",
+      "cache_age_seconds": "0",
+      "body_sha256": "239e6cc1efcbe6a1ad6749e114e3d10121b43044ad694ce8527f8c746b473d60",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
