@@ -2,14 +2,20 @@
   {
     "player_id": "87442",
     "name": "AN Se Young",
-    "elo": 2842.9168367161797,
-    "matches": 419
+    "elo": 2844.5407983067503,
+    "matches": 420
   },
   {
     "player_id": "96312",
     "name": "Akane YAMAGUCHI",
-    "elo": 2514.9142725811776,
-    "matches": 438
+    "elo": 2522.4765995929847,
+    "matches": 439
+  },
+  {
+    "player_id": "78778",
+    "name": "CHEN Yu Fei",
+    "elo": 2359.2031168745493,
+    "matches": 414
   },
   {
     "player_id": "18228",
@@ -18,16 +24,10 @@
     "matches": 246
   },
   {
-    "player_id": "78778",
-    "name": "CHEN Yu Fei",
-    "elo": 2347.035595218533,
-    "matches": 413
-  },
-  {
     "player_id": "61854",
     "name": "WANG Zhi Yi",
-    "elo": 2315.219491359982,
-    "matches": 339
+    "elo": 2326.580779001336,
+    "matches": 340
   },
   {
     "player_id": "87434",
@@ -38,8 +38,8 @@
   {
     "player_id": "82070",
     "name": "Tomoka MIYAZAKI",
-    "elo": 2209.1400225524862,
-    "matches": 171
+    "elo": 2207.5160609619156,
+    "matches": 172
   },
   {
     "player_id": "92967",
@@ -54,16 +54,16 @@
     "matches": 291
   },
   {
-    "player_id": "73173",
-    "name": "PUSARLA V. Sindhu",
-    "elo": 2165.7488143676032,
-    "matches": 365
-  },
-  {
     "player_id": "96713",
     "name": "Nozomi OKUHARA",
     "elo": 2163.385476900313,
     "matches": 322
+  },
+  {
+    "player_id": "73173",
+    "name": "PUSARLA V. Sindhu",
+    "elo": 2158.186487355796,
+    "matches": 366
   },
   {
     "player_id": "99069",
@@ -72,16 +72,16 @@
     "matches": 159
   },
   {
-    "player_id": "84062",
-    "name": "Pornpawee CHOCHUWONG",
-    "elo": 2095.2756564080514,
-    "matches": 346
-  },
-  {
     "player_id": "70930",
     "name": "KIM Gaeun",
     "elo": 2085.401573792073,
     "matches": 256
+  },
+  {
+    "player_id": "84062",
+    "name": "Pornpawee CHOCHUWONG",
+    "elo": 2083.1081347520353,
+    "matches": 347
   },
   {
     "player_id": "68479",
@@ -102,16 +102,16 @@
     "matches": 207
   },
   {
-    "player_id": "35642",
-    "name": "Ratchanok INTANON",
-    "elo": 2048.868410649735,
-    "matches": 375
-  },
-  {
     "player_id": "78116",
     "name": "GAO Fang Jie",
     "elo": 2038.8664500989612,
     "matches": 144
+  },
+  {
+    "player_id": "35642",
+    "name": "Ratchanok INTANON",
+    "elo": 2037.5071230083806,
+    "matches": 376
   },
   {
     "player_id": "69463",
@@ -204,6 +204,12 @@
     "matches": 168
   },
   {
+    "player_id": "76851",
+    "name": "Isharani BARUAH",
+    "elo": 1835.63395068365,
+    "matches": 79
+  },
+  {
     "player_id": "58664",
     "name": "Anmol KHARB",
     "elo": 1832.7577953826767,
@@ -214,12 +220,6 @@
     "name": "Natsuki NIDAIRA",
     "elo": 1831.6671460711466,
     "matches": 141
-  },
-  {
-    "player_id": "76851",
-    "name": "Isharani BARUAH",
-    "elo": 1825.272282571188,
-    "matches": 78
   },
   {
     "player_id": "92928",
@@ -360,6 +360,12 @@
     "matches": 45
   },
   {
+    "player_id": "88471",
+    "name": "Malvika BANSOD",
+    "elo": 1722.609995580718,
+    "matches": 126
+  },
+  {
     "player_id": "66644",
     "name": "Minatsu MITANI",
     "elo": 1719.1183123437133,
@@ -376,18 +382,6 @@
     "name": "Karupathevan LETSHANAA",
     "elo": 1710.143325492134,
     "matches": 99
-  },
-  {
-    "player_id": "88471",
-    "name": "Malvika BANSOD",
-    "elo": 1709.447972853182,
-    "matches": 125
-  },
-  {
-    "player_id": "62928",
-    "name": "Sarunrak VITIDSARN",
-    "elo": 1706.975824165528,
-    "matches": 14
   },
   {
     "player_id": "87629",
@@ -408,10 +402,22 @@
     "matches": 93
   },
   {
+    "player_id": "66362",
+    "name": "Tidapron KLEEBYEESUN",
+    "elo": 1703.7437643808044,
+    "matches": 39
+  },
+  {
     "player_id": "58637",
     "name": "CHEN Xiao Xin",
     "elo": 1701.0530055328707,
     "matches": 56
+  },
+  {
+    "player_id": "97446",
+    "name": "Yataweemin KETKLIENG",
+    "elo": 1699.267128568704,
+    "matches": 27
   },
   {
     "player_id": "70651",
@@ -438,22 +444,10 @@
     "matches": 129
   },
   {
-    "player_id": "66362",
-    "name": "Tidapron KLEEBYEESUN",
-    "elo": 1684.6996489167695,
-    "matches": 38
-  },
-  {
     "player_id": "79753",
     "name": "JI Shu Ting",
     "elo": 1684.0686196173774,
     "matches": 37
-  },
-  {
-    "player_id": "97446",
-    "name": "Yataweemin KETKLIENG",
-    "elo": 1683.357239664167,
-    "matches": 26
   },
   {
     "player_id": "61614",
@@ -520,6 +514,12 @@
     "name": "Natsuki OIE",
     "elo": 1660.1923387969796,
     "matches": 11
+  },
+  {
+    "player_id": "62928",
+    "name": "Sarunrak VITIDSARN",
+    "elo": 1659.2207208226869,
+    "matches": 15
   },
   {
     "player_id": "52748",
@@ -720,6 +720,12 @@
     "matches": 22
   },
   {
+    "player_id": "88718",
+    "name": "Surya Charisma TAMIRI",
+    "elo": 1600.4699254872796,
+    "matches": 8
+  },
+  {
     "player_id": "57727",
     "name": "Shiori EBIHARA",
     "elo": 1599.3681810849794,
@@ -816,6 +822,12 @@
     "matches": 15
   },
   {
+    "player_id": "66290",
+    "name": "TANYA HEMANTH",
+    "elo": 1588.8802107630634,
+    "matches": 85
+  },
+  {
     "player_id": "64853",
     "name": "ZHENG Shu Ya",
     "elo": 1588.7545481277452,
@@ -882,12 +894,6 @@
     "matches": 6
   },
   {
-    "player_id": "88718",
-    "name": "Surya Charisma TAMIRI",
-    "elo": 1574.9288316563038,
-    "matches": 7
-  },
-  {
     "player_id": "73559",
     "name": "Louisa MA",
     "elo": 1571.8045066425336,
@@ -910,6 +916,12 @@
     "name": "Lalita SATTAYATHADAKOON",
     "elo": 1567.5203160854135,
     "matches": 6
+  },
+  {
+    "player_id": "85668",
+    "name": "WANG Pei Yu",
+    "elo": 1567.409792979591,
+    "matches": 33
   },
   {
     "player_id": "74022",
@@ -972,10 +984,10 @@
     "matches": 3
   },
   {
-    "player_id": "66290",
-    "name": "TANYA HEMANTH",
-    "elo": 1557.1805584014182,
-    "matches": 84
+    "player_id": "80615",
+    "name": "Vennala KALAGOTLA",
+    "elo": 1559.5208995663284,
+    "matches": 4
   },
   {
     "player_id": "74582",
@@ -1006,12 +1018,6 @@
     "name": "Kie NAKANISHI",
     "elo": 1555.4962729311087,
     "matches": 4
-  },
-  {
-    "player_id": "93817",
-    "name": "Tanvi PATRI",
-    "elo": 1553.9194795884457,
-    "matches": 3
   },
   {
     "player_id": "84113",
@@ -1212,12 +1218,6 @@
     "matches": 3
   },
   {
-    "player_id": "72280",
-    "name": "Pornpicha CHOEIKEEWONG",
-    "elo": 1539.6540483434503,
-    "matches": 83
-  },
-  {
     "player_id": "74880",
     "name": "Adita RAO",
     "elo": 1538.980348753083,
@@ -1230,22 +1230,10 @@
     "matches": 4
   },
   {
-    "player_id": "80615",
-    "name": "Vennala KALAGOTLA",
-    "elo": 1536.4112057933728,
-    "matches": 3
-  },
-  {
     "player_id": "99381",
     "name": "Oei Louisa Jovanka Sandi WINARTO",
     "elo": 1535.975832284023,
     "matches": 3
-  },
-  {
-    "player_id": "50001",
-    "name": "LIM Zhi Shin",
-    "elo": 1535.4893524443944,
-    "matches": 7
   },
   {
     "player_id": "65337",
@@ -1390,6 +1378,12 @@
     "name": "RUAN Xin Yue",
     "elo": 1529.4653183367525,
     "matches": 3
+  },
+  {
+    "player_id": "72280",
+    "name": "Pornpicha CHOEIKEEWONG",
+    "elo": 1529.2923802309883,
+    "matches": 84
   },
   {
     "player_id": "80420",
@@ -1542,6 +1536,12 @@
     "matches": 3
   },
   {
+    "player_id": "93817",
+    "name": "Tanvi PATRI",
+    "elo": 1522.2198272268006,
+    "matches": 4
+  },
+  {
     "player_id": "98960",
     "name": "Taymara OROPESA PUPO",
     "elo": 1522.0532690892794,
@@ -1608,12 +1608,6 @@
     "matches": 2
   },
   {
-    "player_id": "85668",
-    "name": "WANG Pei Yu",
-    "elo": 1519.65468963675,
-    "matches": 32
-  },
-  {
     "player_id": "98168",
     "name": "Mounib CELIA",
     "elo": 1519.3580502467644,
@@ -1672,6 +1666,12 @@
     "name": "Sayaka SATO",
     "elo": 1516.5944500967853,
     "matches": 28
+  },
+  {
+    "player_id": "50001",
+    "name": "LIM Zhi Shin",
+    "elo": 1516.4452369803596,
+    "matches": 8
   },
   {
     "player_id": "58688",
@@ -1960,12 +1960,6 @@
     "name": "Naomi JUNCO",
     "elo": 1504.046155715965,
     "matches": 4
-  },
-  {
-    "player_id": "70234",
-    "name": "Nurani Ratu AZZAHRA",
-    "elo": 1503.8258574521742,
-    "matches": 9
   },
   {
     "player_id": "80947",
@@ -2652,12 +2646,6 @@
     "matches": 2
   },
   {
-    "player_id": "98011",
-    "name": "Prakriti BHARATH",
-    "elo": 1491.2017863471442,
-    "matches": 14
-  },
-  {
     "player_id": "57277",
     "name": "Yi An YAN",
     "elo": 1490.6412804810368,
@@ -2970,6 +2958,12 @@
     "matches": 1
   },
   {
+    "player_id": "70234",
+    "name": "Nurani Ratu AZZAHRA",
+    "elo": 1478.2847636211984,
+    "matches": 10
+  },
+  {
     "player_id": "98557",
     "name": "Thi Dieu Ly PHAM",
     "elo": 1478.2816685832747,
@@ -3126,6 +3120,12 @@
     "matches": 6
   },
   {
+    "player_id": "98011",
+    "name": "Prakriti BHARATH",
+    "elo": 1475.2918974426073,
+    "matches": 15
+  },
+  {
     "player_id": "61746",
     "name": "Doha HANY",
     "elo": 1475.2529066688608,
@@ -3142,12 +3142,6 @@
     "name": "LEPERLIER Estelle",
     "elo": 1474.8813626007739,
     "matches": 1
-  },
-  {
-    "player_id": "70319",
-    "name": "Naishaa Kaur BHATOYE",
-    "elo": 1474.7017223521495,
-    "matches": 6
   },
   {
     "player_id": "97343",
@@ -5226,6 +5220,12 @@
     "matches": 2
   },
   {
+    "player_id": "70319",
+    "name": "Naishaa Kaur BHATOYE",
+    "elo": 1461.5396996246134,
+    "matches": 7
+  },
+  {
     "player_id": "85239",
     "name": "Ulyana VOLSKAYA",
     "elo": 1461.4922851645501,
@@ -6084,12 +6084,6 @@
     "matches": 2
   },
   {
-    "player_id": "80402",
-    "name": "AAKARSHI KASHYAP",
-    "elo": 1437.2807368648896,
-    "matches": 127
-  },
-  {
     "player_id": "74714",
     "name": "Tracy NALUWOOZA",
     "elo": 1437.1159232298808,
@@ -6628,6 +6622,12 @@
     "name": "Helis PAJUSTE",
     "elo": 1414.379883842005,
     "matches": 2
+  },
+  {
+    "player_id": "80402",
+    "name": "AAKARSHI KASHYAP",
+    "elo": 1414.171043091934,
+    "matches": 128
   },
   {
     "player_id": "93338",
