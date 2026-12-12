@@ -1,11 +1,11 @@
 {
-  "body_sha256": "7d75ad4a84babc294eaf92e6a0e2fea459273086638c817ad448e11bedebb282",
+  "body_sha256": "87d0f9dbdef538f2f9e3f8c959c11dd2b3b77657abf13be4738321054aecb6ae",
   "bookmaker_price_updated_at": null,
   "cache_age_seconds": null,
-  "finished_at_utc": "2026-12-12T20:33:15+00:00",
+  "finished_at_utc": "2026-12-12T22:04:38+00:00",
   "http_status": 200,
   "notes": "Timestamp of reading is NOT bookmaker's price update timestamp.",
-  "observed_at_utc": "2026-12-12T20:33:03+00:00",
+  "observed_at_utc": "2026-12-12T22:04:27+00:00",
   "operator": "Parions Sport Point de Vente (FDJ)",
   "operator_kind": "RETAIL_NOT_ONLINE",
   "parser_notes": "retail face-à-face rows; audited 1 retail MS pages",
@@ -48,10 +48,10 @@
   "retail_price_notice": "Point-of-sale only. Odds can change before purchase; receipt is authoritative.",
   "robots_status": "ALLOWED_BY_ROBOTS",
   "screenshot_error": null,
-  "server_date": "Sat, 12 Dec 2026 20:33:04 GMT",
+  "server_date": "Sat, 12 Dec 2026 22:04:28 GMT",
   "source_key": "fdj_pos_fr",
   "source_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
   "status": "OBSERVED_SHADOW_RETAIL_NOT_EXECUTABLE_ONLINE",
-  "text_excerpt_for_debug": "PARCE QU'UN PARIEUR DOIT SAVOIR QUAND QUITTER LE JEU.\nNOS CONSEILS SUR JOUEURS-INFO-SERVICE.FR (09-74-75-13-13, APPEL NON SURTAXÉ)\n\nPARIS OUVERTS\nCOTES BOOSTÉES\nLOTO SPORTS\nRÉSULTATS\nBesoin d'aide ?\nPromos & Actus\nAide et contact\nParier en point de vente\nPaiement des gains\nPromotions et actus\nComprendre les paris\nRègles générales des paris\nJeu responsable\nTélécharger les listes\nFDJ\nRéducteur de grilles\nEn savoir +\nInstagram\nYouTube\nTikTok\nFacebook\nToute l’offre\nTop des paris\nFootball\nToutes les compétitions\nMultiButs\nL1 McDonald's\nLigue 2 BKT\nPremier League\nLaLiga\nSerie A\nBundesliga 1\nLiga Portugal\n+\nAfficher plus\nBasketball\nToutes les compétitions\nNBA\nEuroleague (H)\nNBL\nD1 France (H)\nLFB\nTBSL\nLiga ACB\nSerie A\n+\nAfficher plus\nRugby\nToutes les compétitions\nChampions Cup\nChallenge Cup\nLeague One D1\nHandball\nVolley-ball\nHockey s/g\nFoot américain\nBadminton\nBeach-volley\nBiathlon\nBoxe\nCyclisme\nGolf\nMMA\nSki Alpin\nSnooker\nTennis de Table\nParions Sport Point de Vente > Paris ouverts > Badminton\nBadminton\n\nTous les paris du jour\n\nListe des matchs et paris du jour et des jours à venir.\n\nFace à Face\nFace à Face - 1er Set\nScore exact\ndimanche 13 décembre\nZ.Wang-Y.Chen\nW.Tour Final F\n\nN°18158 Face à Face I Fin de valid. 13/12 06h55\n\nAfficher\nZ.Wang\n1,57\nY.Chen\n1,95\n90%\n9%\nChen/Liu-Kim/Seo\nW.Tour Final DH\n\nN°18597 Face à Face I Fin de valid. 13/12 07h15\n\nAfficher\nChen/Liu\n3,75\nKim/Seo\n1,13\n0%\n100%\nA.Farhan-A.Antonsen\nW.Tour Final H\n\nN°18849 Face à Face I Fin de valid. 13/12 07h55\n\nAfficher\nA.Farhan\n2,10\nA.Antonsen\n1,48\n5%\n94%\nFeng/Huang-Gicquel/Delrue\nW.Tour Final DM\n\nN°18366 Face à Face ",
+  "text_excerpt_for_debug": "PARCE QU'UN PARIEUR DOIT SAVOIR QUAND QUITTER LE JEU.\nNOS CONSEILS SUR JOUEURS-INFO-SERVICE.FR (09-74-75-13-13, APPEL NON SURTAXÉ)\n\nPARIS OUVERTS\nCOTES BOOSTÉES\nLOTO SPORTS\nRÉSULTATS\nBesoin d'aide ?\nPromos & Actus\nAide et contact\nParier en point de vente\nPaiement des gains\nPromotions et actus\nComprendre les paris\nRègles générales des paris\nJeu responsable\nTélécharger les listes\nFDJ\nRéducteur de grilles\nEn savoir +\nInstagram\nYouTube\nTikTok\nFacebook\nToute l’offre\nTop des paris\nFootball\nToutes les compétitions\nMultiButs\nL1 McDonald's\nLigue 2 BKT\nPremier League\nLaLiga\nSerie A\nBundesliga 1\nLiga Portugal\n+\nAfficher plus\nBasketball\nToutes les compétitions\nNBA\nEuroleague (H)\nNBL\nD1 France (H)\nLFB\nTBSL\nLiga ACB\nSerie A\n+\nAfficher plus\nRugby\nToutes les compétitions\nChampions Cup\nChallenge Cup\nLeague One D1\nHandball\nVolley-ball\nHockey s/g\nFoot américain\nBadminton\nBiathlon\nBoxe\nCyclisme\nGolf\nMMA\nSki Alpin\nTennis de Table\nParions Sport Point de Vente > Paris ouverts > Badminton\nBadminton\n\nTous les paris du jour\n\nListe des matchs et paris du jour et des jours à venir.\n\nFace à Face\nFace à Face - 1er Set\nScore exact\ndimanche 13 décembre\nZ.Wang-Y.Chen\nW.Tour Final F\n\nN°18158 Face à Face I Fin de valid. 13/12 06h55\n\nAfficher\nZ.Wang\n1,57\nY.Chen\n1,95\n90%\n9%\nChen/Liu-Kim/Seo\nW.Tour Final DH\n\nN°18597 Face à Face I Fin de valid. 13/12 07h15\n\nAfficher\nChen/Liu\n3,75\nKim/Seo\n1,13\n1%\n98%\nA.Farhan-A.Antonsen\nW.Tour Final H\n\nN°18849 Face à Face I Fin de valid. 13/12 07h55\n\nAfficher\nA.Farhan\n2,10\nA.Antonsen\n1,48\n2%\n97%\nFeng/Huang-Gicquel/Delrue\nW.Tour Final DM\n\nN°18366 Face à Face I Fin de valid. 13/12 ",
   "validation": "SHADOW_ONLY_NO_BET_NO_SHEETS_WRITE"
 }

@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-12T20:32:52+00:00",
+  "observed_at_utc": "2026-12-12T22:04:18+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 1,
@@ -10,10 +10,10 @@
       "robots_status": "ALLOWED_BY_ROBOTS",
       "http_status": 200,
       "resolved_url": "https://www.unibet.fr/paris-badminton",
-      "parser_notes": "no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-12T21:32:52.329837+01:00",
+      "parser_notes": "no confidently parsed H2H pairs; page_parsed_entries=0; by_discipline_and_status=NONE; eligible_MS_H2H=0; local_now=2026-12-12T23:04:18.812181+01:00",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "0469a4a07d81336957a5b13b045364135b21c878f8113283c5f873109722eb34",
+      "body_sha256": "e9c1e341df585d09d07ca365e0624f3d079823a7c076d05c0c753ae62fae4854",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -39,7 +39,7 @@
       "parser_notes": "retail face-à-face rows; audited 1 retail MS pages",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "7d75ad4a84babc294eaf92e6a0e2fea459273086638c817ad448e11bedebb282",
+      "body_sha256": "87d0f9dbdef538f2f9e3f8c959c11dd2b3b77657abf13be4738321054aecb6ae",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "901b0d8c6ae84a373a24b5c95ea2ded7a4e00c2ce64974762caada92fb08e8dd",
+      "body_sha256": "76631a7f46c2ae839b5fdaca45f1331424d3538a1ef954a76bb48755e26cc225",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "508b9e752b4df25da843099b66600b78c5109f0640f910b2ba97b9de0df41c0b",
+      "body_sha256": "bf22420152da015d12b4dbc19028fd67019faa227ca5e8cbfe0c6cdb57f3fe6d",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "52794f6251eb5d606f67d235f4b4755a0a509eec08533a5400d30cd02ab00a74",
+      "body_sha256": "e0cd3d9ff0b64fca934eb9e82cb150e06c6fb51903fa139559da6dfad8ad503f",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "5",
-      "body_sha256": "6e776eb88ef37449bdddf918aabb6bc1a24d5671a48abac725f45123517ef6ad",
+      "cache_age_seconds": "126",
+      "body_sha256": "24c38368d7d4f0c4a70f000e054f1e8ee50bcdf9d077d45a5d8ac39c932150c1",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/shettigar-pranay-fkSTKaxe/suveer-tushar-xjsSsjVN/?mid=6NmGBhmf",
@@ -164,7 +164,7 @@
         ],
         "index_match_link_count": 21,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n12/12 SA\nOdisha Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nSuveer T.\nShettigar P.\n1\n2\n19\n21\n21\n9\n12\n21\nTerminé\nDwi Wardoyo Ch. A.\nEwe E.\n1\n2\n12\n21\n21\n19\n17\n21\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nFarhan A.\nChou T. Ch.\n2\n1\n17\n21\n21\n12\n21\n15\nTerminé\nAntonsen A.\nSen L.\n2\n0\n21\n11\n21\n12\nFlashscore Actualités\nColwill buteur et fossoyeur de Manchester City dans un match fou face à Chelsea\nLe FC Barcelone en balade à Malaga, doublés de Fermin Lopez et Gabriel Jesus\nLe PSG fait tourner, mais ne perd pas le fil : 11e victoire de rang dans le derby\nAller vers Actualités\nOdisha Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nWang P. Y.\nKleebyeesun T.\n2\n1\n9\n21\n21\n18\n21\n16\nTerminé\nKetklieng Y.\nHemanth T.\n2\n0\n21\n5\n21\n18\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nYamaguchi A.\nWang Z. Y.\n0\n2\n17\n21\n14\n21\nTerminé\nChen Y. F.\nMiyazaki T.\n2\n1\n21\n12\n10\n21\n21\n11\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nLai P. Y.\nTsai F. C.\nCharoenkitamorn C.\nThongsa-Nga W.\nAmsakarunan H.\nM.R. Arjun\nLau Yi Sheng\nLee Y. B.\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nLundgaard D.\nVestergaard M.\nKim W. H.\nSeo S. J.\nGoh S. F.\nIzzuddin N.\nChen B. Y.\nLiu Y.\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nMijad H.\nTungkasatan N.\nLambert M.\nPognante C.\nBhat K. A.\nGautam S.\nLow Z. Y.\nMaisarah N.\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nPratiwi A. C.\nRamadhanti S. "
+        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n12/12 SA\nOdisha Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nSuveer T.\nShettigar P.\n1\n2\n19\n21\n21\n9\n12\n21\nTerminé\nDwi Wardoyo Ch. A.\nEwe E.\n1\n2\n12\n21\n21\n19\n17\n21\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nFarhan A.\nChou T. Ch.\n2\n1\n17\n21\n21\n12\n21\n15\nTerminé\nAntonsen A.\nSen L.\n2\n0\n21\n11\n21\n12\nFlashscore Actualités\nSérieux et clinique, Lens s'offre Nice à l'Allianz Riviera\nGros coup d'Angers qui s'offre Strasbourg et signe sa 2e victoire de la saison\nLe FC Barcelone en balade à Malaga, doublés de Fermin Lopez et Gabriel Jesus\nAller vers Actualités\nOdisha Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nWang P. Y.\nKleebyeesun T.\n2\n1\n9\n21\n21\n18\n21\n16\nTerminé\nKetklieng Y.\nHemanth T.\n2\n0\n21\n5\n21\n18\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nYamaguchi A.\nWang Z. Y.\n0\n2\n17\n21\n14\n21\nTerminé\nChen Y. F.\nMiyazaki T.\n2\n1\n21\n12\n10\n21\n21\n11\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nLai P. Y.\nTsai F. C.\nCharoenkitamorn C.\nThongsa-Nga W.\nAmsakarunan H.\nM.R. Arjun\nLau Yi Sheng\nLee Y. B.\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nLundgaard D.\nVestergaard M.\nKim W. H.\nSeo S. J.\nGoh S. F.\nIzzuddin N.\nChen B. Y.\nLiu Y.\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nMijad H.\nTungkasatan N.\nLambert M.\nPognante C.\nBhat K. A.\nGautam S.\nLow Z. Y.\nMaisarah N.\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nPratiwi A. C.\nRamadhanti S. F. S.\nLiu S. S.\nTan N.\nB"
       },
       "flashscore_match_audit": {
         "url": "https://www.flashscore.fr/match/badminton/chen-yufei-YLiWVObR/miyazaki-tomoka-Eq6xmXhj/#/cotes/home-away/temps-regulier/",
@@ -175,11 +175,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/chen-yufei-YLiWVObR/miyazaki-tomoka-Eq6xmXhj/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "1fcb6ebfdf07e7d57a8c39749624c95e4fd235e3a0af460e75eaaa3e2cee612b",
+        "body_sha256": "e2d99cd29aec6a13c354b8307e82873c9e4801f21738029dfa894321ddbdad2f",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Yu Fei Chen - Tomoka Miyazaki (12/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESWORLD TOUR FINALS - PLAY OFFS - DEMI-FINALES\nNouvelle fenêtre\n12.12.2026 05:20\nChen Y. F.\nBWF\n: 4.\n2\n-\n1\nTERMINÉ\nMiyazaki T.\nBWF\n: 8.\n2\n-\n1\nTERMINÉ\nMATCH\nCOTES\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nChen Y. F.\n2\n21\n10\n21\nMiyazaki T.\n1\n12\n21\n11\nCOTES\nHOME/AWAY\n1\n2\n1.22\n2.80\n-\n-\nVoir plus\nLIVE STREAMING\nPublicité\nBetclic.fr\nINFORMATIONS DE MATCH\nSTADE:\nHangzhou OSC Gymnasium\n (Hangzhou)\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nTOURNOIS ACTUELS\nBWF WT Odisha Masters Hommes\nBWF WT World Tour Finals Hommes\nBWF WT Odisha Masters Femmes\nBWF WT World Tour Finals Femmes\nBWF WT Odisha Masters Doubles Hommes\nBWF WT World Tour Finals Doubles Hommes\nBWF WT Odisha Masters Doubles Femmes\nBWF WT World Tour Finals Doubles Femmes\nBWF WT Odisha Masters Doubles Mixtes\nBWF WT World Tour Finals Doubles Mixtes\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Double",
+        "text_excerpt_for_debug": "Yu Fei Chen - Tomoka Miyazaki (12/12/2026)\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nPublicité\nBADMINTONBWF WORLD TOUR - FEMMESWORLD TOUR FINALS - PLAY OFFS - DEMI-FINALES\nNouvelle fenêtre\n12.12.2026 05:20\nChen Y. F.\nBWF\n: 4.\n2\n-\n1\nTERMINÉ\nMiyazaki T.\nBWF\n: 8.\n2\n-\n1\nTERMINÉ\nMATCH\nCOTES\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nChen Y. F.\n2\n21\n10\n21\nMiyazaki T.\n1\n12\n21\n11\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n1.28\n3.50\nVoir plus\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Up to $1,500 Back in Bonus Bets\nGAMBLING PROBLEM? 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. 1-800-BETS-OFF (IA), New customers only. T&C apply Must opt-in and wager $10+ cash on any market to receive $50 in Bonus Bets each day for your first 5 days\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Get Up To $1000 Matched in FanCash!\n21+ GAMB",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 5380,
+        "body_characters": 6562,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -191,21 +191,25 @@
           "HOME/AWAY",
           "1",
           "2",
-          "1.22",
-          "2.80",
           "-",
-          "-"
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "1.28",
+          "3.50"
         ],
-        "odds_section_dash_count": 2,
+        "odds_section_dash_count": 8,
         "odds_section_decimal_prices": [
-          "1.22",
-          "2.80"
+          "1.28",
+          "3.50"
         ],
         "odds_section_placeholder_only": false,
         "odds_section_bookmaker_names": [],
-        "contains_bookmaker_names": [
-          "Betclic"
-        ]
+        "contains_bookmaker_names": []
       }
     },
     "oddsportal_badminton": {
@@ -217,7 +221,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "70d590382994b4866c7edcd2cd6574404dbe4c137a0c8fd3df3aa58b90bffae9",
+      "body_sha256": "5299250d52e41a67a2c83386211089acc7e68e80a4e72159a4ee66bf7c381970",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
