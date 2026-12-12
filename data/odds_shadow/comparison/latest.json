@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T22:32:36+00:00",
+  "generated_at_utc": "2026-12-12T22:45:26+00:00",
   "match_count": 1,
   "matches": [
     {
@@ -46,10 +46,10 @@
       ],
       "source_details": {
         "NetBet.fr": {
-          "age_seconds": 27,
+          "age_seconds": 200,
           "current": true,
           "model_snapshot_sha256": "04fbfadaf851bc0816320b277970e5f1320eb2f045c956978630792b0b19b0dc",
-          "observed_at_utc": "2026-12-12T22:32:10+00:00",
+          "observed_at_utc": "2026-12-12T22:42:07+00:00",
           "quality_flags": [
             "BOOKMAKER_UPDATE_TIME_UNKNOWN",
             "EVENT_KICKOFF_UNVERIFIED",
@@ -75,7 +75,7 @@
   "schema_version": "badminton_shadow_comparator_v2.1",
   "sources": {
     "NetBet.fr": {
-      "observation_utc": "2026-12-12T22:32:10+00:00",
+      "observation_utc": "2026-12-12T22:42:07+00:00",
       "operator": "NetBet.fr",
       "rejected": [],
       "rows_current": 1,
