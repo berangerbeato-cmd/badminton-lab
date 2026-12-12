@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T21:55:00+00:00",
+  "generated_at_utc": "2026-12-12T20:40:49+00:00",
   "selected_variant": "elo_plus_score_rest",
   "walkforward_2022_2025": {
     "variant": "elo_plus_score_rest",
@@ -133,7 +133,7 @@
   "replay_2026": {
     "variant": "elo_plus_score_rest",
     "status": "RETROSPECTIVE_ONLY_NOT_ARCHIVED_LIVE_T0",
-    "n": 1992,
+    "n": 1996,
     "player_a_probability_bins": [
       {
         "range_low": 0.0,
@@ -170,18 +170,18 @@
       {
         "range_low": 0.4,
         "range_high": 0.5,
-        "n": 286,
-        "mean_predicted": 0.453085,
-        "observed_frequency": 0.398601,
-        "calibration_gap": -0.054484
+        "n": 288,
+        "mean_predicted": 0.453145,
+        "observed_frequency": 0.399306,
+        "calibration_gap": -0.053839
       },
       {
         "range_low": 0.5,
         "range_high": 0.6,
-        "n": 325,
-        "mean_predicted": 0.547344,
-        "observed_frequency": 0.529231,
-        "calibration_gap": -0.018113
+        "n": 327,
+        "mean_predicted": 0.547436,
+        "observed_frequency": 0.529052,
+        "calibration_gap": -0.018384
       },
       {
         "range_low": 0.6,
@@ -220,10 +220,10 @@
       {
         "range_low": 0.5,
         "range_high": 0.6,
-        "n": 611,
-        "mean_predicted": 0.547143,
-        "observed_frequency": 0.563011,
-        "calibration_gap": 0.015869
+        "n": 615,
+        "mean_predicted": 0.547164,
+        "observed_frequency": 0.562602,
+        "calibration_gap": 0.015438
       },
       {
         "range_low": 0.6,
