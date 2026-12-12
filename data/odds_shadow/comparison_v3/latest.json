@@ -1,6 +1,6 @@
 {
   "schema_version": "badminton_v3_2_shadow_compare_v1",
-  "generated_at_utc": "2026-12-12T22:32:54+00:00",
+  "generated_at_utc": "2026-12-12T22:46:32+00:00",
   "policy": "SHADOW_ONLY_NO_BET_NO_T0_NO_SHEETS_WRITE",
   "model": "bwf_v3_2_score_rest_live",
   "max_age_seconds": 2700,
@@ -17,7 +17,7 @@
       ]
     },
     "NetBet.fr": {
-      "observation_utc": "2026-12-12T22:32:10+00:00",
+      "observation_utc": "2026-12-12T22:42:07+00:00",
       "snapshot_status": "OK",
       "snapshot_path": "data/model_v3_2_live/snapshots/2026-12-12.csv",
       "snapshot_sha256": "0771761ea64eed70f2a59b5ea0df2b539d92d2bcebb36b991c99b0f698aa8679",
@@ -43,8 +43,8 @@
       "executable_price_verified": false,
       "source_details": {
         "NetBet.fr": {
-          "observed_at_utc": "2026-12-12T22:32:10+00:00",
-          "age_seconds": 44,
+          "observed_at_utc": "2026-12-12T22:42:07+00:00",
+          "age_seconds": 265,
           "current": true,
           "source_url": "https://www.netbet.fr/badminton",
           "quality_flags": [
