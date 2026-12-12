@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-12T20:34:08+00:00",
-  "comparison_generated_at_utc": "2026-12-12T20:34:07+00:00",
+  "generated_at_utc": "2026-12-12T22:07:46+00:00",
+  "comparison_generated_at_utc": "2026-12-12T22:07:45+00:00",
   "policy": "RESEARCH_ONLY_NO_BET",
   "comparison_count": 1,
   "status_counts": {
@@ -18,7 +18,7 @@
       "bwf_match_id": "5602:1580779",
       "player_a": "Alwi FARHAN",
       "player_b": "Anders ANTONSEN",
-      "model_age_minutes": 1.9,
+      "model_age_minutes": 1.5,
       "ev_a_pct": -28.52,
       "ev_b_pct": -3.76,
       "quality_status": "BLOCKED_UNVERIFIED",

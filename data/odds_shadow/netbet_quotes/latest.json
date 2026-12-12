@@ -4,7 +4,57 @@
   "candidate_urls": [
     "https://www.netbet.fr/badminton/international/world-tour-finals"
   ],
-  "elo_comparisons": [],
+  "elo_comparisons": [
+    {
+      "bookmaker_price_updated_at": null,
+      "bwf_match_id": "5602:1580779",
+      "date_basis": "PUBLISHED_CALENDAR_DATE",
+      "decision": "NO_BET_SHADOW",
+      "event_url": "https://www.netbet.fr/badminton",
+      "listed_day_paris": "2026-12-13",
+      "market": "H2H_FULL_MATCH",
+      "model_asof_utc": "2026-12-12T20:39:32+00:00",
+      "operator": "NetBet.fr",
+      "quality_flags": [
+        "BOOKMAKER_UPDATE_TIME_UNKNOWN",
+        "EVENT_KICKOFF_UNVERIFIED",
+        "BOOKMAKER_MARKET_NOT_CONFIRMED_AT_BET",
+        "MODEL_PROVISIONAL",
+        "NO_BET"
+      ],
+      "side_1": {
+        "bookmaker_display": "Alwi Farhan",
+        "bwf_name": "Alwi FARHAN",
+        "decimal_odds": 2.07,
+        "illustrative_ev_pct": -22.85,
+        "model_fair_odds": 2.683,
+        "model_probability": 0.37272325
+      },
+      "side_2": {
+        "bookmaker_display": "Anders Antonsen",
+        "bwf_name": "Anders ANTONSEN",
+        "decimal_odds": 1.47,
+        "illustrative_ev_pct": -7.79,
+        "model_fair_odds": 1.5942,
+        "model_probability": 0.62727675
+      },
+      "valid_pre_match_T0": false
+    }
+  ],
+  "fixture_join_audit": [
+    {
+      "comparison_allowed": false,
+      "exact_player_pair_count": 1,
+      "listed_day_paris": "2026-12-13",
+      "model_rows_same_day": 2,
+      "model_rows_same_tournament_and_day": 1,
+      "players": [
+        "Alwi Farhan",
+        "Anders Antonsen"
+      ],
+      "status": "FIXTURE_PRESENT_REQUIRES_FULL_VALIDATION"
+    }
+  ],
   "index_badminton_link_count": 5,
   "index_badminton_link_examples": [
     "https://www.netbet.fr/badminton",
@@ -13,10 +63,10 @@
     "https://www.netbet.fr/badminton/international/world-tour-finals",
     "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-mixtes"
   ],
-  "index_body_sha256": "901b0d8c6ae84a373a24b5c95ea2ded7a4e00c2ce64974762caada92fb08e8dd",
+  "index_body_sha256": "eec958964cd82624137c6430ce0821063538f3c5b6d0e16527c8caa3a5c2ed7d",
   "index_eligible_quotes": 1,
   "index_http_status": 200,
-  "index_link_count": 108,
+  "index_link_count": 110,
   "index_link_path_counts": {
     "": 9,
     "badminton": 7,
@@ -38,11 +88,11 @@
       {
         "following_lines": [
           "Zhiyi Wang",
-          "1.57",
+          "1.51",
           "Yu Fei Chen",
-          "1.90"
+          "2.00"
         ],
-        "market_line": 111,
+        "market_line": 113,
         "preceding_lines": [
           "Scores en direct",
           "Format des cotes",
@@ -68,16 +118,16 @@
           "Kim-Seo",
           "1.08"
         ],
-        "market_line": 122,
+        "market_line": 124,
         "preceding_lines": [
           "07:00",
           "Zhiyi Wang",
           "Yu Fei Chen",
           "Qui va gagner le match ?",
           "Zhiyi Wang",
-          "1.57",
+          "1.51",
           "Yu Fei Chen",
-          "1.90",
+          "2.00",
           "+ 27",
           "World Tour Finals, Doubles",
           "dim. 13 déc.",
@@ -94,7 +144,7 @@
           "Delrue-Gicquel",
           "3.60"
         ],
-        "market_line": 144,
+        "market_line": 146,
         "preceding_lines": [
           "08:00",
           "Alwi Farhan",
@@ -116,11 +166,11 @@
       {
         "following_lines": [
           "Liu-Tan",
-          "2.60",
+          "2.67",
           "Fukushima-Matsutomo",
-          "1.28"
+          "1.27"
         ],
-        "market_line": 155,
+        "market_line": 157,
         "preceding_lines": [
           "08:20",
           "Huang-Feng",
@@ -147,13 +197,14 @@
   "index_resolved_url": "https://www.netbet.fr/badminton",
   "index_screenshot": "data/odds_shadow/visual_evidence/netbet_index.png",
   "index_url": "https://www.netbet.fr/badminton",
-  "model_snapshot": null,
-  "observed_at_utc": "2026-12-12T20:33:58+00:00",
+  "model_snapshot": "data/model/snapshots/2026-12-12.csv",
+  "model_snapshot_sha256": "04fbfadaf851bc0816320b277970e5f1320eb2f045c956978630792b0b19b0dc",
+  "observed_at_utc": "2026-12-12T22:07:37+00:00",
   "operator": "NetBet.fr",
   "page_audit_limit": 8,
   "page_audits": [
     {
-      "body_sha256": "b3ea28947d8784c54b4c59595100f422051d9f76460f6de2a4307f5470d54575",
+      "body_sha256": "9c45ee2288a8e69d6c082db6659373211bfdfd7e90253bde1174ec8e63aa8014",
       "cache_age_seconds": null,
       "eligible_listing_rows": 0,
       "http_status": 200,
@@ -166,7 +217,7 @@
             "Anders Antonsen",
             "1.47"
           ],
-          "market_line": 110,
+          "market_line": 112,
           "preceding_lines": [
             "Règlement des paris",
             "Scores en direct",
@@ -218,9 +269,7 @@
       "verification": "LISTING_NEEDS_DETAIL_AND_PREMATCH_CONFIRMATION"
     }
   ],
-  "reason_counts": {
-    "MISSING_SAME_DAY_ELO_SNAPSHOT": 1
-  },
+  "reason_counts": {},
   "robots_status": "ALLOWED_BY_ROBOTS",
   "status": "OBSERVED_SHADOW_NEEDS_CONFIRMATION"
 }
