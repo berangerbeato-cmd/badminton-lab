@@ -63,7 +63,7 @@
     "https://www.netbet.fr/badminton/international/world-tour-finals",
     "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-mixtes"
   ],
-  "index_body_sha256": "eec958964cd82624137c6430ce0821063538f3c5b6d0e16527c8caa3a5c2ed7d",
+  "index_body_sha256": "be1e4e36b46b51a6fc66a32cb7deacdc5c0957a940f6c258dc29f580bfd2d833",
   "index_eligible_quotes": 1,
   "index_http_status": 200,
   "index_link_count": 110,
@@ -88,11 +88,11 @@
       {
         "following_lines": [
           "Zhiyi Wang",
-          "1.51",
+          "1.55",
           "Yu Fei Chen",
-          "2.00"
+          "1.92"
         ],
-        "market_line": 113,
+        "market_line": 111,
         "preceding_lines": [
           "Scores en direct",
           "Format des cotes",
@@ -118,16 +118,16 @@
           "Kim-Seo",
           "1.08"
         ],
-        "market_line": 124,
+        "market_line": 122,
         "preceding_lines": [
           "07:00",
           "Zhiyi Wang",
           "Yu Fei Chen",
           "Qui va gagner le match ?",
           "Zhiyi Wang",
-          "1.51",
+          "1.55",
           "Yu Fei Chen",
-          "2.00",
+          "1.92",
           "+ 27",
           "World Tour Finals, Doubles",
           "dim. 13 déc.",
@@ -144,7 +144,7 @@
           "Delrue-Gicquel",
           "3.60"
         ],
-        "market_line": 146,
+        "market_line": 144,
         "preceding_lines": [
           "08:00",
           "Alwi Farhan",
@@ -170,7 +170,7 @@
           "Fukushima-Matsutomo",
           "1.27"
         ],
-        "market_line": 157,
+        "market_line": 155,
         "preceding_lines": [
           "08:20",
           "Huang-Feng",
@@ -199,12 +199,12 @@
   "index_url": "https://www.netbet.fr/badminton",
   "model_snapshot": "data/model/snapshots/2026-12-12.csv",
   "model_snapshot_sha256": "04fbfadaf851bc0816320b277970e5f1320eb2f045c956978630792b0b19b0dc",
-  "observed_at_utc": "2026-12-12T22:07:37+00:00",
+  "observed_at_utc": "2026-12-12T22:32:10+00:00",
   "operator": "NetBet.fr",
   "page_audit_limit": 8,
   "page_audits": [
     {
-      "body_sha256": "9c45ee2288a8e69d6c082db6659373211bfdfd7e90253bde1174ec8e63aa8014",
+      "body_sha256": "b2aaf710868f2c93b9f0a3791d876fe6234548e6d62da73638d35ca91a1a014d",
       "cache_age_seconds": null,
       "eligible_listing_rows": 0,
       "http_status": 200,
@@ -217,7 +217,7 @@
             "Anders Antonsen",
             "1.47"
           ],
-          "market_line": 112,
+          "market_line": 110,
           "preceding_lines": [
             "Règlement des paris",
             "Scores en direct",
