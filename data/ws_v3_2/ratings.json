@@ -8,26 +8,26 @@
   {
     "player_id": "96312",
     "name": "Akane YAMAGUCHI",
-    "elo": 2540.4558023798177,
-    "matches": 440
+    "elo": 2495.212140886324,
+    "matches": 441
   },
   {
     "player_id": "61854",
     "name": "WANG Zhi Yi",
-    "elo": 2387.491929461165,
-    "matches": 341
+    "elo": 2432.7355909546586,
+    "matches": 342
+  },
+  {
+    "player_id": "78778",
+    "name": "CHEN Yu Fei",
+    "elo": 2362.901349390114,
+    "matches": 416
   },
   {
     "player_id": "18228",
     "name": "Carolina MARIN",
     "elo": 2350.104100451073,
     "matches": 246
-  },
-  {
-    "player_id": "78778",
-    "name": "CHEN Yu Fei",
-    "elo": 2341.2239140877164,
-    "matches": 415
   },
   {
     "player_id": "87434",
@@ -38,8 +38,8 @@
   {
     "player_id": "82070",
     "name": "Tomoka MIYAZAKI",
-    "elo": 2224.9982825519296,
-    "matches": 173
+    "elo": 2203.320847249532,
+    "matches": 174
   },
   {
     "player_id": "92967",
@@ -300,6 +300,12 @@
     "matches": 13
   },
   {
+    "player_id": "97446",
+    "name": "Yataweemin KETKLIENG",
+    "elo": 1757.0481750457059,
+    "matches": 29
+  },
+  {
     "player_id": "76632",
     "name": "LI Yun",
     "elo": 1756.670261913736,
@@ -322,12 +328,6 @@
     "name": "Thamonwan NITHIITTIKRAI",
     "elo": 1738.1121422829544,
     "matches": 46
-  },
-  {
-    "player_id": "97446",
-    "name": "Yataweemin KETKLIENG",
-    "elo": 1733.4138569471654,
-    "matches": 28
   },
   {
     "player_id": "73969",
@@ -358,12 +358,6 @@
     "name": "Ester Nurumi Tri WARDOYO",
     "elo": 1723.765291805177,
     "matches": 51
-  },
-  {
-    "player_id": "66362",
-    "name": "Tidapron KLEEBYEESUN",
-    "elo": 1723.1741591833636,
-    "matches": 40
   },
   {
     "player_id": "64956",
@@ -462,6 +456,12 @@
     "matches": 95
   },
   {
+    "player_id": "66362",
+    "name": "Tidapron KLEEBYEESUN",
+    "elo": 1680.4815825667367,
+    "matches": 41
+  },
+  {
     "player_id": "66368",
     "name": "Min Sun KIM",
     "elo": 1676.989443954836,
@@ -558,6 +558,12 @@
     "matches": 128
   },
   {
+    "player_id": "85668",
+    "name": "WANG Pei Yu",
+    "elo": 1645.138163403935,
+    "matches": 35
+  },
+  {
     "player_id": "90287",
     "name": "Devika SIHAG",
     "elo": 1644.6781475392497,
@@ -574,12 +580,6 @@
     "name": "Fadilah Shamika MOHAMED RAFI",
     "elo": 1640.8423641669501,
     "matches": 37
-  },
-  {
-    "player_id": "66290",
-    "name": "TANYA HEMANTH",
-    "elo": 1640.42617015462,
-    "matches": 86
   },
   {
     "player_id": "71455",
@@ -648,6 +648,12 @@
     "matches": 103
   },
   {
+    "player_id": "66290",
+    "name": "TANYA HEMANTH",
+    "elo": 1616.7918520560795,
+    "matches": 87
+  },
+  {
     "player_id": "59283",
     "name": "YANG Yu-Chi",
     "elo": 1616.450469946917,
@@ -712,12 +718,6 @@
     "name": "Jesslyn CARRISIA",
     "elo": 1604.110467052608,
     "matches": 5
-  },
-  {
-    "player_id": "85668",
-    "name": "WANG Pei Yu",
-    "elo": 1602.4455867873082,
-    "matches": 34
   },
   {
     "player_id": "74809",
