@@ -1,22 +1,18 @@
 {
-  "observed_at_utc": "2026-12-12T22:05:19+00:00",
+  "observed_at_utc": "2026-12-13T21:28:16+00:00",
   "source": "https://www.netbet.fr/badminton",
   "operator": "NetBet.fr",
-  "status": "EVENT_LIST_UNDETERMINED_NEEDS_PARSER_AUDIT",
+  "status": "NO_PUBLIC_BADMINTON_EVENTS_LISTED",
   "quotes": [],
   "policy": "PUBLIC_RESEARCH_ONLY_NO_BET_NO_INFERRED_PRICES",
   "robots_status": "ALLOWED_BY_ROBOTS",
   "http_status": 200,
   "resolved_url": "https://www.netbet.fr/badminton",
   "cache_age_seconds": null,
-  "body_sha256": "76631a7f46c2ae839b5fdaca45f1331424d3538a1ef954a76bb48755e26cc225",
-  "event_area_excerpt": "",
-  "explicit_no_events": false,
+  "body_sha256": "dab69f208ccc621a44704ed7ebdd8a73d727f956a8871bc4e8343767f05fafe2",
+  "event_area_excerpt": "Aucun événement n'est actuellement disponible pour ce sport, cette catégorie ou cette compétition.\nVeuillez revenir à la page d'accueil pour consulter notre offre de paris.\npage d'accueil\n",
+  "explicit_no_events": true,
   "public_badminton_links": [
-    "https://www.netbet.fr/badminton",
-    "https://www.netbet.fr/badminton/international/world-tour-finals-f",
-    "https://www.netbet.fr/badminton/international/world-tour-finals-doubles",
-    "https://www.netbet.fr/badminton/international/world-tour-finals",
-    "https://www.netbet.fr/badminton/international/world-tour-finals-doubles-mixtes"
+    "https://www.netbet.fr/badminton"
   ]
 }

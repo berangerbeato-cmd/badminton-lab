@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-13T19:49:38+00:00",
+  "observed_at_utc": "2026-12-13T21:27:26+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -39,7 +39,7 @@
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "d735ce257e7fd6789c5a753b444f5f762b974711ef4b6285e28a38422a2c896f",
+      "body_sha256": "cd80707fad41491f8dd45636356be6774649f5596d2d35137ba80070b90be92d",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "6556433dd35430f65c161ba4a8f153b077b9337002421480a90310e8fbb65811",
+      "body_sha256": "dab69f208ccc621a44704ed7ebdd8a73d727f956a8871bc4e8343767f05fafe2",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "e01c1b367a4fde2e968954d8ed0fd2ed9fce5842e34dec59721c1d626cc12e31",
+      "body_sha256": "341b1457d9014b060668005228ac54236658f3337a23141f8a0c3784f7fa0975",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "24e71578cbcc33c03330e910addcccb23e548fc4524583fc92403fd1a382e7a1",
+      "body_sha256": "fc75fea9c025c8f6b3f3a9ca1f11554ef1cd1806d2e1d9ff7b770b01892e4cb6",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "88",
-      "body_sha256": "174f7c111f8865d5b931077e4902cd8eb293f2c7a0e7366d81ae2e006faf9906",
+      "cache_age_seconds": "55",
+      "body_sha256": "cc44fc911d971df9cf328f2965f7d7cfb8127a2c69e51d1fca81bc8021ef15e4",
       "flashscore_discovery": {
         "index_match_links": [
           "https://www.flashscore.fr/match/badminton/ewe-eogene-0ri2b110/shettigar-pranay-fkSTKaxe/?mid=QVCD9lH0",
@@ -159,7 +159,7 @@
         ],
         "index_match_link_count": 10,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n13/12 DI\nOdisha Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nShettigar P.\nEwe E.\n1\n2\n21\n16\n8\n21\n19\n21\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nFarhan A.\nAntonsen A.\n0\n2\n9\n21\n9\n21\nFlashscore Actualités\nRennes s'offre un large succès mérité sur sa pelouse face à Monaco\nLe clash du dimanche soir : Carlos Vicens x Bruno Génésio\nLe Bayern coule à Hoffenheim et s'enfonce dans la crise après une nouvelle défaite\nAller vers Actualités\nOdisha Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nWang P. Y.\nKetklieng Y.\n0\n2\n19\n21\n14\n21\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nWang Z. Y.\nChen Y. F.\n2\n0\n21\n19\n21\n7\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nLau Yi Sheng\nLee Y. B.\nCharoenkitamorn C.\nThongsa-Nga W.\n2\n0\n21\n19\n21\n13\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nChen B. Y.\nLiu Y.\nKim W. H.\nSeo S. J.\n0\n2\n17\n21\n8\n21\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nMijad H.\nTungkasatan N.\nLow Z. Y.\nMaisarah N.\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nLiu S. S.\nTan N.\nFukushima Y.\nMatsumoto M.\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nWee Y. H.\nGobi V.\nKi D. J.\nJeong N. E.\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nFeng Y. Z.\nHuang D. P.\nGicquel T.\nDelrue D.\nPublicité\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, clique"
+        "index_text_excerpt": "Badminton World Tour Finals 2026, Badminton - calendriers, résultats\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nPublicité\nPublicité\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n13/12 DI\nOdisha Masters (Inde)\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nShettigar P.\nEwe E.\n1\n2\n21\n16\n8\n21\n19\n21\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - HOMMES: \nTableau\nTerminé\nFarhan A.\nAntonsen A.\n0\n2\n9\n21\n9\n21\nFlashscore Actualités\nRennes s'offre un large succès mérité sur sa pelouse face à Monaco\nMateta et Crystal Palace enfoncent Manchester United\nLe Bayern coule à Hoffenheim et s'enfonce dans la crise après une nouvelle défaite\nAller vers Actualités\nOdisha Masters (Inde)\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nWang P. Y.\nKetklieng Y.\n0\n2\n19\n21\n14\n21\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - FEMMES: \nTableau\nTerminé\nWang Z. Y.\nChen Y. F.\n2\n0\n21\n19\n21\n7\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nLau Yi Sheng\nLee Y. B.\nCharoenkitamorn C.\nThongsa-Nga W.\n2\n0\n21\n19\n21\n13\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - DOUBLES HOMMES: \nTableau\nTerminé\nChen B. Y.\nLiu Y.\nKim W. H.\nSeo S. J.\n0\n2\n17\n21\n8\n21\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nMijad H.\nTungkasatan N.\nLow Z. Y.\nMaisarah N.\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - DOUBLES FEMMES: \nTableau\nLiu S. S.\nTan N.\nFukushima Y.\nMatsumoto M.\nOdisha Masters (Inde)\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nWee Y. H.\nGobi V.\nKi D. J.\nJeong N. E.\nWorld Tour Finals (Monde) - Play Offs\nBWF WORLD TOUR - DOUBLES MIXTES: \nTableau\nFeng Y. Z.\nHuang D. P.\nGicquel T.\nDelrue D.\nPublicité\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur"
       },
       "flashscore_match_audit": {
         "url": "https://www.flashscore.fr/match/badminton/chen-yufei-YLiWVObR/wang-zhiyi-SvXcpLPt/#/cotes/home-away/temps-regulier/",
@@ -170,11 +170,11 @@
         "robots_status": "ALLOWED_BY_ROBOTS",
         "http_status": 200,
         "resolved_url": "https://www.flashscore.fr/match/badminton/chen-yufei-YLiWVObR/wang-zhiyi-SvXcpLPt/#/cotes/home-away/temps-regulier/",
-        "body_sha256": "c90774308eb369bf7161b70107fd00e1f6f8cfe6f6588953cf3003453dcd36f2",
+        "body_sha256": "578386c3339387dd59d73bdfbe278d892be19d02e3ec8eeecc541e3212d5be17",
         "screenshot_error": null,
-        "text_excerpt_for_debug": "Zhi Yi Wang - Yu Fei Chen (13/12/2026)\nPublicité\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nPublicité\nBADMINTONBWF WORLD TOUR - FEMMESWORLD TOUR FINALS - PLAY OFFS - FINALE\nNouvelle fenêtre\n13.12.2026 07:10\nWang Z. Y.\nBWF\n: 3.\n2\n-\n0\nTERMINÉ\nChen Y. F.\nBWF\n: 4.\n2\n-\n0\nTERMINÉ\nMATCH\nCOTES\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nWang Z. Y.\n2\n21\n21\nChen Y. F.\n0\n19\n7\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n1.57\n2.25\n-\n-\nVoir plus\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Get Up To $1000 Matched in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C App",
+        "text_excerpt_for_debug": "Zhi Yi Wang - Yu Fei Chen (13/12/2026)\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTONBWF WORLD TOUR - FEMMESWORLD TOUR FINALS - PLAY OFFS - FINALE\nNouvelle fenêtre\n13.12.2026 07:10\nWang Z. Y.\nBWF\n: 3.\n2\n-\n0\nTERMINÉ\nChen Y. F.\nBWF\n: 4.\n2\n-\n0\nTERMINÉ\nMATCH\nCOTES\nTÀT\nTABLEAU\nRÉSUMÉ\nDÉROULEMENT DU MATCH\nSCORE\nWang Z. Y.\n2\n21\n21\nChen Y. F.\n0\n19\n7\nCOTES\nHOME/AWAY\n1\n2\n-\n-\n-\n-\n-\n-\n-\n-\n1.57\n2.25\n-\n-\nVoir plus\nOFFRES BONUS\nFANDUEL - Bet $5 ONCE, Get $20 in Bonus Bets every day for 10 days\n21+ (18+ DC, WY), select states. Join FanDuel Sportsbook, verify & deposit $5+. Place one $5+ real-money online wager on an eligible wager. T&Cs apply.\nBET365 - Bet $10 Get $200 in Bonus Bets Win or Lose\nMinimum $10 deposit required. Minimum odds -500 of greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.\nBETMGM - Get Up to $1,000 Back in Bonus Bets Over Your First 10 Days\nGAMBLING PROBLEM? CALL 1-800-GAMBLER 21+ TO WAGER. PLEASE GAMBLE RESPONSIBLY. VISIT BETMGM.COM FOR TERMS & CONDITIONS, US PROMOTIONAL OFFERS NOT AVAILABLE IN NV, NY OR ON.\nDRAFTKINGS - Bet $5, Get $150 in Bonus Bets\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR).\nFANATICS - Get Up To $1000 Matched in FanCash!\n21+ GAMBLING PROBLEM? CALL 1-800-GAMBLER. New customers only. T&C Apply\nBETR - Sign up fo",
         "screenshot": "data/odds_shadow/visual_evidence/flashscore_match_odds.png",
-        "body_characters": 6599,
+        "body_characters": 6585,
         "resolved_to_requested_odds_tab": true,
         "match_finished": false,
         "appears_doubles": false,
@@ -218,7 +218,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "fbb4cac42ca9213b0e99599221b351e807e1f99eb6887f2eb5ce0f0401f25e70",
+      "body_sha256": "defd121999c4a8155f1bd9d75b9c9ecb4f0a7252aee2d619382b3bea8328042a",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
