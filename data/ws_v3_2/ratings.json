@@ -14,20 +14,20 @@
   {
     "player_id": "61854",
     "name": "WANG Zhi Yi",
-    "elo": 2432.7355909546586,
-    "matches": 342
-  },
-  {
-    "player_id": "78778",
-    "name": "CHEN Yu Fei",
-    "elo": 2362.901349390114,
-    "matches": 416
+    "elo": 2458.388860939499,
+    "matches": 343
   },
   {
     "player_id": "18228",
     "name": "Carolina MARIN",
     "elo": 2350.104100451073,
     "matches": 246
+  },
+  {
+    "player_id": "78778",
+    "name": "CHEN Yu Fei",
+    "elo": 2337.2480794052735,
+    "matches": 417
   },
   {
     "player_id": "87434",
@@ -276,6 +276,12 @@
     "matches": 218
   },
   {
+    "player_id": "97446",
+    "name": "Yataweemin KETKLIENG",
+    "elo": 1779.083146551021,
+    "matches": 30
+  },
+  {
     "player_id": "58271",
     "name": "Busanan ONGBAMRUNGPHAN",
     "elo": 1774.8456874016988,
@@ -298,12 +304,6 @@
     "name": "CHEN Lu",
     "elo": 1762.4372010960344,
     "matches": 13
-  },
-  {
-    "player_id": "97446",
-    "name": "Yataweemin KETKLIENG",
-    "elo": 1757.0481750457059,
-    "matches": 29
   },
   {
     "player_id": "76632",
@@ -558,12 +558,6 @@
     "matches": 128
   },
   {
-    "player_id": "85668",
-    "name": "WANG Pei Yu",
-    "elo": 1645.138163403935,
-    "matches": 35
-  },
-  {
     "player_id": "90287",
     "name": "Devika SIHAG",
     "elo": 1644.6781475392497,
@@ -604,6 +598,12 @@
     "name": "Rachel CHAN",
     "elo": 1628.8590510471709,
     "matches": 56
+  },
+  {
+    "player_id": "85668",
+    "name": "WANG Pei Yu",
+    "elo": 1623.10319189862,
+    "matches": 36
   },
   {
     "player_id": "96036",
