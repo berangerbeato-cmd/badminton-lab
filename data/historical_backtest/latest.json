@@ -40,31 +40,31 @@
     "2026": [
       {
         "band": "50-60%",
-        "favorite_wins": 376,
-        "mean_predicted_probability": 0.546265,
-        "n": 665,
-        "observed_win_rate": 0.565414
+        "favorite_wins": 392,
+        "mean_predicted_probability": 0.546433,
+        "n": 700,
+        "observed_win_rate": 0.56
       },
       {
         "band": "60-70%",
-        "favorite_wins": 353,
-        "mean_predicted_probability": 0.648001,
-        "n": 539,
-        "observed_win_rate": 0.654917
+        "favorite_wins": 365,
+        "mean_predicted_probability": 0.647707,
+        "n": 557,
+        "observed_win_rate": 0.655296
       },
       {
         "band": "70-80%",
-        "favorite_wins": 277,
-        "mean_predicted_probability": 0.746881,
-        "n": 366,
-        "observed_win_rate": 0.756831
+        "favorite_wins": 282,
+        "mean_predicted_probability": 0.746953,
+        "n": 376,
+        "observed_win_rate": 0.75
       },
       {
         "band": "80-90%",
-        "favorite_wins": 196,
-        "mean_predicted_probability": 0.847197,
-        "n": 253,
-        "observed_win_rate": 0.774704
+        "favorite_wins": 200,
+        "mean_predicted_probability": 0.84706,
+        "n": 257,
+        "observed_win_rate": 0.77821
       },
       {
         "band": "90-100%",
@@ -77,17 +77,17 @@
   },
   "elo_k": 48,
   "elo_k_fitted_on": 2024,
-  "generated_at_utc": "2026-12-07T20:57:49+00:00",
+  "generated_at_utc": "2026-12-15T03:58:42+00:00",
   "historical_bookmaker_odds_present": false,
   "historical_market_roi_eur": null,
   "historical_pre_match_quote_verified": false,
   "historical_source_quality": {
     "archives_read": 421,
-    "clean_MS_matches": 14107,
+    "clean_MS_matches": 14174,
     "missing_player_ids": 5,
-    "no_full_score": 294,
-    "no_winner": 38,
-    "not_MS": 54062,
+    "no_full_score": 297,
+    "no_winner": 12,
+    "not_MS": 54201,
     "score_not_completed": 228
   },
   "holdout_replay_verification": {
@@ -121,35 +121,35 @@
       "upsets": 662
     },
     "2026": {
-      "accuracy": 0.675298,
-      "brier": 0.208572,
+      "accuracy": 0.671171,
+      "brier": 0.209552,
       "cold_start": 163,
       "confidence_interval_95": [
-        0.6541,
-        0.6958
+        0.6503,
+        0.6914
       ],
-      "favorite_wins": 1304,
-      "log_loss": 0.604254,
-      "n": 1931,
-      "upsets": 627
+      "favorite_wins": 1341,
+      "log_loss": 0.606342,
+      "n": 1998,
+      "upsets": 657
     },
     "combined_exploratory": {
-      "accuracy": 0.670079,
-      "brier": 0.208425,
+      "accuracy": 0.668093,
+      "brier": 0.20892,
       "cold_start": 317,
       "confidence_interval_95": [
-        0.6552,
-        0.6846
+        0.6533,
+        0.6826
       ],
-      "favorite_wins": 2618,
-      "log_loss": 0.603273,
-      "n": 3907,
-      "upsets": 1289
+      "favorite_wins": 2655,
+      "log_loss": 0.60434,
+      "n": 3974,
+      "upsets": 1319
     }
   },
   "model_report_source_sha256": {
-    "baseline_report_sha256": "ebdc87714cc6186353eb5f0eacfce37099542fb8f942949835f3ce13f01cf62f",
-    "calibration_report_sha256": "daba63f6b1d9e09dccf63b1100377c9a380e85e3b11a6de6cec775682b970b92"
+    "baseline_report_sha256": "f9b4ddcccedc7183c9adb44438aa893a28feb58fe0c98520f05b65c974f2795b",
+    "calibration_report_sha256": "566d81e03a26eda1870e411789ddd96a3841ffbc93dc3f1f2ad02754db42e6c7"
   },
   "monthly_metrics": {
     "2025-01": {
@@ -452,17 +452,17 @@
       "upsets": 77
     },
     "2026-12": {
-      "accuracy": 0.560606,
-      "brier": 0.213096,
+      "accuracy": 0.556391,
+      "brier": 0.225541,
       "cold_start": 10,
       "confidence_interval_95": [
-        0.4408,
-        0.6737
+        0.4716,
+        0.6381
       ],
-      "favorite_wins": 37,
-      "log_loss": 0.613436,
-      "n": 66,
-      "upsets": 29
+      "favorite_wins": 74,
+      "log_loss": 0.640182,
+      "n": 133,
+      "upsets": 59
     }
   },
   "platt_calibration_fitted_on": 2024,
