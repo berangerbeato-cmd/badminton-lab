@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-15T01:31:23+00:00",
+  "observed_at_utc": "2026-12-15T01:33:43+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -90,8 +90,8 @@
       "resolved_url": "https://www.pmu.fr/sport/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": null,
-      "body_sha256": "717b857c193ffb8b5d691f44a30da834c524f5459d94c20d62d60f83524f2d2b",
+      "cache_age_seconds": "25",
+      "body_sha256": "0806853595254792878e0498c084843fd15fd3cabf468fe04085020f854bfb3a",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "f13e13e72eccf29b991658e1090db91b63bca5d395b6d55e8a9528a21561fb9a",
+      "body_sha256": "7a417ed95003dda9740a2931717ccda963451dd7d1154a1630f77e95c4e0bdb2",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "0",
-      "body_sha256": "a10a9ef81c692c07511a519052466aa9f12e2d14ae0d7675178949f8b7d8f09e",
+      "cache_age_seconds": "140",
+      "body_sha256": "6deeb1308e948f63eeff430a16517ff1715ff3da405c5ad0af1d878fad4041ff",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
@@ -159,15 +159,15 @@
       }
     },
     "oddsportal_badminton": {
-      "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
+      "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quotes": 0,
-      "robots_status": "ALLOWED_BY_ROBOTS",
-      "http_status": 200,
-      "resolved_url": "https://www.oddsportal.com/badminton/",
+      "robots_status": "ROBOTS_HTTP_429",
+      "http_status": null,
+      "resolved_url": null,
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "0",
-      "body_sha256": "4e40211c88391c41ef013a66d39dd2e89a6f85d3cbcbffde0edd14997ef3c100",
+      "cache_age_seconds": null,
+      "body_sha256": null,
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
