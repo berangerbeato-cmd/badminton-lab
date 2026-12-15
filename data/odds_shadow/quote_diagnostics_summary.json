@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T21:28:16+00:00",
+  "generated_at_utc": "2026-12-15T01:32:11+00:00",
   "policy": "SHADOW_ONLY_NO_BET",
   "total_rows": 17,
   "decisions": {
@@ -39,7 +39,7 @@
     "flashscore_badminton": {
       "rows": 1,
       "observed": 0,
-      "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED"
+      "status": "PUBLIC_PAGE_REACHABLE_NO_MATCH_CANDIDATE"
     },
     "netbet_fr": {
       "rows": 1,
