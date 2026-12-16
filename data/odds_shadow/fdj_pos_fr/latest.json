@@ -1,11 +1,11 @@
 {
-  "body_sha256": "310b73185d5860e44d582fdafa70d4fe1e88d975e89b8d3a2ce51ceb1b50f58f",
+  "body_sha256": "5fdfc40300994c03f039542a47bcf1c1ee61912e7ddbd7270268c458473db192",
   "bookmaker_price_updated_at": null,
   "cache_age_seconds": null,
-  "finished_at_utc": "2026-12-15T02:33:37+00:00",
+  "finished_at_utc": "2026-12-16T00:59:48+00:00",
   "http_status": 200,
   "notes": "Timestamp of reading is NOT bookmaker's price update timestamp.",
-  "observed_at_utc": "2026-12-15T02:33:32+00:00",
+  "observed_at_utc": "2026-12-16T00:59:42+00:00",
   "operator": "Parions Sport Point de Vente (FDJ)",
   "operator_kind": "RETAIL_NOT_ONLINE",
   "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
@@ -18,10 +18,10 @@
   "retail_price_notice": "Point-of-sale only. Odds can change before purchase; receipt is authoritative.",
   "robots_status": "ALLOWED_BY_ROBOTS",
   "screenshot_error": null,
-  "server_date": "Tue, 15 Dec 2026 02:33:33 GMT",
+  "server_date": "Wed, 16 Dec 2026 00:59:44 GMT",
   "source_key": "fdj_pos_fr",
   "source_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
   "status": "NO_CONFIDENT_PREMATCH_QUOTES",
-  "text_excerpt_for_debug": "PARCE QU'UN PARIEUR DOIT SAVOIR QUAND QUITTER LE JEU.\nNOS CONSEILS SUR JOUEURS-INFO-SERVICE.FR (09-74-75-13-13, APPEL NON SURTAXÉ)\n\nPARIS OUVERTS\nCOTES BOOSTÉES\nLOTO SPORTS\nRÉSULTATS\nBesoin d'aide ?\nPromos & Actus\nAide et contact\nParier en point de vente\nPaiement des gains\nPromotions et actus\nComprendre les paris\nRègles générales des paris\nJeu responsable\nTélécharger les listes\nFDJ\nRéducteur de grilles\nEn savoir +\nInstagram\nYouTube\nTikTok\nFacebook\nToute l’offre\nTop des paris\nFootball\nToutes les compétitions\nCpe intercont.\nEFL Cup\nCopa del Rey\nCoupe d'Italie\nEuropa Conf.\nCoupe de France\nL1 McDonald's\nPremier League\n+\nAfficher plus\nBasketball\nToutes les compétitions\nNBA\nEuroleague (H)\nNBL\nD2 France (H)\nEurocup (H)\nChampionsLeague\nBNXT League\nHandball\nToutes les compétitions\nEuro (F)\nVolley-ball\nHockey s/g\nFoot américain\nBoxe\nMMA\nSnooker\nParions Sport Point de Vente > Paris ouverts > Badminton\nBadminton\n\nTous les paris du jour\n\nListe des matchs et paris du jour et des jours à venir.\n\nLiens utiles :\nLoto Foot\nRésultats Loto Foot\nParions Sport résultat\nListe Parions Sport\nParions Sport match du jour\nMon Panier\nMes QR codes\nMes sélections\nVotre panier est vide\n\nSélectionner au moins un pronostic pour pouvoir parier\n\nCotes\nboostées\n\nSélectionner au moins une cote boostée\n\nLes cotes et les gains potentiels sont susceptibles d'évoluer jusqu'à votre paiement en point de vente. Seules les cotes et les gains potentiels figurant sur votre reçu de jeu font foi.\nConservez votre reçu de jeu émis par votre détaillant, car seul ce dernier vous permettra de récupérer vos gains.\n\nLes gains pot",
+  "text_excerpt_for_debug": "PARCE QU'UN PARIEUR DOIT SAVOIR QUAND QUITTER LE JEU.\nNOS CONSEILS SUR JOUEURS-INFO-SERVICE.FR (09-74-75-13-13, APPEL NON SURTAXÉ)\n\nPARIS OUVERTS\nCOTES BOOSTÉES\nLOTO SPORTS\nRÉSULTATS\nBesoin d'aide ?\nPromos & Actus\nAide et contact\nParier en point de vente\nPaiement des gains\nPromotions et actus\nComprendre les paris\nRègles générales des paris\nJeu responsable\nTélécharger les listes\nFDJ\nRéducteur de grilles\nEn savoir +\nInstagram\nYouTube\nTikTok\nFacebook\nToute l’offre\nTop des paris\nFootball\nToutes les compétitions\nMultiButs\nCpe intercont.\nEFL Cup\nCopa del Rey\nCoupe d'Italie\nEuropa Conf.\nCoupe de France\nCpe Portugal\n+\nAfficher plus\nBasketball\nToutes les compétitions\nNBA\nEuroleague (H)\nNBL\nD1 France (H)\nEurocup (H)\nChampionsLeague\nEurope Cup\nBBL\n+\nAfficher plus\nRugby\nToutes les compétitions\nTOP 14\nPRO D2\nHandball\nVolley-ball\nHockey s/g\nFoot américain\nBoxe\nMMA\nParions Sport Point de Vente > Paris ouverts > Badminton\nBadminton\n\nTous les paris du jour\n\nListe des matchs et paris du jour et des jours à venir.\n\nLiens utiles :\nLoto Foot\nRésultats Loto Foot\nParions Sport résultat\nListe Parions Sport\nParions Sport match du jour\nMon Panier\nMes QR codes\nMes sélections\nVotre panier est vide\n\nSélectionner au moins un pronostic pour pouvoir parier\n\nCotes\nboostées\n\nSélectionner au moins une cote boostée\n\nLes cotes et les gains potentiels sont susceptibles d'évoluer jusqu'à votre paiement en point de vente. Seules les cotes et les gains potentiels figurant sur votre reçu de jeu font foi.\nConservez votre reçu de jeu émis par votre détaillant, car seul ce dernier vous permettra de récupérer vos gains",
   "validation": "SHADOW_ONLY_NO_BET_NO_SHEETS_WRITE"
 }
