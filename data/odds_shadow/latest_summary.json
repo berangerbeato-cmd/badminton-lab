@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-16T17:12:07+00:00",
+  "observed_at_utc": "2026-12-16T17:32:03+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "33880d63dcaf9372ecb3dd062597ef66b40ef7cc1f3d9c4e4be6816e3bfa3ce7",
+      "body_sha256": "4b2e85507e60fac50acc2b9cb07ea9943a2af64559099628df8ffc9ebcfbf10e",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -90,8 +90,8 @@
       "resolved_url": "https://www.pmu.fr/sport/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "44",
-      "body_sha256": "efb9e44c882104ebc439f60cb2f6a04b3d638e51bb0d82d7a12a1c9e9b2b82bc",
+      "cache_age_seconds": null,
+      "body_sha256": "b82985b8f599fd96ab7e7b6b047936bbbd2c7b1b006f4f5e5b3a34ef87e03a80",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "157820e674146c674e1ccd138e0364b81d4431fd2dfdef766e6a85642037f971",
+      "body_sha256": "a236d96fc40d1893856026e97035c431c7403369922aac0e581a670428e84048",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "119",
-      "body_sha256": "8a0bd6754a94813ceda101c7ab391021c91df33eba0a68753469169bfd9da8b5",
+      "cache_age_seconds": "15",
+      "body_sha256": "e23f8d6fbad362d51aff3fbba19d4c96a6908d88456bf7cbbc330cdfe87eeaaa",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
@@ -159,15 +159,15 @@
       }
     },
     "oddsportal_badminton": {
-      "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
+      "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quotes": 0,
-      "robots_status": "ROBOTS_HTTP_429",
-      "http_status": null,
-      "resolved_url": null,
+      "robots_status": "ALLOWED_BY_ROBOTS",
+      "http_status": 200,
+      "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": null,
-      "body_sha256": null,
+      "cache_age_seconds": "0",
+      "body_sha256": "159fe88286d1a6b93953c1a8d233365a35283ad05786fc58c716cac9404a5a60",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
