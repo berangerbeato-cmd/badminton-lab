@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-16T00:59:35+00:00",
+  "observed_at_utc": "2026-12-16T02:16:56+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -39,7 +39,7 @@
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "5fdfc40300994c03f039542a47bcf1c1ee61912e7ddbd7270268c458473db192",
+      "body_sha256": "e9ccdfda682aab10fa2faaf0ce0d645253de9fed5de7fb086b4debb0727154a8",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "1c89e88e6b53f80f50a48cf9dc8588033025f2e3e7e1d09b71bf9712afc206a2",
+      "body_sha256": "26622f45819319303bd76edd8c6d06723b4240e23c6ace1368de447864636033",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "4251d627b5840c2cb3f90a2c593886df85214e9e8f7d988229ee693c48858376",
+      "body_sha256": "771d566c1a47fe0832ebb24d7f87c077410b591841d6da7bc385202ed3c2fc7a",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "407c1669d87b3cc3a8a7ee38f08795d34439dc4478c7f148135e37fc84b4e190",
+      "body_sha256": "f7167d31efb14ef542be75b57e1220651723dc395bb3ff803b1fbfeec930cbca",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "356",
-      "body_sha256": "f8a33b95757e485fccf964f754e9f3e2188d2cc53290c69be4f523ac240c60b9",
+      "cache_age_seconds": "57",
+      "body_sha256": "0ceaf09633429cd62fdabe869fdee1d6118f138ba193a91d454795f75cb7c8d9",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
@@ -167,7 +167,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "b177aa9c54f59fd66cc17de23b418c400fe5719be9de4e2cd418346175670fbb",
+      "body_sha256": "f9972e135137a0b4d3e09fbc5f437551d00c473fd183dec9bda40927f0009e96",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
