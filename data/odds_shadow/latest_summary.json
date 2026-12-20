@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-20T12:07:16+00:00",
+  "observed_at_utc": "2026-12-20T12:09:38+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -38,7 +38,7 @@
       "resolved_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
-      "cache_age_seconds": null,
+      "cache_age_seconds": "143",
       "body_sha256": "0474dd9b6dd91ebb87db42c5767954a21189a376781ffece3f58f4d2f9194d40",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "abaa376572c01add523378270a901e33a84c95033123744a0a044d2c84f613c4",
+      "body_sha256": "b442522876b21b722db05dbc1e34a7121094debf300e02cb2422522eae608476",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "0d6d97abcad67d7fd90e956ebda989075845927ff403d1b32a00230224d9e601",
+      "body_sha256": "abd37d5122c9b61a11f69c540c408a1aca38b7ffc3240897ac492bb5da62914d",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "0",
-      "body_sha256": "0d8a619068dad4535f03f17df5ca8bbd7909533934506d22ff464fcca6e556d2",
+      "cache_age_seconds": "138",
+      "body_sha256": "6e9dce84b018f1861e439880d324a4be8dc102d2a06efb41eeb898c0265e8fdc",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
@@ -167,7 +167,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "57a18c51c179d7420d15eff9eb95515f8c28f6c578715842dc1c02e88607de65",
+      "body_sha256": "6de6fe666825252ea800382e1d731cce8b81e043a05f7029c29367bd65fcc350",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }

@@ -2,7 +2,7 @@
   "body_sha256": "eb71c1ea898621242a47eb2a37e785029ff34a4b49f500a2a98c893f791f411a",
   "bookmaker_price_updated_at": null,
   "cache_age_seconds": null,
-  "finished_at_utc": "2026-12-20T12:07:38+00:00",
+  "finished_at_utc": "2026-12-20T12:09:59+00:00",
   "http_status": 200,
   "netbet_public_audit": {
     "badminton_term_visible": true,
@@ -15,7 +15,7 @@
     "quotes_extracted": 0
   },
   "notes": "Timestamp of reading is NOT bookmaker's price update timestamp.",
-  "observed_at_utc": "2026-12-20T12:07:31+00:00",
+  "observed_at_utc": "2026-12-20T12:09:52+00:00",
   "operator": "NetBet.fr",
   "operator_kind": "ONLINE",
   "public_badminton_event_links": [],
@@ -24,7 +24,7 @@
   "resolved_url": "https://www.netbet.fr/badminton",
   "robots_status": "ALLOWED_BY_ROBOTS",
   "screenshot_error": null,
-  "server_date": "Sun, 20 Dec 2026 12:07:33 GMT",
+  "server_date": "Sun, 20 Dec 2026 12:09:53 GMT",
   "source_key": "netbet_fr",
   "source_url": "https://www.netbet.fr/badminton",
   "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
