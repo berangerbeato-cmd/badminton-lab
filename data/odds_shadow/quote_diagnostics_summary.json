@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T11:59:11+00:00",
+  "generated_at_utc": "2026-12-20T12:08:04+00:00",
   "policy": "SHADOW_ONLY_NO_BET",
   "total_rows": 17,
   "decisions": {
@@ -64,7 +64,7 @@
     "oddsportal_badminton": {
       "rows": 1,
       "observed": 0,
-      "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE"
+      "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED"
     },
     "pmu_fr": {
       "rows": 1,
