@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-21T15:08:37+00:00",
+  "observed_at_utc": "2026-12-21T16:03:40+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "352370e04b4d51b810ae0c25b910ec464f30e7b4aa1dcfbd6cbbddd60cc5b475",
+      "body_sha256": "8aaea9cb467e371fe9fab346093e44bb24650b06323274228ce8aa823de7c529",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "5ae4c8c764f8b83190a72ad99880587eaae9d2a96656d00017523b4e913096e6",
+      "body_sha256": "08de4418824a2c053d0fe7b9f639158d409a1aa299c716fb060a591bca13a79a",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "7632c0622a0cb3102a77ee61999499c6a9c631a4c2e386653402542c27de0afc",
+      "body_sha256": "9b04d6c285d1fd9438d083fbaef9b9e7a67d96ccee04bf660d07544c057aa335",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,13 +142,13 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "181",
-      "body_sha256": "17c6b68273674b82804ba33f2afd7b27043901ab58260d1769a360dcd04f09c2",
+      "cache_age_seconds": "0",
+      "body_sha256": "064f52a033bfffe4adfb3b63a038ac9d8cbcfdd0753dd9ba0b709fe05e39f7c2",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n21/12 LU\nAucun match aujourd'hui.\nAucun match n'a été joué les 7 derniers jours.\nIl n'y a aucun match prévu pour les 7 prochains jours.\nMais vous pouvez suivre nos autres sports en direct. Les sections les plus visitées sur Flashscore.fr sont FOOTBALL et TENNIS. Nous offrons les résultats en direct, résultats finaux, classements et détails de match pour 38 sports.\nFlashscore Actualités\nWinners & Losers : Manchester United dernier à Noël, la Lazio toujours invaincue\nLes Bleues du handball l'ont encore prouvé : le mental est l'arme absolue en sport\nLazio - Inter, déjà la passation de pouvoir en finale de Supercoupe d'Italie\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Monde, "
+        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n21/12 LU\nAucun match aujourd'hui.\nAucun match n'a été joué les 7 derniers jours.\nIl n'y a aucun match prévu pour les 7 prochains jours.\nMais vous pouvez suivre nos autres sports en direct. Les sections les plus visitées sur Flashscore.fr sont FOOTBALL et TENNIS. Nous offrons les résultats en direct, résultats finaux, classements et détails de match pour 38 sports.\nFlashscore Actualités\nCes chiffres laissent espérer un redressement de Manchester United sous Pochettino\nRoberto Martinez nommé sélectionneur des États-Unis pour succéder à Pochettino\nLes Bleues du handball l'ont encore prouvé : le mental est l'arme absolue en sport\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Mon"
       },
       "flashscore_match_audit": {
         "url": null,
@@ -166,8 +166,8 @@
       "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "20",
-      "body_sha256": "11b87382af5c99b63c2e3309df56a9bb853b1b2c75f35d6b45454f081ca2031f",
+      "cache_age_seconds": "0",
+      "body_sha256": "f5acdb0fce08dee87f95744bf2893ae59ed6d4f9ac4ffd9f2aa39b7649a6829c",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
