@@ -77,7 +77,7 @@
   },
   "elo_k": 48,
   "elo_k_fitted_on": 2024,
-  "generated_at_utc": "2026-12-15T03:58:42+00:00",
+  "generated_at_utc": "2026-12-21T17:06:58+00:00",
   "historical_bookmaker_odds_present": false,
   "historical_market_roi_eur": null,
   "historical_pre_match_quote_verified": false,
@@ -149,7 +149,7 @@
   },
   "model_report_source_sha256": {
     "baseline_report_sha256": "f9b4ddcccedc7183c9adb44438aa893a28feb58fe0c98520f05b65c974f2795b",
-    "calibration_report_sha256": "566d81e03a26eda1870e411789ddd96a3841ffbc93dc3f1f2ad02754db42e6c7"
+    "calibration_report_sha256": "040aafa09a32b5ec480937cee34bc1abc3166801c0eb0694fceb44668304e8cc"
   },
   "monthly_metrics": {
     "2025-01": {
