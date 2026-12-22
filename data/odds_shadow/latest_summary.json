@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-22T13:58:16+00:00",
+  "observed_at_utc": "2026-12-22T14:32:02+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "e2a5aadba94265722d63c2a54e23f7169e2089ae25272916bd628f9fb5f5b879",
+      "body_sha256": "34618fd6ce264115dc4cf745f54759ef372e8877166a8805b4dc231f63b67c23",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "60aa7ffe9ceb8f6ba2d200affe85d7bbc6943d547ebf1e94694ecb0ebcdbf293",
+      "body_sha256": "b3f3ff31f20e175765af9eb0e9619972bc81d3d8611aef8e477fb931115bd9b6",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "7b24f5d85c065d5728161887bed1c80478ce530bf221d7eb1e443440d81ce2d0",
+      "body_sha256": "f896e7772e97565e06153ecf226ca893a57c9409cc1dde829a146b1577560b90",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "118",
-      "body_sha256": "2b32b841df6ddb326f41b5cb621d3aaa36acb50073b8453fb0efbc5b0389628a",
+      "cache_age_seconds": "72",
+      "body_sha256": "1b9ae6bdc99d8e5720d5e2b0388272542355e2dc47b1519d8161d673560b9289",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
@@ -166,7 +166,7 @@
       "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "118",
+      "cache_age_seconds": "0",
       "body_sha256": "b5a1b41fb05940695e2cb8751b21fb71b9fc1c54b70e09beaf035d2440e06e64",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
