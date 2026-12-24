@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-24T13:49:17+00:00",
+  "observed_at_utc": "2026-12-24T14:17:29+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "ade34238fea95f2836b455019ceb0ce83c185a6a58c3d8c9eccef8c921aee474",
+      "body_sha256": "9e8109134e10225255ed2854425c446e096a177b161a092d696c73e60497c53a",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "b98e6e576f459938050b5bbfeadddf99c1a59a7737cea5ddffb4a53ff2a56f84",
+      "body_sha256": "8af537abf4735adbc64235cb48e4a5b486f0d6f739b1f2cecbf887707b539697",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "6051480ba115dc6788831ee87efaad8cb563e631dc47ddf043702e3a3e1aa45f",
+      "body_sha256": "458435b27a73419f6fba45090ea031ca78cc8104d46328bc47f5d39dd0d6d7f5",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "127",
-      "body_sha256": "231bc7b600f5d4a2486adf79ffd82591c248cca79dfe2750356ac30a2e64268b",
+      "cache_age_seconds": "0",
+      "body_sha256": "5c95e59e8151f2e77da32c7857f58867bce5d28d9156ee5fe4c8590ac5053ea1",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
@@ -166,8 +166,8 @@
       "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "127",
-      "body_sha256": "4c7127a021a485171b58a713ae8535c57c3a851265845714e04e863d47a76ee7",
+      "cache_age_seconds": "0",
+      "body_sha256": "9e4862294dd6d677c135058f17375cd7bfe951795e6a02406edbf5132726c832",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
