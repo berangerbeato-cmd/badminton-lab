@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-24T12:14:59+00:00",
+  "observed_at_utc": "2026-12-24T13:47:12+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "a54620a457d6c91fbceb8a6f5ecfe16f483edc7cbc966aa386f6d4cea2b971b2",
+      "body_sha256": "b376fbfe4de0bb1fb3835a1971a60295cda6611f645ad571bc8ad104bc391f95",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "8ecd8ec6def875ef19cdc75eccca32aab0a6f0d99946ffe504c8059c1a172f60",
+      "body_sha256": "b98e6e576f459938050b5bbfeadddf99c1a59a7737cea5ddffb4a53ff2a56f84",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "74aa895a5c07e4629e46830e07444d8a6356bf804bdba0c0bcd8693820238ccc",
+      "body_sha256": "edddedc91af57900164ce387c81735e403132670a5e1cdd53d00c554604a98d8",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -143,12 +143,12 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "161f376d7c226b3c18e1b6222aa99ec05a4b7de3e9043ecf3e7ec28dab42c760",
+      "body_sha256": "08ba8251481a62d21ce1f0955f358cbd41771988b8dae8f78c75b7d1b6832a0d",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n24/12 JE\nAucun match aujourd'hui.\nAucun match n'a été joué les 7 derniers jours.\nIl n'y a aucun match prévu pour les 7 prochains jours.\nMais vous pouvez suivre nos autres sports en direct. Les sections les plus visitées sur Flashscore.fr sont FOOTBALL et TENNIS. Nous offrons les résultats en direct, résultats finaux, classements et détails de match pour 38 sports.\nFlashscore Actualités\nL'OM, Rennes, le PFC et Lens contestent l'accord des droits TV\nLes 10 moments à retenir de la Ligue des champions en 2026\nLes 5 Françaises qui ont crevé l'écran en 2026\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Monde, des championnats continentaux individuels et par équipe (ex. les Champio"
+        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n24/12 JE\nAucun match aujourd'hui.\nAucun match n'a été joué les 7 derniers jours.\nIl n'y a aucun match prévu pour les 7 prochains jours.\nMais vous pouvez suivre nos autres sports en direct. Les sections les plus visitées sur Flashscore.fr sont FOOTBALL et TENNIS. Nous offrons les résultats en direct, résultats finaux, classements et détails de match pour 38 sports.\nFlashscore Actualités\nRicharlison annoncé chez Trabzonspor\nL'OM, Rennes, le PFC et Lens contestent l'accord des droits TV\nLes 5 Françaises qui ont crevé l'écran en 2026\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Monde, des championnats continentaux individuels et par équipe (ex. les Championnats d'Asie de badmin"
       },
       "flashscore_match_audit": {
         "url": null,
@@ -167,7 +167,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "4b4264e33ea6ddeac8df26a06359caf092dddabc395334f1c870bb66403e9353",
+      "body_sha256": "d2fcd6603fffcfadb7e0c388d0a79e99d6f5de2892ccc8f4434d2d1a52149cc6",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
