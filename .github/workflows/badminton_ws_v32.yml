@@ -24,6 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && 'main' || github.sha }}
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
@@ -47,18 +48,9 @@ jobs:
         with:
           name: ws-v32-${{ github.run_id }}
           path: data/ws_v3_2
-      - name: Prepare isolated generated publication
+      - name: Publish WS with one fresh calculation on concurrent updates
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        run: python publish_generated.py prepare --bundle "${{ runner.temp }}/ws-bundle" --paths data/ws_v3_2 --guard data/bwf
-      - name: Publish WS outputs only
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        run: python publish_generated.py publish --bundle "${{ runner.temp }}/ws-bundle"
-      - name: Enforce freshness after preserving diagnostics
-        run: |
-          python - <<'PY'
-          import json
-          from datetime import date
-          r=json.load(open('data/ws_v3_2/latest.json'))
-          age=(date.fromisoformat(r['asof_utc'][:10])-date.fromisoformat(r['quality']['latest_match'])).days
-          if age > 7: raise SystemExit('WS source stale: NO BET')
-          PY
+        run: python ws_daily_check.py --publish
+      - name: Check WS freshness on review branches
+        if: github.ref != 'refs/heads/main' || github.event_name == 'pull_request'
+        run: python ws_daily_check.py
