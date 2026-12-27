@@ -7,10 +7,10 @@
   "index_badminton_link_examples": [
     "https://www.netbet.fr/badminton"
   ],
-  "index_body_sha256": "fb0fb1e3d83ecf2cc094afdea1c7fc6dfc792de41cb481b2c0747a61fa2bbc88",
+  "index_body_sha256": "3c7263e792e5406d0d42a4d3d05fa55677acce67fc805b66c1c2f8af18ccb5ca",
   "index_eligible_quotes": 0,
   "index_http_status": 200,
-  "index_link_count": 70,
+  "index_link_count": 68,
   "index_link_path_counts": {
     "": 9,
     "basketball": 6,
@@ -22,7 +22,7 @@
     "paris-en-direct": 5,
     "promotions": 2,
     "rugby": 2,
-    "super-cotes": 2,
+    "tennis": 2,
     "zendesk": 2
   },
   "index_market_audit": {
@@ -35,7 +35,7 @@
   "index_screenshot": "data/odds_shadow/visual_evidence/netbet_index.png",
   "index_url": "https://www.netbet.fr/badminton",
   "model_snapshot": null,
-  "observed_at_utc": "2026-12-26T13:40:06+00:00",
+  "observed_at_utc": "2026-12-27T11:42:11+00:00",
   "operator": "NetBet.fr",
   "page_audit_limit": 8,
   "page_audits": [],
