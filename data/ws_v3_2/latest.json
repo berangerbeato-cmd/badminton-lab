@@ -1,9 +1,9 @@
 {
-  "asof_utc": "2026-12-26T20:35:57.668913+00:00",
+  "asof_utc": "2026-12-27T11:40:06.768382+00:00",
   "discipline": "WS",
   "model_id": "75bec879527c6fd8",
   "quality": {
-    "asof_exclusive": "2026-12-26",
+    "asof_exclusive": "2026-12-27",
     "archives": 421,
     "raw_ws": 11952,
     "valid_ws": 11507,
