@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-27T13:09:23+00:00",
+  "observed_at_utc": "2026-12-27T13:11:17+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "3c7263e792e5406d0d42a4d3d05fa55677acce67fc805b66c1c2f8af18ccb5ca",
+      "body_sha256": "2206bfa778ce810ec5ea819e2386f4cd77766d42eb3ffe70e60c7c1a26a85ab2",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "2ad625407df7f20ade30a41cb4e4699f5a0d85169659a8ad92b48e734a2c538d",
+      "body_sha256": "c714fd3a80ef5a6b731c2031d156dabbff9146c95adefb6f9ae5ef4bf2c72371",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,7 +142,7 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "0",
+      "cache_age_seconds": "115",
       "body_sha256": "a6d03a15017055d1e3d0ce6319011dd8378133e95cc959e937f15ed7abc93bc6",
       "flashscore_discovery": {
         "index_match_links": [],
@@ -166,8 +166,8 @@
       "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "0",
-      "body_sha256": "7174d0708d046274b36ce632baae39e7d78d25cb7f351e3c0b875eb13df4c228",
+      "cache_age_seconds": "116",
+      "body_sha256": "88b51dd5c6c991ffc9231387651af4b3b872d74ce3ed50425e5789bfe71d6ca1",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
