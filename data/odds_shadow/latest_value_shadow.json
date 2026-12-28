@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-27T13:10:11+00:00",
+  "generated_at_utc": "2026-12-28T16:31:28+00:00",
   "matched_fixtures_count": 0,
   "matches": [],
-  "model_snapshot": "data/model/snapshots/2026-12-27.csv",
+  "model_snapshot": "data/model/snapshots/2026-12-28.csv",
   "model_snapshot_sha256": "9653f690d35084cd8d5b070dd64175f8060e975c367f083935488b9a14b5fcee",
   "model_snapshot_status": "AVAILABLE",
   "notes": "Illustrative EV only. Source reading timestamp is NOT bookmaker quote update time. BWF start date at 00:00 is NOT a verified match start. Do not write Predictions, T0, Odds History or place wagers. Source status: REJECT_HTTP_STATUS_OR_REDIRECT",
   "operator": "Unibet.fr",
   "policy": "NO_BET_SHADOW_ONLY_NO_SHEETS_WRITE",
   "rejections": {},
-  "source_archive": "data/odds_shadow/unibet_fr/2026-12-27T130923Z.json",
-  "source_observed_at_utc": "2026-12-27T13:09:25+00:00",
+  "source_archive": "data/odds_shadow/unibet_fr/2026-12-28T163034Z.json",
+  "source_observed_at_utc": "2026-12-28T16:30:34+00:00",
   "source_quotes_count": 0,
-  "source_sha256": "2a295155aa1f30bae2a615cafdcb98983141594b94da796cc0a830f941fbf592",
+  "source_sha256": "70c7eaf2760750f7ba5b248076a28087adf6dc1fac1fc901e34481cb090b2efb",
   "status": "SOURCE_NOT_READY"
 }
