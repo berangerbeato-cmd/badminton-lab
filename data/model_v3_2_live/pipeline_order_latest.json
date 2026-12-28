@@ -1,10 +1,10 @@
 {
   "status": "ORDER_VALIDATED",
   "policy": "RESEARCH_ONLY_NO_BET",
-  "bwf_tournaments": 6,
-  "bwf_refreshed": 5,
-  "bwf_empty_not_yet_published": 1,
-  "latest_bwf_refresh_utc": "2026-12-27T13:52:47.533358+00:00",
-  "model_generated_at_utc": "2026-12-27T13:52:51.448272+00:00",
-  "comparison_generated_at_utc": "2026-12-27T13:54:25+00:00"
+  "bwf_tournaments": 4,
+  "bwf_refreshed": 2,
+  "bwf_empty_not_yet_published": 2,
+  "latest_bwf_refresh_utc": "2026-12-28T13:59:42.333858+00:00",
+  "model_generated_at_utc": "2026-12-28T13:59:46.680364+00:00",
+  "comparison_generated_at_utc": "2026-12-28T14:01:11+00:00"
 }
