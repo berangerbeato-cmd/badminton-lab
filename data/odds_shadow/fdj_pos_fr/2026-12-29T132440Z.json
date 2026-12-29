@@ -1,0 +1,13 @@
+{
+  "bookmaker_price_updated_at": null,
+  "notes": "Timestamp of reading is NOT bookmaker's price update timestamp.",
+  "observed_at_utc": "2026-12-29T13:25:01+00:00",
+  "operator": "Parions Sport Point de Vente (FDJ)",
+  "operator_kind": "RETAIL_NOT_ONLINE",
+  "quotes": [],
+  "robots_status": "ROBOTS_UNAVAILABLE_URLError",
+  "source_key": "fdj_pos_fr",
+  "source_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
+  "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
+  "validation": "SHADOW_ONLY_NO_BET_NO_SHEETS_WRITE"
+}

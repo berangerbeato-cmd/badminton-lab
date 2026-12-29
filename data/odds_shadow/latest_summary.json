@@ -1,19 +1,19 @@
 {
-  "observed_at_utc": "2026-12-28T17:18:01+00:00",
+  "observed_at_utc": "2026-12-29T13:24:40+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
   "sources": {
     "unibet_fr": {
-      "status": "REJECT_HTTP_STATUS_OR_REDIRECT",
+      "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quotes": 0,
-      "robots_status": "ALLOWED_BY_ROBOTS",
-      "http_status": 404,
-      "resolved_url": "https://www.unibet.fr/page-introuvable",
+      "robots_status": "ROBOTS_UNAVAILABLE_URLError",
+      "http_status": null,
+      "resolved_url": null,
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "902d5175322f5b9b91160c8de3c48eee2cc61f71f5781bba176968962cd7a526",
+      "body_sha256": null,
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -31,15 +31,15 @@
       "flashscore_match_audit": null
     },
     "fdj_pos_fr": {
-      "status": "NO_CONFIDENT_PREMATCH_QUOTES",
+      "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quotes": 0,
-      "robots_status": "ALLOWED_BY_ROBOTS",
-      "http_status": 200,
-      "resolved_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
-      "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
+      "robots_status": "ROBOTS_UNAVAILABLE_URLError",
+      "http_status": null,
+      "resolved_url": null,
+      "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "06e024a9b25ffb599217617eba188a209791d4c85538b7b504cdf094ec70081b",
+      "body_sha256": null,
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "8d4dcb874ebc354ab1b3c33d228e77a3ddecffbf84d35894cc2da9e5cc2a38cc",
+      "body_sha256": "39fc456f02bbcd5d88cd5071233fa89e8df763b0f7888aee957407db99c1359c",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "05503c1f0db0dd4a5e31a3032c476dd447ee06daf323597c32a4d0646cc73f8f",
+      "body_sha256": "b9979961c7d60205ccd135da0f05560bb1bb6ebcab4732ae4538dbd5e73bda15",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "7a8e66dd6ed7195492cf9e1df89b7f007ac21119f50bb3b9ab16a0531affb39a",
+      "body_sha256": "db138a8185d9998c9d8721795a5c7a0a15d08a7757cce61858fdd47101ed3a00",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,13 +142,13 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "171",
-      "body_sha256": "7d646407081199e3286402ad50113dad8a0bc46f431936ab2b07dc51d7610039",
+      "cache_age_seconds": "81",
+      "body_sha256": "3f1066616461948087629e4198ea711277cf48c4dc591c25858c5dfdce50c87d",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n28/12 LU\nAucun match aujourd'hui.\nAucun match n'a été joué les 7 derniers jours.\nIl n'y a aucun match prévu pour les 7 prochains jours.\nMais vous pouvez suivre nos autres sports en direct. Les sections les plus visitées sur Flashscore.fr sont FOOTBALL et TENNIS. Nous offrons les résultats en direct, résultats finaux, classements et détails de match pour 38 sports.\nFlashscore Actualités\nFlashscore Awards 2026 : Luis Enrique, élu Entraîneur de l'Année pour la seconde fois\n\"Kylian Mbappé remportera le Ballon d'Or\", clame Cristiano Ronaldo\nMbappé meilleur buteur aux LaLiga Awards, Hakimi et Vitinha sacrés aux Globe Soccer Awards\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Mond"
+        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n29/12 MA\nAucun match aujourd'hui.\nAucun match n'a été joué les 7 derniers jours.\nIl n'y a aucun match prévu pour les 7 prochains jours.\nMais vous pouvez suivre nos autres sports en direct. Les sections les plus visitées sur Flashscore.fr sont FOOTBALL et TENNIS. Nous offrons les résultats en direct, résultats finaux, classements et détails de match pour 38 sports.\nFlashscore Actualités\nLes 10 transferts les plus chers de 2026\nFlashscore Awards 2026 : Lamine Yamal, le meilleur jeune de l’année avec le Barça\nDe Sirius aux Hearts : les meilleures histoires sportives qui ont pu vous échapper en 2026\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Monde, des championnats continenta"
       },
       "flashscore_match_audit": {
         "url": null,
@@ -167,7 +167,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "4262c5013e9cc4ccaad517bade87950cb31d5e2bb3589264a9dd2e43e4b7eb30",
+      "body_sha256": "cf51c0fb9af07d3efd8653a49029fa216b091b0ade1c7e716933fa6f87479e0a",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
