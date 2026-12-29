@@ -21,11 +21,6 @@
       "action": "Record access limitation; do not bypass robots, authentication or geoblocks."
     },
     {
-      "source": "fdj_pos_fr",
-      "priority": 3,
-      "action": "Record access limitation; do not bypass robots, authentication or geoblocks."
-    },
-    {
       "source": "winamax_fr",
       "priority": 3,
       "action": "Record access limitation; do not bypass robots, authentication or geoblocks."
@@ -42,30 +37,30 @@
     }
   ],
   "blocker_counts": {
-    "ACCESS_NOT_PERMITTED_OR_UNAVAILABLE": 7,
-    "HTTP_OR_REDIRECT_REJECTED": 1,
-    "NO_CONFIDENT_QUOTES_EXTRACTED": 1,
+    "ACCESS_NOT_PERMITTED_OR_UNAVAILABLE": 5,
+    "HTTP_OR_REDIRECT_REJECTED": 2,
+    "NO_CONFIDENT_QUOTES_EXTRACTED": 2,
     "UNKNOWN_OR_UNCLASSIFIED": 2
   },
-  "generated_at_utc": "2026-12-29T13:26:03.919357+00:00",
+  "generated_at_utc": "2026-12-29T15:01:00.839966+00:00",
   "policy": "RESEARCH_ONLY_NO_BET",
   "status": "NO_CONFIRMED_PREMATCH_QUOTES",
   "model_fixture_count": 0,
   "model_fixtures": [],
   "source_audit": {
     "unibet_fr": {
-      "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
+      "status": "REJECT_HTTP_STATUS_OR_REDIRECT",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-29T13:24:40+00:00",
+      "observed_at_utc": "2026-12-29T15:00:08+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
-      "blocker": "ACCESS_NOT_PERMITTED_OR_UNAVAILABLE"
+      "blocker": "HTTP_OR_REDIRECT_REJECTED"
     },
     "netbet_quotes": {
       "status": "NO_CONFIDENT_QUOTES",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-29T13:25:57+00:00",
+      "observed_at_utc": "2026-12-29T15:00:55+00:00",
       "parser_notes": null,
       "index_market_audit": {
         "eligible_listing_rows": 0,
@@ -79,7 +74,7 @@
     "betclic_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-29T13:25:20+00:00",
+      "observed_at_utc": "2026-12-29T15:00:21+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -88,7 +83,7 @@
     "betsson_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-29T13:25:35+00:00",
+      "observed_at_utc": "2026-12-29T15:00:35+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -97,25 +92,25 @@
     "bwin_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-29T13:24:59+00:00",
+      "observed_at_utc": "2026-12-29T15:00:12+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
       "blocker": "ACCESS_NOT_PERMITTED_OR_UNAVAILABLE"
     },
     "fdj_pos_fr": {
-      "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
+      "status": "NO_CONFIDENT_PREMATCH_QUOTES",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-29T13:25:01+00:00",
-      "parser_notes": null,
+      "observed_at_utc": "2026-12-29T15:00:13+00:00",
+      "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "index_market_audit": null,
       "reason_counts": null,
-      "blocker": "ACCESS_NOT_PERMITTED_OR_UNAVAILABLE"
+      "blocker": "NO_CONFIDENT_QUOTES_EXTRACTED"
     },
     "winamax_fr": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-29T13:25:21+00:00",
+      "observed_at_utc": "2026-12-29T15:00:22+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -124,7 +119,7 @@
     "pmu_fr": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-29T13:25:31+00:00",
+      "observed_at_utc": "2026-12-29T15:00:31+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -133,7 +128,7 @@
     "oddschecker_badminton": {
       "status": "REJECT_HTTP_STATUS_OR_REDIRECT",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-29T13:25:37+00:00",
+      "observed_at_utc": "2026-12-29T15:00:37+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -142,7 +137,7 @@
     "oddspedia_badminton": {
       "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-29T13:25:36+00:00",
+      "observed_at_utc": "2026-12-29T15:00:36+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
@@ -151,7 +146,7 @@
     "oddsportal_badminton": {
       "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quote_count": 0,
-      "observed_at_utc": "2026-12-29T13:25:51+00:00",
+      "observed_at_utc": "2026-12-29T15:00:50+00:00",
       "parser_notes": null,
       "index_market_audit": null,
       "reason_counts": null,
