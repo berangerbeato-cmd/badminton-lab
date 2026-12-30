@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-30T14:16:48+00:00",
+  "observed_at_utc": "2026-12-30T14:40:50+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "8c0f7395a7ece69ee014bdc8d173ed632cf78e7b863b9ceadac1a2ac458c7fad",
+      "body_sha256": "ce9de821d67ee03bb8aaccb98dff44148940098ef4fac12ef8645fd022ec55fb",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "132",
-      "body_sha256": "2c0137226f6ba6e13eea2fdc702f1d738e3b5d82090eed1d6b6e8b6b5eb64c52",
+      "cache_age_seconds": "312",
+      "body_sha256": "6efede78ad4cc761f35ace050d0cd8df219d94db1bd6b0c48b35b95e0b3309dc",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
@@ -167,7 +167,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "44f19b917d3e29f412361ef45ad3d1eef89d55caa787708aeeb00c06933624ea",
+      "body_sha256": "712e8562a7ad1493aa79753a49fb9e581878d1aad6c0e46bafa155c7f3290144",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
