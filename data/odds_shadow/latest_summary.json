@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-30T14:14:40+00:00",
+  "observed_at_utc": "2026-12-30T14:16:48+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "292cd667bd8b55698fdc91819266bba9f8aec48881245f1558e3fd87debeb503",
+      "body_sha256": "c70023c59ff229e7e37c69c1d470f67581769f241a899dd8276ea04b685eba85",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "b5b29efe1a3fe9d9b289e95989ba4226ae1c7ee62a99b1c1a01e923feefa2c34",
+      "body_sha256": "8c0f7395a7ece69ee014bdc8d173ed632cf78e7b863b9ceadac1a2ac458c7fad",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,7 +142,7 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "0",
+      "cache_age_seconds": "132",
       "body_sha256": "2c0137226f6ba6e13eea2fdc702f1d738e3b5d82090eed1d6b6e8b6b5eb64c52",
       "flashscore_discovery": {
         "index_match_links": [],
@@ -159,15 +159,15 @@
       }
     },
     "oddsportal_badminton": {
-      "status": "SKIPPED_ROBOTS_DENIED_OR_UNAVAILABLE",
+      "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
       "quotes": 0,
-      "robots_status": "ROBOTS_HTTP_429",
-      "http_status": null,
-      "resolved_url": null,
+      "robots_status": "ALLOWED_BY_ROBOTS",
+      "http_status": 200,
+      "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": null,
-      "body_sha256": null,
+      "cache_age_seconds": "0",
+      "body_sha256": "44f19b917d3e29f412361ef45ad3d1eef89d55caa787708aeeb00c06933624ea",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
