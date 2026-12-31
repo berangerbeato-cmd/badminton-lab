@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-30T14:40:50+00:00",
+  "observed_at_utc": "2026-12-31T12:57:09+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -39,7 +39,7 @@
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "7e0cb9b9c36b151fbc5f2edf725733b5333b9f99dbc8ff7df6f58cf5613f5c9b",
+      "body_sha256": "3fb6d49092b430955944045ab3ea48320b2732119038193de8ecaa962ea190ff",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "db6c35c7e33bd60f592e5746e0561378e0025ab7ee31d7b56534cbbd8ee59a8c",
+      "body_sha256": "f0e0e6e49cc20663bc735d0423befa1f17f19c8cfe5ae2eec59c3e5f099da63c",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "c70023c59ff229e7e37c69c1d470f67581769f241a899dd8276ea04b685eba85",
+      "body_sha256": "9ef17315db75ea159024912d500d3e5bed241c409d78b79ee2fdc662344c7871",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "ce9de821d67ee03bb8aaccb98dff44148940098ef4fac12ef8645fd022ec55fb",
+      "body_sha256": "340a32ed2e26aee392c401c75398617631a3bf44d4ef1a57e39fd289555fc798",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,13 +142,13 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "312",
-      "body_sha256": "6efede78ad4cc761f35ace050d0cd8df219d94db1bd6b0c48b35b95e0b3309dc",
+      "cache_age_seconds": "208",
+      "body_sha256": "9ae0a273c15424b208a95dbd3a613375e387856324831d0d88606a6f78371c1f",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n30/12 ME\nAucun match aujourd'hui.\nAucun match n'a été joué les 7 derniers jours.\nJour de match suivant: 06.01.2027\nFlashscore Actualités\nFlashscore Awards 2026 : le FC Barcelone élue meilleure équipe féminine de l’année\nLe gardien de Santos Diógenes retrouvé mort après un accident de bateau\nDel Piero suggère des matchs à 10 contre 10 pour dynamiser un football \"ennuyeux\"\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Monde, des championnats continentaux individuels et par équipe (ex. les Championnats d'Asie de badminton, les Jeux européens) et d'autres compétitions de badminton. Suivez l'actualité badminton, les scores de tous les tournois de badminton en cours sur cette page"
+        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n31/12 JE\nAucun match aujourd'hui.\nAucun match n'a été joué les 7 derniers jours.\nJour de match suivant: 06.01.2027\nFlashscore Actualités\nInterview Flashscore - Éric Cantona : \"Je regrette seulement de ne pas avoir frappé encore plus fort\"\nFlashscore Awards 2026 : Harry Kane, élu meilleur joueur de l'année\nFlashscore Awards 2026 : Alexia Putellas élue meilleure joueuse de l'année\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Monde, des championnats continentaux individuels et par équipe (ex. les Championnats d'Asie de badminton, les Jeux européens) et d'autres compétitions de badminton. Suivez l'actualité badminton, les scores de tous les tournois de badminton en cours sur ce"
       },
       "flashscore_match_audit": {
         "url": null,
@@ -167,7 +167,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "712e8562a7ad1493aa79753a49fb9e581878d1aad6c0e46bafa155c7f3290144",
+      "body_sha256": "54b8ba50e6a1659aef2c007164375d2cc49162d2e026720806838ada91f47bb1",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }

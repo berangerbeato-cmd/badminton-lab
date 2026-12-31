@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-30T14:41:45+00:00",
+  "generated_at_utc": "2026-12-31T12:58:05+00:00",
   "policy": "SHADOW_ONLY_NO_BET",
-  "run_count": 273,
+  "run_count": 274,
   "observation_count": 560,
   "distinct_observation_keys": 184,
   "repeated_observation_keys": 376,
@@ -19,8 +19,8 @@
   "source_status_counts": {
     "unibet_fr:FRESH_SNAPSHOT": 18,
     "netbet_quotes:FRESH_SNAPSHOT": 124,
-    "unibet_fr:FRESH_EMPTY": 255,
-    "netbet_quotes:FRESH_EMPTY": 149
+    "unibet_fr:FRESH_EMPTY": 256,
+    "netbet_quotes:FRESH_EMPTY": 150
   },
   "roi": null,
   "roi_status": "NOT_MEASURABLE_WITHOUT_VERIFIED_PREMATCH_ODDS_AND_SETTLED_RESULTS",
@@ -1115,6 +1115,10 @@
     },
     {
       "run_id": "52772091189",
+      "comparison_count": 0
+    },
+    {
+      "run_id": "52968472504",
       "comparison_count": 0
     }
   ]
