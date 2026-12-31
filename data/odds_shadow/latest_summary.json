@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-31T14:30:11+00:00",
+  "observed_at_utc": "2026-12-31T14:51:34+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "5dc2fff5ff1180ea274a0f508a8af2e54d0e709e6c8266858dc97a624a2478e3",
+      "body_sha256": "f0e0e6e49cc20663bc735d0423befa1f17f19c8cfe5ae2eec59c3e5f099da63c",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "6a32125d3f88c5b6e4d501a7f50a2b06c9b3cd0f63cd9000a062885c970a692a",
+      "body_sha256": "1941ea4b3ecf1deddf0ebd764743482de7c4ae80165bed6b5ba13b62b9750dec",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,13 +142,13 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "145",
-      "body_sha256": "6e470a0e2193be1280fac1613ac07237480731f1ec782e86a240bcfb819abc33",
+      "cache_age_seconds": "14",
+      "body_sha256": "79522f5cfdeda334ac0a9b6571d23c18759b4c7e08d6e00b36b58fbdbb425554",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
         "index_ms_context_visible": true,
-        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nAD\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n31/12 JE\nAucun match aujourd'hui.\nAucun match n'a été joué les 7 derniers jours.\nJour de match suivant: 06.01.2027\nFlashscore Actualités\nInterview Flashscore - Éric Cantona : \"Je regrette seulement de ne pas avoir frappé encore plus fort\"\nFlashscore Awards 2026 : Harry Kane, élu meilleur joueur de l'année\nFlashscore Awards 2026 : Alexia Putellas élue meilleure joueuse de l'année\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Monde, des championnats continentaux individuels et par équipe (ex. les Championnats d'Asie de badminton, les Jeux européens) et d'autres compétitions de badminton. Suivez l'actualité badminton, les scores de tous les tournois de badminton en cours sur"
+        "index_text_excerpt": "Badminton - calendriers, résultats\nAller au contenu principal\nRÉSULTATS\nACTUALITÉS\nCONNEXION\nFAVORIS\n0\nFOOTBALL\nBASKET\nHOCKEY\nRUGBY\nTENNIS\nHANDBALL\nVOLLEY\nSNOOKER\nAUTRES\nBADMINTON\nTOUS\nDIRECT\nCOTES\nTERMINÉS\nPRÉVUS\n31/12 JE\nAucun match aujourd'hui.\nAucun match n'a été joué les 7 derniers jours.\nJour de match suivant: 06.01.2027\nFlashscore Actualités\nInterview Flashscore - Éric Cantona : \"Je regrette seulement de ne pas avoir frappé encore plus fort\"\nFlashscore Awards 2026 : Harry Kane, élu meilleur joueur de l'année\nFlashscore Awards 2026 : Alexia Putellas élue meilleure joueuse de l'année\nAller vers Actualités\nLIGUES ÉPINGLÉES\nPour sélectionner vos ligues, cliquez sur l'icône  à côté du nom de la ligue.\nMES ÉQUIPES\nAJOUTER L'ÉQUIPE\nCALENDRIER\nBWF World Tour\nCLASSEMENTS\nBWF Simples Hommes\nBWF Simples Dames\nVoir plus (3)\nCATÉGORIES\nBWF - Hommes\nBWF - Femmes\nBWF - Doubles Hommes\nBWF - Doubles Femmes\nBWF - Doubles Mixtes\nAutres - Hommes\nBWF World Tour - Hommes\nAutres - Femmes\nBWF World Tour - Femmes\nSuperseries - Hommes\nSuperseries - Femmes\nSuperseries - Doubles Hommes\nSuperseries - Doubles Femmes\nSuperseries - Doubles Mixtes\nAutres - Doubles Hommes\nBWF World Tour - Doubles Hommes\nAutres - Doubles Femmes\nBWF World Tour - Doubles Femmes\nGrand Prix - Hommes\nGrand Prix - Femmes\nGrand Prix - Doubles Hommes\nGrand Prix - Doubles Femmes\nVoir plus\nLe service de résultats de badminton de Flashscore.fr offre les scores en direct de badminton avec les résultats et les calendriers de la BWF World Tour Super Series, des Championnats du Monde, des championnats continentaux individuels et par équipe (ex. les Championnats d'Asie de badminton, les Jeux européens) et d'autres compétitions de badminton. Suivez l'actualité badminton, les scores de tous les tournois de badminton en cours sur ce"
       },
       "flashscore_match_audit": {
         "url": null,
@@ -166,8 +166,8 @@
       "resolved_url": "https://www.oddsportal.com/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "189",
-      "body_sha256": "e31524b1e12330c77155fa1caa5fae7ad05bfcf5e185ccb1a8e04c55c99d12f8",
+      "cache_age_seconds": "0",
+      "body_sha256": "a13cc7858d625a246c864117b19033bc1226b91b625fa8633fc5731535fbb540",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
