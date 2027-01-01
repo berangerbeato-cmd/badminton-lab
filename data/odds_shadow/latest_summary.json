@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2027-01-01T14:56:09+00:00",
+  "observed_at_utc": "2027-01-01T15:18:31+00:00",
   "policy": "SHADOW / NO BET / NO AUTOMATIC SHEETS T0 OR ODDS HISTORY",
   "online_h2h_shadow_rows": 0,
   "retail_shadow_rows": 0,
@@ -38,7 +38,7 @@
       "resolved_url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/badminton",
       "parser_notes": "no unexpired face-à-face retail rows; audited 0 retail MS pages",
       "error": null,
-      "cache_age_seconds": "111",
+      "cache_age_seconds": null,
       "body_sha256": "2be72da6773878d042ebe03466ab739e5991caeaaad23f52d367042704b6dbfc",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
@@ -78,7 +78,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "9b2a715486382007b13fe860da07c22b61f1277e5c3869e9a932246beedcec50",
+      "body_sha256": "200eb8bad26202b68b2fc1e1b43db3bf7875e6364193da99aad072808a177eae",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -91,7 +91,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "2c038b48041214521740d096e685092e786f3f1b8748c58315bfba4f523f6c70",
+      "body_sha256": "83d2434327ab65fbae137941846d74b779b7898230000cc18318762f7540592b",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -130,7 +130,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": null,
-      "body_sha256": "5a38a676b6a393fc624122892e49b7ee480c7b7274e3621acb57b8cb11f38b8d",
+      "body_sha256": "927ea7b0528f1aa452c73ba9b3aa4e3396f7776b5542014c0867171f466e22c9",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     },
@@ -142,8 +142,8 @@
       "resolved_url": "https://www.flashscore.fr/badminton/",
       "parser_notes": null,
       "error": null,
-      "cache_age_seconds": "109",
-      "body_sha256": "9a9598266ff2e5769b2d78e056aea29062e065c1a5163315522a4fa69574f0b6",
+      "cache_age_seconds": "0",
+      "body_sha256": "1b9e085e480bcffb6afa5f2729ee6216b08a50fc6c389f5a39d07186af9950a0",
       "flashscore_discovery": {
         "index_match_links": [],
         "index_match_link_count": 0,
@@ -167,7 +167,7 @@
       "parser_notes": null,
       "error": null,
       "cache_age_seconds": "0",
-      "body_sha256": "7f5e6321685b1a891973a25fc46c78863d5b514b4580f4354cf77d3fa9c1575c",
+      "body_sha256": "8735a01f696b2aa612e35d1a234ffc153c74632b03a1c9d855d8592302672a7c",
       "flashscore_discovery": null,
       "flashscore_match_audit": null
     }
