@@ -1,11 +1,11 @@
 {
-  "body_sha256": "884d5b9ff88b3b6878a9422db95e728d28997da2d2815babac3b70cf488176a9",
+  "body_sha256": "e8200dbc155645df1b2c049c5baffdc3a0fba70f5f63634aa001ac580b9095ab",
   "bookmaker_price_updated_at": null,
   "cache_age_seconds": null,
-  "finished_at_utc": "2026-12-31T14:52:03+00:00",
+  "finished_at_utc": "2027-01-01T13:30:40+00:00",
   "http_status": 200,
   "notes": "Timestamp of reading is NOT bookmaker's price update timestamp.",
-  "observed_at_utc": "2026-12-31T14:51:59+00:00",
+  "observed_at_utc": "2027-01-01T13:30:37+00:00",
   "operator": "PMU.fr",
   "operator_kind": "ONLINE",
   "public_badminton_event_links": [],
@@ -14,10 +14,10 @@
   "resolved_url": "https://www.pmu.fr/sport/",
   "robots_status": "ALLOWED_BY_ROBOTS",
   "screenshot_error": null,
-  "server_date": "Thu, 31 Dec 2026 14:52:00 GMT",
+  "server_date": "Fri, 01 Jan 2027 13:30:37 GMT",
   "source_key": "pmu_fr",
   "source_url": "https://www.pmu.fr/sport/",
   "status": "PUBLIC_PAGE_REACHABLE_PARSER_NOT_AUDITED",
-  "text_excerpt_for_debug": "PARCE QU’UN PARIEUR DOIT SAVOIR QUAND QUITTER LE JEU.\nRENDEZ-VOUS SUR JOUEURS-INFO-SERVICE.FR (09 74 75 13 13 - APPEL NON SURTAXÉ)\nHIPPIQUE\nSPORT\nPOKER\nPLAY ZONE\n\nSe connecter\nS'inscrire\nAccueil\nLive\n3\nPromotions\nMes paris\nCALENDRIER DE L’APRÈS\nRemporte un Ticket en jouant au e-Super Pick5® !\nEN SAVOIR PLUS\n\nCALENDRIER DE L’APRÈS  \nDernier jour pour en profiter !  \nLe Calendrier de l'après ferme ses portes ce soir. Un dernier défi t'attend, sauras-tu le relever ?  \nEn savoir +\n\nRejoins-nous sur les réseaux sociaux :\n\n\n\n\n\nDÉFIS ET PROMOS\n\nNos promos\nPLAY ZONE\n\nJEU RESPONSABLE\n\nPMU AVEC VOUS\nNos conseils\nSOS joueurs\n\nAIDE ET CONTACT\n\nFAQ - Aide en ligne\nContact\n\nL'ENTREPRISE PMU\n\nL'entreprise\nCarrières\nNos applications mobiles\n\nINFOS LÉGALES ET COOKIES\n\nInfos légales et Cookies\nINTERDICTION VOLONTAIRE DE JEUX\nToute personne peut demander à être interdite de jeux. Cette demande est formée auprès de l'Autorité nationale des jeux. Cette interdiction est applicable dans les casinos, dans les clubs de jeux, sur les sites de jeux et de paris en ligne exploités par les opérateurs de jeux agréés en France, sur le site de jeux de loterie en ligne exploité par La Française des jeux ainsi que sur les bornes de jeux accessibles avec un compte joueur exploitées par les opérateurs titulaires de droits exclusifs, notamment La Française des jeux et le Pari mutuel urbain. Cette interdiction est prononcée pour une durée qui ne peut être inférieure à trois ans. Elle est renouvelable tacitement.\nVoir plus d'informations\n\nN° d’agrément Hippique : 0002-PH-2025-09-08-AGR-03 Sportif : 0002-P",
+  "text_excerpt_for_debug": "PARCE QU’UN PARIEUR DOIT SAVOIR QUAND QUITTER LE JEU.\nRENDEZ-VOUS SUR JOUEURS-INFO-SERVICE.FR (09 74 75 13 13 - APPEL NON SURTAXÉ)\nHIPPIQUE\nSPORT\nPOKER\nPLAY ZONE\n\nSe connecter\nS'inscrire\nAccueil\nLive\n3\nPromotions\nMes paris\nBONNE ANNÉE 2027 !\nCalendrier de l’Après : découvre ton PowerUp exclusif de 27% valable sur tout le Sport\nEN SAVOIR PLUS\n\nCALENDRIER DE L’APRÈS  \nDernier jour pour en profiter !  \nLe Calendrier de l'après ferme ses portes ce soir. Un dernier défi t'attend, sauras-tu le relever ?  \nEn savoir +\n\nRejoins-nous sur les réseaux sociaux :\n\n\n\n\n\nDÉFIS ET PROMOS\n\nNos promos\nPLAY ZONE\n\nJEU RESPONSABLE\n\nPMU AVEC VOUS\nNos conseils\nSOS joueurs\n\nAIDE ET CONTACT\n\nFAQ - Aide en ligne\nContact\n\nL'ENTREPRISE PMU\n\nL'entreprise\nCarrières\nNos applications mobiles\n\nINFOS LÉGALES ET COOKIES\n\nInfos légales et Cookies\nINTERDICTION VOLONTAIRE DE JEUX\nToute personne peut demander à être interdite de jeux. Cette demande est formée auprès de l'Autorité nationale des jeux. Cette interdiction est applicable dans les casinos, dans les clubs de jeux, sur les sites de jeux et de paris en ligne exploités par les opérateurs de jeux agréés en France, sur le site de jeux de loterie en ligne exploité par La Française des jeux ainsi que sur les bornes de jeux accessibles avec un compte joueur exploitées par les opérateurs titulaires de droits exclusifs, notamment La Française des jeux et le Pari mutuel urbain. Cette interdiction est prononcée pour une durée qui ne peut être inférieure à trois ans. Elle est renouvelable tacitement.\nVoir plus d'informations\n\nN° d’agrément Hippique : 0002-PH",
   "validation": "SHADOW_ONLY_NO_BET_NO_SHEETS_WRITE"
 }
