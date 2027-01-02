@@ -7,10 +7,10 @@
   "index_badminton_link_examples": [
     "https://www.netbet.fr/badminton"
   ],
-  "index_body_sha256": "5fbc416fab9997fa6bee91898bd84416910992e282a1725361c77d7b68e0ba6e",
+  "index_body_sha256": "27c2540329009b134b8324d4190d529f9be6712298fba25ad4594eb8bc01cb25",
   "index_eligible_quotes": 0,
   "index_http_status": 200,
-  "index_link_count": 78,
+  "index_link_count": 76,
   "index_link_path_counts": {
     "": 9,
     "basketball": 4,
@@ -35,7 +35,7 @@
   "index_screenshot": "data/odds_shadow/visual_evidence/netbet_index.png",
   "index_url": "https://www.netbet.fr/badminton",
   "model_snapshot": null,
-  "observed_at_utc": "2027-01-02T12:02:26+00:00",
+  "observed_at_utc": "2027-01-02T13:40:22+00:00",
   "operator": "NetBet.fr",
   "page_audit_limit": 8,
   "page_audits": [],
